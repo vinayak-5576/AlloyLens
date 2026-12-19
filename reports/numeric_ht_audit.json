@@ -1,0 +1,388 @@
+{
+  "total_clean_rows": 1942,
+  "overall_coverage_pct": {
+    "temper_temp_c": 46.1,
+    "quench_temp_c": 34.7,
+    "norm_temp_c": 10.0,
+    "anneal_temp_c": 3.9,
+    "single_section_mm": 62.7,
+    "double_temper_rows": 13
+  },
+  "coverage_by_cluster": {
+    "0": {
+      "n_rows": 278,
+      "temper_temp_c_pct": 71.6,
+      "double_temper_rows": 0,
+      "quench_temp_c_pct": 46.4,
+      "norm_temp_c_pct": 12.6,
+      "anneal_temp_c_pct": 1.8,
+      "single_section_mm_pct": 79.9
+    },
+    "1": {
+      "n_rows": 206,
+      "temper_temp_c_pct": 0.0,
+      "double_temper_rows": 0,
+      "quench_temp_c_pct": 0.0,
+      "norm_temp_c_pct": 0.0,
+      "anneal_temp_c_pct": 0.0,
+      "single_section_mm_pct": 2.4
+    },
+    "2": {
+      "n_rows": 196,
+      "temper_temp_c_pct": 0.0,
+      "double_temper_rows": 0,
+      "quench_temp_c_pct": 1.5,
+      "norm_temp_c_pct": 0.0,
+      "anneal_temp_c_pct": 0.0,
+      "single_section_mm_pct": 14.8
+    },
+    "3": {
+      "n_rows": 168,
+      "temper_temp_c_pct": 0.0,
+      "double_temper_rows": 0,
+      "quench_temp_c_pct": 0.0,
+      "norm_temp_c_pct": 0.0,
+      "anneal_temp_c_pct": 0.0,
+      "single_section_mm_pct": 19.6
+    },
+    "4": {
+      "n_rows": 165,
+      "temper_temp_c_pct": 0.0,
+      "double_temper_rows": 0,
+      "quench_temp_c_pct": 0.0,
+      "norm_temp_c_pct": 97.0,
+      "anneal_temp_c_pct": 0.0,
+      "single_section_mm_pct": 78.2
+    },
+    "5": {
+      "n_rows": 87,
+      "temper_temp_c_pct": 71.3,
+      "double_temper_rows": 1,
+      "quench_temp_c_pct": 11.5,
+      "norm_temp_c_pct": 0.0,
+      "anneal_temp_c_pct": 0.0,
+      "single_section_mm_pct": 44.8
+    },
+    "6": {
+      "n_rows": 391,
+      "temper_temp_c_pct": 100.0,
+      "double_temper_rows": 0,
+      "quench_temp_c_pct": 97.4,
+      "norm_temp_c_pct": 0.0,
+      "anneal_temp_c_pct": 0.0,
+      "single_section_mm_pct": 95.4
+    },
+    "7": {
+      "n_rows": 75,
+      "temper_temp_c_pct": 0.0,
+      "double_temper_rows": 0,
+      "quench_temp_c_pct": 0.0,
+      "norm_temp_c_pct": 0.0,
+      "anneal_temp_c_pct": 93.3,
+      "single_section_mm_pct": 46.7
+    },
+    "8": {
+      "n_rows": 134,
+      "temper_temp_c_pct": 98.5,
+      "double_temper_rows": 12,
+      "quench_temp_c_pct": 28.4,
+      "norm_temp_c_pct": 0.0,
+      "anneal_temp_c_pct": 0.0,
+      "single_section_mm_pct": 99.3
+    },
+    "9": {
+      "n_rows": 96,
+      "temper_temp_c_pct": 0.0,
+      "double_temper_rows": 0,
+      "quench_temp_c_pct": 0.0,
+      "norm_temp_c_pct": 0.0,
+      "anneal_temp_c_pct": 0.0,
+      "single_section_mm_pct": 100.0
+    },
+    "10": {
+      "n_rows": 112,
+      "temper_temp_c_pct": 99.1,
+      "double_temper_rows": 0,
+      "quench_temp_c_pct": 100.0,
+      "norm_temp_c_pct": 0.0,
+      "anneal_temp_c_pct": 0.0,
+      "single_section_mm_pct": 96.4
+    },
+    "11": {
+      "n_rows": 34,
+      "temper_temp_c_pct": 0.0,
+      "double_temper_rows": 0,
+      "quench_temp_c_pct": 0.0,
+      "norm_temp_c_pct": 0.0,
+      "anneal_temp_c_pct": 0.0,
+      "single_section_mm_pct": 44.1
+    }
+  },
+  "spot_check_sample_24_rows": [
+    {
+      "record_id": "STEEL_0000",
+      "cluster_id": 0,
+      "raw_text": "Normalized At 925C (1700F), Machined To 25 mm (1 In.) Rounds, Pseudocarburized At 925C (1700F), Box Cooled To Rt, Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper",
+      "temper_temp_c": 150.0,
+      "quench_temp_c": 800.0,
+      "norm_temp_c": 925.0,
+      "anneal_temp_c": null,
+      "section_mm": 25.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0006",
+      "cluster_id": 0,
+      "raw_text": "Normalized At 925C (1700F), Machined To 13.7 mm (0.540 In.) Rounds, Pseudocarburized At 925C (1700F), Box Cooled To Rt, Reheated To 775C (1430F) And Oil Quenched, 150C (300F) Temper",
+      "temper_temp_c": 150.0,
+      "quench_temp_c": 775.0,
+      "norm_temp_c": 925.0,
+      "anneal_temp_c": null,
+      "section_mm": 13.7,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_1116",
+      "cluster_id": 1,
+      "raw_text": "Grade 100 And 100W, > 64 mm & < 100 mm",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": 64.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_1117",
+      "cluster_id": 1,
+      "raw_text": "Grade A, Class 3, 6.4 - 50 mm Inclusive",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": null,
+      "section_status": "range_ambiguous"
+    },
+    {
+      "record_id": "STEEL_0477",
+      "cluster_id": 2,
+      "raw_text": "Uns H43400 Specialty Steel",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": null,
+      "section_status": "absent"
+    },
+    {
+      "record_id": "STEEL_0672",
+      "cluster_id": 2,
+      "raw_text": "Quenched From Carburizing Box, 13 mm (0.5 In.) Round",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": 13.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0117",
+      "cluster_id": 3,
+      "raw_text": "Annealed, 25 mm (1 In.) Round",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": 25.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0156",
+      "cluster_id": 3,
+      "raw_text": "Annealed, 25 mm (1 In.) Round",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": 25.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0008",
+      "cluster_id": 4,
+      "raw_text": "Normalized At 910C (1670F), Air Cooled, 100 mm (4 In.) Round",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": 910.0,
+      "anneal_temp_c": null,
+      "section_mm": 100.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0009",
+      "cluster_id": 4,
+      "raw_text": "Normalized At 910C (1670F), Air Cooled, 50 mm (2 In.) Round",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": 910.0,
+      "anneal_temp_c": null,
+      "section_mm": 50.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0012",
+      "cluster_id": 5,
+      "raw_text": "Direct Quenched From Pot, Carburized, 150C (300F) Temper",
+      "temper_temp_c": 150.0,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": null,
+      "section_status": "absent"
+    },
+    {
+      "record_id": "STEEL_0033",
+      "cluster_id": 5,
+      "raw_text": "Single Quenched And Tempered, Carburized, 150C (300F) Temper",
+      "temper_temp_c": 150.0,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": null,
+      "section_status": "absent"
+    },
+    {
+      "record_id": "STEEL_0021",
+      "cluster_id": 6,
+      "raw_text": "Oil Quenched, 100 mm (4 In.) Round (845C (1550F) Quench, 650C (1200F) Temper)",
+      "temper_temp_c": 650.0,
+      "quench_temp_c": 845.0,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": 100.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0025",
+      "cluster_id": 6,
+      "raw_text": "Oil Quenched, 25 mm (1 In.) Round (845C (1550F) Quench, 595C (1100F) Temper)",
+      "temper_temp_c": 595.0,
+      "quench_temp_c": 845.0,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": 25.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0027",
+      "cluster_id": 7,
+      "raw_text": "Annealed At 870C (1600F), Furnace Cooled At 11C (20F)/Hour, 25 mm (1 In.) Round",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": 870.0,
+      "section_mm": 25.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0047",
+      "cluster_id": 7,
+      "raw_text": "Annealed At 865C (1585F), Furnace Cooled 11C (20F)/Hour To 680C (1255F), Air Cooled, 25 mm (1 In.) Round",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": 865.0,
+      "section_mm": 25.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0010",
+      "cluster_id": 8,
+      "raw_text": "Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 230C (450F) Temper, 25 mm (1 In.) Round",
+      "temper_temp_c": 230.0,
+      "quench_temp_c": 830.0,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": 25.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0013",
+      "cluster_id": 8,
+      "raw_text": "Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 150C (300F) Temper, 100 mm (4 In.) Round",
+      "temper_temp_c": 150.0,
+      "quench_temp_c": 830.0,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": 100.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0007",
+      "cluster_id": 9,
+      "raw_text": "Normalized, 25 mm (1 In.) Round",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": 25.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0036",
+      "cluster_id": 9,
+      "raw_text": "Normalized, 100 mm (4 In.) Round",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": 100.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0001",
+      "cluster_id": 10,
+      "raw_text": "Water Quenched 865C (1590F), 540C (1000F) Temper, 100 mm (4 In.) Round",
+      "temper_temp_c": 540.0,
+      "quench_temp_c": 865.0,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": 100.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_0002",
+      "cluster_id": 10,
+      "raw_text": "Water Quenched 865C (1590F), 480C (900F) Temper, 50 mm (2 In.) Round",
+      "temper_temp_c": 480.0,
+      "quench_temp_c": 865.0,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": 50.0,
+      "section_status": "single_mm"
+    },
+    {
+      "record_id": "STEEL_1110",
+      "cluster_id": 11,
+      "raw_text": "Grade Q, Plate Thickness 19 - 64 mm",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": null,
+      "section_status": "range_ambiguous"
+    },
+    {
+      "record_id": "STEEL_1111",
+      "cluster_id": 11,
+      "raw_text": "Grade P, Plate Thickness 64 - 150 mm",
+      "temper_temp_c": null,
+      "quench_temp_c": null,
+      "norm_temp_c": null,
+      "anneal_temp_c": null,
+      "section_mm": null,
+      "section_status": "range_ambiguous"
+    }
+  ],
+  "recommendation": "Do NOT include regex-extracted numeric temperatures as global required features across all 1,942 records because 46% lack tempering temp and 65%+ lack quench/normalizing/annealing temps. Use cluster_id (0-11) + structured route flags for all models; restrict numeric HT sweeps only to an explicit verified Q&T subset if explored later."
+}

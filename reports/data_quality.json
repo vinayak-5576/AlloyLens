@@ -1,0 +1,985 @@
+{
+  "hashes_sha256": {
+    "birbilis_steel_2025": "eaa89971150cff2bd97d8a1fe20b21e908731fcf755b37155608b1200235b484",
+    "matminer_steel_strength": "53c995e14371098ff8f6186e43c2a6d833650d352dc0d77118751cf6b06727d7",
+    "alloys_csv": "72d9778863ac2ab153249852ad9992693c78228ce735549f127c783e16d87ec6",
+    "nims_fatigue_data": "e26e1cc9a77e485d9b8f8fcdccabbf6e2a8f835d46132ba1dbc8911ec1c5cc0b",
+    "borg_hea_2020": "61778e75dbec036add14abb1e13ae3c54ca34ab62481f304d3ccaf266395a2b8",
+    "cambridge_creep_taka": "ad11b5c0d66529cab87099ffb28851dd41a7ac908e94c9e44754c69ac69afc2a",
+    "cambridge_creep_doc": "abbfdc6c3fe3641d44319e950e188221f30fd4ea414e05e252126fc761155e82"
+  },
+  "datasets": {
+    "birbilis_steel_2025": {
+      "raw_rows": 3234,
+      "raw_columns": 31,
+      "blank_spacer_columns": {
+        "Unnamed: 3": 0,
+        "Unnamed: 5": 0,
+        "Unnamed: 24": 0,
+        "Unnamed: 28": 0
+      },
+      "cleaned_columns": 27,
+      "missing_values_per_col": {
+        "Entry": 0,
+        "Name": 0,
+        "Processing condition": 0,
+        "Cluster Number (0 to 11)": 0,
+        "Al": 0,
+        "Cu": 0,
+        "Mn": 0,
+        "N": 0,
+        "Ni": 0,
+        "Ti": 0,
+        "S": 0,
+        "Fe": 0,
+        "Zr": 0,
+        "P": 0,
+        "Si": 0,
+        "V": 0,
+        "Mo": 0,
+        "Co": 0,
+        "C": 0,
+        "Nb": 0,
+        "B": 0,
+        "Cr": 0,
+        "(Ultimate) Tensile strength (MPa)": 0,
+        "Yield strength (MPa)": 0,
+        "Ductility (%)": 0,
+        "Cluster Number": 0,
+        "Cluster label": 0
+      },
+      "cluster_column_e_vs_ad_mismatches": 0,
+      "cluster_labels": {
+        "0": [
+          "Carburized \u2013 quenched (oil) \u2013 wear-resistant surface steel"
+        ],
+        "1": [
+          "Hot rolled \u2013 general construction steel"
+        ],
+        "2": [
+          "Quenched (oil) \u2013 general-purpose steel (tested)"
+        ],
+        "3": [
+          "Normalized \u2013 easy-to-machine stock (cold drawn)"
+        ],
+        "4": [
+          "Normalized (air cooled) \u2013 general-purpose steel"
+        ],
+        "5": [
+          "Carburized \u2013 quenched (oil) \u2013 wear-resistant surface steel (variant)"
+        ],
+        "6": [
+          "Quenched (oil) & tempered \u2013 high-strength structural steel"
+        ],
+        "7": [
+          "Annealed \u2013 easy-to-machine \u2013 round annealed stock"
+        ],
+        "8": [
+          "Carburized \u2013 quenched (oil) \u2013 wear-resistant surface steel (variant)"
+        ],
+        "9": [
+          "Normalized \u2013 general-purpose steel (round normalized stock)"
+        ],
+        "10": [
+          "Quenched (water) & tempered \u2013 high-strength structural steel"
+        ],
+        "11": [
+          "plate \u2013 no special treatment \u2013 general-purpose steel"
+        ]
+      },
+      "cluster_row_counts": {
+        "0": 501,
+        "1": 323,
+        "2": 248,
+        "3": 196,
+        "4": 273,
+        "5": 172,
+        "6": 698,
+        "7": 122,
+        "8": 251,
+        "9": 192,
+        "10": 184,
+        "11": 74
+      },
+      "unique_names": 228,
+      "unique_processing_strings": 939,
+      "unique_exact_compositions": 346,
+      "unique_name_proc_comp_states": 1943,
+      "exact_duplicates_all_cols": 0,
+      "exact_duplicates_excluding_entry_id": 1291,
+      "duplicate_excluding_entry_sample": [
+        {
+          "Entry": 1021,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 7,
+          "Yield strength (MPa)": 434,
+          "(Ultimate) Tensile strength (MPa)": 703,
+          "Ductility (%)": 25
+        },
+        {
+          "Entry": 1983,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 7,
+          "Yield strength (MPa)": 434,
+          "(Ultimate) Tensile strength (MPa)": 703,
+          "Ductility (%)": 25
+        },
+        {
+          "Entry": 1109,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 6,
+          "Yield strength (MPa)": 490,
+          "(Ultimate) Tensile strength (MPa)": 710,
+          "Ductility (%)": 25
+        },
+        {
+          "Entry": 1932,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 6,
+          "Yield strength (MPa)": 490,
+          "(Ultimate) Tensile strength (MPa)": 710,
+          "Ductility (%)": 25
+        },
+        {
+          "Entry": 1056,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 6,
+          "Yield strength (MPa)": 496,
+          "(Ultimate) Tensile strength (MPa)": 703,
+          "Ductility (%)": 26
+        },
+        {
+          "Entry": 1904,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 6,
+          "Yield strength (MPa)": 496,
+          "(Ultimate) Tensile strength (MPa)": 703,
+          "Ductility (%)": 26
+        },
+        {
+          "Entry": 1032,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 4,
+          "Yield strength (MPa)": 496,
+          "(Ultimate) Tensile strength (MPa)": 827,
+          "Ductility (%)": 21
+        },
+        {
+          "Entry": 1895,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 4,
+          "Yield strength (MPa)": 496,
+          "(Ultimate) Tensile strength (MPa)": 827,
+          "Ductility (%)": 21
+        },
+        {
+          "Entry": 1094,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 4,
+          "Yield strength (MPa)": 524,
+          "(Ultimate) Tensile strength (MPa)": 827,
+          "Ductility (%)": 23
+        },
+        {
+          "Entry": 1868,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 4,
+          "Yield strength (MPa)": 524,
+          "(Ultimate) Tensile strength (MPa)": 827,
+          "Ductility (%)": 23
+        },
+        {
+          "Entry": 1067,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 6,
+          "Yield strength (MPa)": 552,
+          "(Ultimate) Tensile strength (MPa)": 731,
+          "Ductility (%)": 25
+        },
+        {
+          "Entry": 2009,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 6,
+          "Yield strength (MPa)": 552,
+          "(Ultimate) Tensile strength (MPa)": 731,
+          "Ductility (%)": 25
+        },
+        {
+          "Entry": 1060,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 4,
+          "Yield strength (MPa)": 558,
+          "(Ultimate) Tensile strength (MPa)": 834,
+          "Ductility (%)": 22
+        },
+        {
+          "Entry": 2039,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 4,
+          "Yield strength (MPa)": 558,
+          "(Ultimate) Tensile strength (MPa)": 834,
+          "Ductility (%)": 22
+        },
+        {
+          "Entry": 1090,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 6,
+          "Yield strength (MPa)": 565,
+          "(Ultimate) Tensile strength (MPa)": 752,
+          "Ductility (%)": 24
+        },
+        {
+          "Entry": 1897,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 6,
+          "Yield strength (MPa)": 565,
+          "(Ultimate) Tensile strength (MPa)": 752,
+          "Ductility (%)": 24
+        },
+        {
+          "Entry": 1068,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 4,
+          "Yield strength (MPa)": 565,
+          "(Ultimate) Tensile strength (MPa)": 910,
+          "Ductility (%)": 20
+        },
+        {
+          "Entry": 1869,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 4,
+          "Yield strength (MPa)": 565,
+          "(Ultimate) Tensile strength (MPa)": 910,
+          "Ductility (%)": 20
+        },
+        {
+          "Entry": 1042,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 6,
+          "Yield strength (MPa)": 572,
+          "(Ultimate) Tensile strength (MPa)": 800,
+          "Ductility (%)": 21
+        },
+        {
+          "Entry": 1891,
+          "Name": "AISI 1340 Steel",
+          "Cluster Number": 6,
+          "Yield strength (MPa)": 572,
+          "(Ultimate) Tensile strength (MPa)": 800,
+          "Ductility (%)": 21
+        }
+      ],
+      "rows_in_repeated_name_proc_comp_states": 2560,
+      "same_state_with_conflicting_targets_count": 0,
+      "same_state_with_conflicting_targets_sample": [],
+      "composition_sum_wt_pct": {
+        "count": 3234,
+        "missing": 0,
+        "min": 99.99999999999997,
+        "p05": 99.99999999999999,
+        "median": 100.0,
+        "mean": 100.0,
+        "p95": 100.00000000000001,
+        "max": 100.00000000000004,
+        "zeros": 0,
+        "negatives": 0
+      },
+      "composition_sum_lt_99": 0,
+      "composition_sum_gt_101": 0,
+      "fe_wt_pct": {
+        "count": 3234,
+        "missing": 0,
+        "min": 50.22,
+        "p05": 94.455,
+        "median": 97.42,
+        "mean": 96.47063458565243,
+        "p95": 98.86,
+        "max": 99.79,
+        "zeros": 0,
+        "negatives": 0
+      },
+      "fe_equals_100_minus_others_within_0_01": 3234,
+      "fe_equals_100_minus_others_within_0_1": 3234,
+      "negative_element_counts": {},
+      "targets": {
+        "yield_strength_mpa": {
+          "count": 3234,
+          "missing": 0,
+          "min": 159.0,
+          "p05": 240.0,
+          "median": 596.0,
+          "mean": 648.439084724799,
+          "p95": 1141.0,
+          "max": 2395.0,
+          "zeros": 0,
+          "negatives": 0
+        },
+        "uts_mpa": {
+          "count": 3234,
+          "missing": 0,
+          "min": 275.0,
+          "p05": 415.0,
+          "median": 828.0,
+          "mean": 858.6635745207174,
+          "p95": 1415.0,
+          "max": 2451.0,
+          "zeros": 0,
+          "negatives": 0
+        },
+        "ductility_pct": {
+          "count": 3234,
+          "missing": 0,
+          "min": 3.0,
+          "p05": 11.0,
+          "median": 18.0,
+          "mean": 18.905071119356833,
+          "p95": 30.0,
+          "max": 46.0,
+          "zeros": 0,
+          "negatives": 0
+        }
+      },
+      "physical_consistency": {
+        "ys_gt_uts_count": 2,
+        "ys_gt_uts_rows": [
+          {
+            "Entry": 1357,
+            "Name": "ASTM A611 Steel",
+            "Processing condition": "Grade D",
+            "Cluster Number": 1,
+            "Yield strength (MPa)": 360,
+            "(Ultimate) Tensile strength (MPa)": 275,
+            "Ductility (%)": 20
+          },
+          {
+            "Entry": 2664,
+            "Name": "ASTM A611 Steel",
+            "Processing condition": "Grade D",
+            "Cluster Number": 1,
+            "Yield strength (MPa)": 360,
+            "(Ultimate) Tensile strength (MPa)": 275,
+            "Ductility (%)": 20
+          }
+        ],
+        "ys_eq_uts_count": 0,
+        "non_positive_ys": 0,
+        "non_positive_uts": 0,
+        "non_positive_ductility": 0
+      },
+      "processing_text_coverage": {
+        "has_temp_C": 2145,
+        "has_quench_or_cooling_kw": 1564,
+        "has_temper_kw": 1783,
+        "has_normalize_kw": 676,
+        "has_anneal_kw": 205,
+        "has_carburize_kw": 695,
+        "has_section_size": 2498,
+        "regex_extracted_temper_temp_count": 1648,
+        "regex_extracted_quench_temp_count": 917
+      },
+      "grouping_stats": {
+        "rows_per_name": {
+          "count": 228,
+          "missing": 0,
+          "min": 1.0,
+          "p05": 1.0,
+          "median": 4.0,
+          "mean": 14.18421052631579,
+          "p95": 54.0,
+          "max": 72.0,
+          "zeros": 0,
+          "negatives": 0
+        },
+        "rows_per_exact_composition": {
+          "count": 346,
+          "missing": 0,
+          "min": 1.0,
+          "p05": 1.0,
+          "median": 2.0,
+          "mean": 9.346820809248555,
+          "p95": 50.75,
+          "max": 76.0,
+          "zeros": 0,
+          "negatives": 0
+        },
+        "names_with_multiple_clusters": 78,
+        "compositions_with_multiple_names": 17
+      }
+    },
+    "cambridge_creep_taka": {
+      "raw_rows": 2066,
+      "raw_columns": 31,
+      "missing_values": 0,
+      "exact_duplicate_rows": 0,
+      "same_inputs_repeat_tests": 68,
+      "unique_compositions": 154,
+      "unique_composition_plus_ht_states": 188,
+      "rows_per_composition": {
+        "count": 154,
+        "missing": 0,
+        "min": 1.0,
+        "p05": 2.0,
+        "median": 11.5,
+        "mean": 13.415584415584416,
+        "p95": 29.349999999999994,
+        "max": 49.0,
+        "zeros": 0,
+        "negatives": 0
+      },
+      "alloying_sum_wt_pct_excluding_fe_balance": {
+        "count": 2066,
+        "missing": 0,
+        "min": 4.2479000000000005,
+        "p05": 4.362899999999999,
+        "median": 11.64575,
+        "mean": 11.27975848983543,
+        "p95": 16.692899999999998,
+        "max": 17.937300000000004,
+        "zeros": 0,
+        "negatives": 0
+      },
+      "targets_and_loading": {
+        "lifetime_h": {
+          "count": 2066,
+          "missing": 0,
+          "min": 0.6,
+          "p05": 18.0,
+          "median": 1211.0,
+          "mean": 7363.235479186834,
+          "p95": 36983.25,
+          "max": 192607.0,
+          "zeros": 0,
+          "negatives": 0
+        },
+        "log10_lifetime_h": {
+          "count": 2066,
+          "missing": 0,
+          "min": -0.2218487496163564,
+          "p05": 1.255272505103306,
+          "median": 3.0831439950733586,
+          "mean": 3.0207251009347944,
+          "p95": 4.56800493955769,
+          "max": 5.284672066828648,
+          "zeros": 1,
+          "negatives": 1
+        },
+        "rupture_stress_mpa": {
+          "count": 2066,
+          "missing": 0,
+          "min": 18.0,
+          "p05": 41.0,
+          "median": 137.0,
+          "mean": 159.44046466602128,
+          "p95": 333.0,
+          "max": 530.0,
+          "zeros": 0,
+          "negatives": 0
+        },
+        "temperature_k": {
+          "count": 2066,
+          "missing": 0,
+          "min": 723.0,
+          "p05": 773.0,
+          "median": 873.0,
+          "mean": 866.5537270087125,
+          "p95": 973.0,
+          "max": 977.0,
+          "zeros": 0,
+          "negatives": 0
+        }
+      },
+      "heat_treatment_sentinels": {
+        "norm": {
+          "temp_summary": {
+            "count": 2066,
+            "missing": 0,
+            "min": 1123.0,
+            "p05": 1175.5,
+            "median": 1303.0,
+            "mean": 1278.890609874153,
+            "p95": 1423.0,
+            "max": 1453.0,
+            "zeros": 0,
+            "negatives": 0
+          },
+          "time_summary": {
+            "count": 2066,
+            "missing": 0,
+            "min": 0.17,
+            "p05": 0.3,
+            "median": 1.0,
+            "mean": 2.0067424975798644,
+            "p95": 6.0,
+            "max": 33.0,
+            "zeros": 0,
+            "negatives": 0
+          },
+          "cooling_code_counts": {
+            "0": 136,
+            "1": 1150,
+            "2": 529,
+            "3": 251
+          },
+          "when_temp_is_0_count": 0,
+          "when_temp_is_0_time_values": {},
+          "when_temp_is_0_cooling_values": {}
+        },
+        "temper": {
+          "temp_summary": {
+            "count": 2066,
+            "missing": 0,
+            "min": 823.0,
+            "p05": 873.0,
+            "median": 983.0,
+            "mean": 979.6360116166505,
+            "p95": 1073.0,
+            "max": 1133.0,
+            "zeros": 0,
+            "negatives": 0
+          },
+          "time_summary": {
+            "count": 2066,
+            "missing": 0,
+            "min": 0.5,
+            "p05": 1.0,
+            "median": 1.5,
+            "mean": 3.34270087124879,
+            "p95": 20.0,
+            "max": 32.0,
+            "zeros": 0,
+            "negatives": 0
+          },
+          "cooling_code_counts": {
+            "0": 108,
+            "1": 1819,
+            "2": 67,
+            "3": 72
+          },
+          "when_temp_is_0_count": 0,
+          "when_temp_is_0_time_values": {},
+          "when_temp_is_0_cooling_values": {}
+        },
+        "anneal": {
+          "temp_summary": {
+            "count": 2066,
+            "missing": 0,
+            "min": 0.0,
+            "p05": 0.0,
+            "median": 0.0,
+            "mean": 230.68586640851888,
+            "p95": 1013.0,
+            "max": 1023.0,
+            "zeros": 1557,
+            "negatives": 0
+          },
+          "time_summary": {
+            "count": 2066,
+            "missing": 0,
+            "min": 0.5,
+            "p05": 1.5,
+            "median": 2.0,
+            "mean": 3.959244917715392,
+            "p95": 23.0,
+            "max": 50.0,
+            "zeros": 0,
+            "negatives": 0
+          },
+          "cooling_code_counts": {
+            "0": 93,
+            "1": 1973
+          },
+          "when_temp_is_0_count": 1557,
+          "when_temp_is_0_time_values": {
+            "2.0": 1557
+          },
+          "when_temp_is_0_cooling_values": {
+            "1": 1557
+          }
+        }
+      },
+      "cr_subfamily_counts": {
+        "cr_lt_1_5": 0,
+        "cr_1_5_to_3_5_low_alloy_2_25Cr": 410,
+        "cr_3_5_to_8_0": 4,
+        "cr_8_0_to_13_0_ferritic_martensitic": 1652,
+        "cr_gt_13_0": 0
+      },
+      "censoring_flag_present": false,
+      "non_positive_lifetimes": 0,
+      "non_positive_stress": 0
+    },
+    "matminer_steel_strength": {
+      "raw_rows": 312,
+      "raw_columns": 17,
+      "missing_values_per_col": {
+        "elongation": 9
+      },
+      "exact_duplicate_rows": 0,
+      "exact_duplicate_compositions": 0,
+      "unique_formulas": 312,
+      "unique_13_elem_patterns": 312,
+      "alloying_sum_wt_pct_excluding_fe_balance": {
+        "count": 312,
+        "missing": 0,
+        "min": 13.739999999999998,
+        "p05": 19.434,
+        "median": 28.015,
+        "mean": 27.40267628205129,
+        "p95": 35.724000000000004,
+        "max": 39.49999999999999,
+        "zeros": 0,
+        "negatives": 0
+      },
+      "targets": {
+        "yield_strength_mpa": {
+          "count": 312,
+          "missing": 0,
+          "min": 1005.9,
+          "p05": 1054.8899999999999,
+          "median": 1344.2,
+          "mean": 1420.9983974358975,
+          "p95": 1930.3999999999985,
+          "max": 2510.3,
+          "zeros": 0,
+          "negatives": 0
+        },
+        "tensile_strength_mpa": {
+          "count": 312,
+          "missing": 0,
+          "min": 1019.0,
+          "p05": 1178.2,
+          "median": 1666.3000000000002,
+          "mean": 1641.6532051282052,
+          "p95": 2165.8699999999994,
+          "max": 2570.0,
+          "zeros": 0,
+          "negatives": 0
+        },
+        "elongation_pct": {
+          "count": 303,
+          "missing": 9,
+          "min": 2.0,
+          "p05": 5.0,
+          "median": 14.8,
+          "mean": 14.00726072607261,
+          "p95": 21.0,
+          "max": 35.0,
+          "zeros": 0,
+          "negatives": 0
+        }
+      },
+      "ys_gt_uts_count": 0,
+      "usable_ys_and_uts": 312,
+      "usable_all_three": 303
+    },
+    "nims_fatigue_data": {
+      "raw_rows": 437,
+      "raw_columns": 27,
+      "missing_values": 0,
+      "exact_duplicates_all_cols": 0,
+      "exact_duplicates_excluding_sl_no": 0,
+      "unique_compositions": 155,
+      "rows_per_composition": {
+        "count": 155,
+        "missing": 0,
+        "min": 1.0,
+        "p05": 1.0,
+        "median": 3.0,
+        "mean": 2.8193548387096774,
+        "p95": 4.0,
+        "max": 4.0,
+        "zeros": 0,
+        "negatives": 0
+      },
+      "alloying_sum_wt_pct_excluding_fe_balance": {
+        "count": 437,
+        "missing": 0,
+        "min": 0.9280000000000002,
+        "p05": 1.414,
+        "median": 2.637,
+        "mean": 2.766482837528604,
+        "p95": 4.662,
+        "max": 4.8919999999999995,
+        "zeros": 0,
+        "negatives": 0
+      },
+      "fatigue_target_mpa": {
+        "count": 437,
+        "missing": 0,
+        "min": 225.0,
+        "p05": 365.0,
+        "median": 505.0,
+        "mean": 552.9038901601831,
+        "p95": 1030.6,
+        "max": 1190.0,
+        "zeros": 0,
+        "negatives": 0
+      },
+      "sentinel_30C_and_0h_patterns": {
+        "THT_vs_THt": {
+          "THT_eq_30_count": 59,
+          "THt_eq_0_count": 59,
+          "both_30_and_0_count": 59
+        },
+        "CT_vs_Ct": {
+          "CT_eq_30_count": 389,
+          "Ct_eq_0_count": 389,
+          "both_30_and_0_count": 389
+        },
+        "DT_vs_Dt": {
+          "DT_eq_30_count": 389,
+          "Dt_eq_0_count": 389,
+          "both_30_and_0_count": 389
+        },
+        "TT_vs_Tt": {
+          "TT_eq_30_count": 11,
+          "Tt_eq_0_count": 11,
+          "both_30_and_0_count": 11
+        },
+        "QmT_eq_30_count": 389,
+        "NT_eq_30_count": 0
+      },
+      "sl_no_correlation_with_fatigue": 0.7142788317269306,
+      "feature_groups": {
+        "elements": [
+          "C",
+          "Si",
+          "Mn",
+          "P",
+          "S",
+          "Ni",
+          "Cr",
+          "Cu",
+          "Mo"
+        ],
+        "heat_treatment": [
+          "NT",
+          "THT",
+          "THt",
+          "THQCr",
+          "CT",
+          "Ct",
+          "DT",
+          "Dt",
+          "QmT",
+          "TT",
+          "Tt",
+          "TCr"
+        ],
+        "rolling_and_inclusions": [
+          "RedRatio",
+          "dA",
+          "dB",
+          "dC"
+        ]
+      }
+    },
+    "alloys_csv": {
+      "raw_rows": 2672,
+      "raw_columns": 33,
+      "missing_values_per_col": {},
+      "exact_duplicate_rows": 62,
+      "unique_alloy_names": 2610,
+      "unique_exact_compositions": 1299,
+      "compositions_with_multiple_uts_values": 476,
+      "composition_sum": {
+        "count": 2672,
+        "missing": 0,
+        "min": 95.00999999999999,
+        "p05": 99.97,
+        "median": 100.00999999999999,
+        "mean": 100.03770301272453,
+        "p95": 100.16850000000002,
+        "max": 105.23000000000002,
+        "zeros": 0,
+        "negatives": 0
+      },
+      "dominant_element_counts_top10": {
+        "Fe": 2670,
+        "Cr": 2
+      },
+      "uts_column_values": {
+        "count": 2672,
+        "missing": 0,
+        "min": 140.0,
+        "p05": 430.0,
+        "median": 650.0,
+        "mean": 652.4829777576033,
+        "p95": 974.4999999999982,
+        "max": 2450.0,
+        "zeros": 0,
+        "negatives": 0
+      },
+      "liquidus_values": {
+        "count": 2672,
+        "missing": 0,
+        "min": 1160.0,
+        "p05": 1390.0,
+        "median": 1460.0,
+        "mean": 1448.802395209581,
+        "p95": 1480.0,
+        "max": 1830.0,
+        "zeros": 0,
+        "negatives": 0
+      },
+      "unit_ambiguity_examples": [
+        {
+          "alloy": "ACI-ASTM CA15 (SCS1,J91150) Cast Stainless Steel",
+          "csv_uts_col_psi_header": 700.0,
+          "liquidus": 1440.0,
+          "comp_sum": 100.015
+        },
+        {
+          "alloy": "AISI 304 (S30400) Stainless Steel",
+          "csv_uts_col_psi_header": 580.0,
+          "liquidus": 1450.0,
+          "comp_sum": 100.00249999999998
+        },
+        {
+          "alloy": "AISI 316 (S31600) Stainless Steel",
+          "csv_uts_col_psi_header": 520.0,
+          "liquidus": 1400.0,
+          "comp_sum": 100.00249999999998
+        },
+        {
+          "alloy": "AISI 414 (S41400) Stainless Steel",
+          "csv_uts_col_psi_header": 900.0,
+          "liquidus": 1440.0,
+          "comp_sum": 100.06
+        },
+        {
+          "alloy": "SAE-AISI 1018 (G10180) Carbon Steel",
+          "csv_uts_col_psi_header": 430.0,
+          "liquidus": 1460.0,
+          "comp_sum": 99.995
+        },
+        {
+          "alloy": "SAE-AISI 1045 (S45C,G10450) Carbon Steel",
+          "csv_uts_col_psi_header": 620.0,
+          "liquidus": 1460.0,
+          "comp_sum": 100.01
+        }
+      ]
+    },
+    "borg_hea_2020": {
+      "raw_rows": 1545,
+      "raw_columns": 20,
+      "exact_duplicate_rows": 20,
+      "rows_after_exact_dedup": 1525,
+      "test_type_counts_raw": {
+        "C": 792,
+        "<MISSING>": 395,
+        "T": 358
+      },
+      "test_type_counts_dedup": {
+        "C": 789,
+        "<MISSING>": 379,
+        "T": 357
+      },
+      "missing_values_per_col_raw": {
+        "IDENTIFIER: Reference ID": 0,
+        "FORMULA": 0,
+        "PROPERTY: Microstructure": 143,
+        "PROPERTY: Processing method": 119,
+        "PROPERTY: BCC/FCC/other": 0,
+        "PROPERTY: grain size ($\\mu$m)": 1308,
+        "PROPERTY: Exp. Density (g/cm$^3$)": 1433,
+        "PROPERTY: Calculated Density (g/cm$^3$)": 0,
+        "PROPERTY: HV": 1015,
+        "PROPERTY: Type of test": 395,
+        "PROPERTY: Test temperature ($^\\circ$C)": 181,
+        "PROPERTY: YS (MPa)": 478,
+        "PROPERTY: UTS (MPa)": 1006,
+        "PROPERTY: Elongation (%)": 926,
+        "PROPERTY: Elongation plastic (%)": 1396,
+        "PROPERTY: Exp. Young modulus (GPa)": 1400,
+        "PROPERTY: Calculated Young modulus (GPa)": 816,
+        "PROPERTY: O content (wppm)": 1488,
+        "PROPERTY: N content (wppm)": 1500,
+        "PROPERTY: C content (wppm)": 1541
+      },
+      "tensile_dedup_counts": {
+        "total_T_rows": 357,
+        "T_with_YS": 323,
+        "T_with_UTS": 302,
+        "T_with_Elongation": 299,
+        "T_with_YS_and_UTS": 275,
+        "T_with_YS_UTS_and_Elongation": 248,
+        "T_unique_formulas": 107,
+        "T_unique_references": 80,
+        "T_ys_gt_uts_count": 0
+      },
+      "compression_dedup_count": 789,
+      "unique_formulas_all": 630,
+      "unique_references_all": 265
+    }
+  },
+  "cross_dataset_overlap": {
+    "birbilis_vs_matminer": {
+      "common_elements_12": [
+        "C",
+        "Mn",
+        "Si",
+        "Cr",
+        "Ni",
+        "Mo",
+        "V",
+        "N",
+        "Nb",
+        "Co",
+        "Al",
+        "Ti"
+      ],
+      "matminer_rows_with_W_gt_0": 16,
+      "birbilis_unique_12elem_compositions": 330,
+      "matminer_unique_12elem_compositions": 312,
+      "matminer_unique_compositions_within_0_01_wt_pct": 0,
+      "matminer_unique_compositions_within_0_05_wt_pct": 0,
+      "matminer_unique_compositions_within_0_10_wt_pct": 0,
+      "matminer_rows_within_0_05_wt_pct_and_W_le_0_01": 0,
+      "matminer_min_linf_wt_pct_median": 6.3500000000000005,
+      "matminer_min_linf_wt_pct_min": 0.5999999999999996
+    },
+    "birbilis_vs_fatigue": {
+      "common_elements_9": [
+        "C",
+        "Si",
+        "Mn",
+        "P",
+        "S",
+        "Ni",
+        "Cr",
+        "Cu",
+        "Mo"
+      ],
+      "fatigue_unique_compositions": 155,
+      "fatigue_compositions_within_0_05_wt_pct_of_birbilis": 1,
+      "fatigue_min_linf_wt_pct_min": 0.044999999999999984
+    },
+    "birbilis_vs_creep": {
+      "common_elements_15": [
+        "C",
+        "Si",
+        "Mn",
+        "P",
+        "S",
+        "Cr",
+        "Mo",
+        "Ni",
+        "Cu",
+        "V",
+        "Nb",
+        "N",
+        "Al",
+        "B",
+        "Co"
+      ],
+      "creep_unique_compositions": 151,
+      "creep_compositions_within_0_05_wt_pct_of_birbilis": 0,
+      "creep_min_linf_wt_pct_min": 0.09000000000000002,
+      "birbilis_rows_with_Fe_ge_50": 3234,
+      "birbilis_rows_2_25Cr_Mo_like": 5,
+      "birbilis_rows_9_12Cr_like": 17
+    }
+  }
+}

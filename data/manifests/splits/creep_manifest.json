@@ -1,0 +1,314 @@
+{
+  "seed": 42,
+  "group_col": "group_id",
+  "coverage": {
+    "total_rows": 2066,
+    "total_groups": 154,
+    "group_overlaps": {
+      "train_vs_calibration": 0,
+      "train_vs_test": 0,
+      "calibration_vs_test": 0
+    },
+    "per_split": {
+      "train": {
+        "rows": 1455,
+        "row_pct": 70.43,
+        "groups": 81,
+        "group_pct": 52.6,
+        "target_stats": {
+          "log10_lifetime_h": {
+            "mean": 3.06,
+            "median": 3.123,
+            "min": -0.222,
+            "max": 5.225
+          },
+          "lifetime_h": {
+            "mean": 7865.193,
+            "median": 1328.0,
+            "min": 0.6,
+            "max": 167723.0
+          }
+        }
+      },
+      "calibration": {
+        "rows": 305,
+        "row_pct": 14.76,
+        "groups": 36,
+        "group_pct": 23.38,
+        "target_stats": {
+          "log10_lifetime_h": {
+            "mean": 2.922,
+            "median": 3.031,
+            "min": 0.146,
+            "max": 5.285
+          },
+          "lifetime_h": {
+            "mean": 6781.87,
+            "median": 1075.0,
+            "min": 1.4,
+            "max": 192607.0
+          }
+        }
+      },
+      "test": {
+        "rows": 306,
+        "row_pct": 14.81,
+        "groups": 37,
+        "group_pct": 24.03,
+        "target_stats": {
+          "log10_lifetime_h": {
+            "mean": 2.934,
+            "median": 3.004,
+            "min": 0.0,
+            "max": 5.073
+          },
+          "lifetime_h": {
+            "mean": 5555.943,
+            "median": 1009.0,
+            "min": 1.0,
+            "max": 118313.0
+          }
+        }
+      }
+    },
+    "strata_coverage": {
+      "2.25Cr_low_alloy": {
+        "total_rows": 410,
+        "total_groups": 15,
+        "splits": {
+          "train": {
+            "rows": 285,
+            "groups": 9
+          },
+          "calibration": {
+            "rows": 62,
+            "groups": 3
+          },
+          "test": {
+            "rows": 63,
+            "groups": 3
+          }
+        },
+        "missing_from_splits": [],
+        "insufficient_coverage_flag": false
+      },
+      "9_to_12Cr_ferritic_martensitic": {
+        "total_rows": 1652,
+        "total_groups": 138,
+        "splits": {
+          "train": {
+            "rows": 1166,
+            "groups": 71
+          },
+          "calibration": {
+            "rows": 243,
+            "groups": 33
+          },
+          "test": {
+            "rows": 243,
+            "groups": 34
+          }
+        },
+        "missing_from_splits": [],
+        "insufficient_coverage_flag": false
+      },
+      "other_Cr_transitional": {
+        "total_rows": 4,
+        "total_groups": 1,
+        "splits": {
+          "train": {
+            "rows": 4,
+            "groups": 1
+          },
+          "calibration": {
+            "rows": 0,
+            "groups": 0
+          },
+          "test": {
+            "rows": 0,
+            "groups": 0
+          }
+        },
+        "missing_from_splits": [
+          "calibration",
+          "test"
+        ],
+        "insufficient_coverage_flag": true
+      }
+    },
+    "cross_split_near_identical_chemistry": {
+      "train_vs_calibration": {
+        "unique_eval_chems": 36,
+        "within_0_01_wt_pct": 0,
+        "within_0_05_wt_pct": 1,
+        "within_0_10_wt_pct": 11,
+        "min_linf_wt_pct": 0.05,
+        "median_linf_wt_pct": 0.2525
+      },
+      "train_vs_test": {
+        "unique_eval_chems": 37,
+        "within_0_01_wt_pct": 1,
+        "within_0_05_wt_pct": 5,
+        "within_0_10_wt_pct": 8,
+        "min_linf_wt_pct": 0.005,
+        "median_linf_wt_pct": 0.24
+      }
+    }
+  },
+  "group_assignments": {
+    "CREEP_G_000": "train",
+    "CREEP_G_001": "train",
+    "CREEP_G_002": "test",
+    "CREEP_G_003": "calibration",
+    "CREEP_G_004": "calibration",
+    "CREEP_G_005": "calibration",
+    "CREEP_G_006": "test",
+    "CREEP_G_007": "train",
+    "CREEP_G_008": "calibration",
+    "CREEP_G_009": "train",
+    "CREEP_G_010": "train",
+    "CREEP_G_011": "train",
+    "CREEP_G_012": "calibration",
+    "CREEP_G_013": "train",
+    "CREEP_G_014": "calibration",
+    "CREEP_G_015": "test",
+    "CREEP_G_016": "train",
+    "CREEP_G_017": "train",
+    "CREEP_G_018": "calibration",
+    "CREEP_G_019": "test",
+    "CREEP_G_020": "test",
+    "CREEP_G_021": "calibration",
+    "CREEP_G_022": "calibration",
+    "CREEP_G_023": "calibration",
+    "CREEP_G_024": "train",
+    "CREEP_G_025": "test",
+    "CREEP_G_026": "calibration",
+    "CREEP_G_027": "test",
+    "CREEP_G_028": "train",
+    "CREEP_G_029": "test",
+    "CREEP_G_030": "calibration",
+    "CREEP_G_031": "train",
+    "CREEP_G_032": "test",
+    "CREEP_G_033": "train",
+    "CREEP_G_034": "train",
+    "CREEP_G_035": "test",
+    "CREEP_G_036": "train",
+    "CREEP_G_037": "train",
+    "CREEP_G_038": "train",
+    "CREEP_G_039": "calibration",
+    "CREEP_G_040": "train",
+    "CREEP_G_041": "train",
+    "CREEP_G_042": "train",
+    "CREEP_G_043": "test",
+    "CREEP_G_044": "train",
+    "CREEP_G_045": "test",
+    "CREEP_G_046": "calibration",
+    "CREEP_G_047": "train",
+    "CREEP_G_048": "train",
+    "CREEP_G_049": "calibration",
+    "CREEP_G_050": "train",
+    "CREEP_G_051": "test",
+    "CREEP_G_052": "train",
+    "CREEP_G_053": "calibration",
+    "CREEP_G_054": "train",
+    "CREEP_G_055": "test",
+    "CREEP_G_056": "test",
+    "CREEP_G_057": "train",
+    "CREEP_G_058": "train",
+    "CREEP_G_059": "train",
+    "CREEP_G_060": "train",
+    "CREEP_G_061": "test",
+    "CREEP_G_062": "calibration",
+    "CREEP_G_063": "test",
+    "CREEP_G_064": "calibration",
+    "CREEP_G_065": "train",
+    "CREEP_G_066": "train",
+    "CREEP_G_067": "train",
+    "CREEP_G_068": "train",
+    "CREEP_G_069": "train",
+    "CREEP_G_070": "train",
+    "CREEP_G_071": "calibration",
+    "CREEP_G_072": "test",
+    "CREEP_G_073": "test",
+    "CREEP_G_074": "train",
+    "CREEP_G_075": "test",
+    "CREEP_G_076": "train",
+    "CREEP_G_077": "train",
+    "CREEP_G_078": "train",
+    "CREEP_G_079": "train",
+    "CREEP_G_080": "test",
+    "CREEP_G_081": "train",
+    "CREEP_G_082": "test",
+    "CREEP_G_083": "train",
+    "CREEP_G_084": "calibration",
+    "CREEP_G_085": "calibration",
+    "CREEP_G_086": "train",
+    "CREEP_G_087": "calibration",
+    "CREEP_G_088": "train",
+    "CREEP_G_089": "test",
+    "CREEP_G_090": "test",
+    "CREEP_G_091": "train",
+    "CREEP_G_092": "test",
+    "CREEP_G_093": "train",
+    "CREEP_G_094": "train",
+    "CREEP_G_095": "test",
+    "CREEP_G_096": "calibration",
+    "CREEP_G_097": "train",
+    "CREEP_G_098": "train",
+    "CREEP_G_099": "train",
+    "CREEP_G_100": "train",
+    "CREEP_G_101": "train",
+    "CREEP_G_102": "test",
+    "CREEP_G_103": "calibration",
+    "CREEP_G_104": "calibration",
+    "CREEP_G_105": "train",
+    "CREEP_G_106": "train",
+    "CREEP_G_107": "calibration",
+    "CREEP_G_108": "train",
+    "CREEP_G_109": "test",
+    "CREEP_G_110": "train",
+    "CREEP_G_111": "calibration",
+    "CREEP_G_112": "test",
+    "CREEP_G_113": "train",
+    "CREEP_G_114": "train",
+    "CREEP_G_115": "train",
+    "CREEP_G_116": "train",
+    "CREEP_G_117": "train",
+    "CREEP_G_118": "calibration",
+    "CREEP_G_119": "test",
+    "CREEP_G_120": "calibration",
+    "CREEP_G_121": "train",
+    "CREEP_G_122": "train",
+    "CREEP_G_123": "train",
+    "CREEP_G_124": "calibration",
+    "CREEP_G_125": "train",
+    "CREEP_G_126": "test",
+    "CREEP_G_127": "test",
+    "CREEP_G_128": "calibration",
+    "CREEP_G_129": "train",
+    "CREEP_G_130": "train",
+    "CREEP_G_131": "train",
+    "CREEP_G_132": "train",
+    "CREEP_G_133": "train",
+    "CREEP_G_134": "train",
+    "CREEP_G_135": "calibration",
+    "CREEP_G_136": "train",
+    "CREEP_G_137": "calibration",
+    "CREEP_G_138": "train",
+    "CREEP_G_139": "train",
+    "CREEP_G_140": "train",
+    "CREEP_G_141": "test",
+    "CREEP_G_142": "test",
+    "CREEP_G_143": "calibration",
+    "CREEP_G_144": "test",
+    "CREEP_G_145": "train",
+    "CREEP_G_146": "train",
+    "CREEP_G_147": "calibration",
+    "CREEP_G_148": "calibration",
+    "CREEP_G_149": "train",
+    "CREEP_G_150": "test",
+    "CREEP_G_151": "test",
+    "CREEP_G_152": "train",
+    "CREEP_G_153": "train"
+  }
+}

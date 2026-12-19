@@ -1,0 +1,2205 @@
+{
+  "calibration_summary": {
+    "alpha": 0.1,
+    "nominal_coverage": 0.9,
+    "calibration_rows": 268,
+    "calibration_groups": 54,
+    "clusters_present": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "selected_method": "group_weighted",
+    "selection_justification": "Primary steel data contain repeated treatments within grade-chemistry groups (1 to 48 rows/group in cal). Row-wise conformal violates within-group exchangeability by overweighting large groups; group_max guarantees simultaneous all-treatment coverage but is inflated by single extreme residuals (e.g. +/-710 MPa for UTS). group_weighted assigns equal total weight (1.0) per calibration group with finite-sample (G+1)/G adjustment, targeting 90% group-balanced coverage with practical engineering widths.",
+    "targets": {
+      "ys_mpa": {
+        "cal_mae": 119.8941,
+        "cal_median_abs_err": 86.9106,
+        "q_row_wise": 290.5416,
+        "q_group_weighted": 289.5347,
+        "q_group_max": 504.4198,
+        "selected_half_width": 289.5347,
+        "selected_full_width": 579.0695
+      },
+      "uts_mpa": {
+        "cal_mae": 104.6136,
+        "cal_median_abs_err": 67.6424,
+        "q_row_wise": 242.2255,
+        "q_group_weighted": 237.5567,
+        "q_group_max": 710.1278,
+        "selected_half_width": 237.5567,
+        "selected_full_width": 475.1133
+      },
+      "ductility_pct": {
+        "cal_mae": 3.1648,
+        "cal_median_abs_err": 2.1684,
+        "q_row_wise": 7.611,
+        "q_group_weighted": 8.6145,
+        "q_group_max": 12.4346,
+        "selected_half_width": 8.6145,
+        "selected_full_width": 17.229
+      }
+    }
+  },
+  "frozen_test_conformal_evaluation": {
+    "test_rows": 274,
+    "test_groups": 56,
+    "supported_clusters_test_rows": 272,
+    "supported_clusters_test_groups": 56,
+    "targets": {
+      "ys_mpa": {
+        "row_wise": {
+          "half_width": 290.5416,
+          "full_width": 581.0832,
+          "row_coverage": 0.8832,
+          "group_mean_coverage": 0.8677,
+          "group_simultaneous_coverage": 0.7143,
+          "slices": {
+            "near_le_0.05": {
+              "n_rows": 62,
+              "n_groups": 16,
+              "row_coverage": 0.9355,
+              "group_mean_coverage": 0.9574
+            },
+            "moderate_0.05_to_0.25": {
+              "n_rows": 189,
+              "n_groups": 33,
+              "row_coverage": 0.8942,
+              "group_mean_coverage": 0.9274
+            },
+            "distant_gt_0.25": {
+              "n_rows": 23,
+              "n_groups": 12,
+              "row_coverage": 0.6522,
+              "group_mean_coverage": 0.6389
+            },
+            "supported_clusters_0_to_10": {
+              "n_rows": 272,
+              "n_groups": 56,
+              "row_coverage": 0.8824,
+              "group_mean_coverage": 0.8677
+            }
+          }
+        },
+        "group_weighted": {
+          "half_width": 289.5347,
+          "full_width": 579.0694,
+          "row_coverage": 0.8832,
+          "group_mean_coverage": 0.8677,
+          "group_simultaneous_coverage": 0.7143,
+          "slices": {
+            "near_le_0.05": {
+              "n_rows": 62,
+              "n_groups": 16,
+              "row_coverage": 0.9355,
+              "group_mean_coverage": 0.9574
+            },
+            "moderate_0.05_to_0.25": {
+              "n_rows": 189,
+              "n_groups": 33,
+              "row_coverage": 0.8942,
+              "group_mean_coverage": 0.9274
+            },
+            "distant_gt_0.25": {
+              "n_rows": 23,
+              "n_groups": 12,
+              "row_coverage": 0.6522,
+              "group_mean_coverage": 0.6389
+            },
+            "supported_clusters_0_to_10": {
+              "n_rows": 272,
+              "n_groups": 56,
+              "row_coverage": 0.8824,
+              "group_mean_coverage": 0.8677
+            }
+          }
+        },
+        "group_max": {
+          "half_width": 504.4198,
+          "full_width": 1008.8396,
+          "row_coverage": 0.9818,
+          "group_mean_coverage": 0.9752,
+          "group_simultaneous_coverage": 0.9286,
+          "slices": {
+            "near_le_0.05": {
+              "n_rows": 62,
+              "n_groups": 16,
+              "row_coverage": 1.0,
+              "group_mean_coverage": 1.0
+            },
+            "moderate_0.05_to_0.25": {
+              "n_rows": 189,
+              "n_groups": 33,
+              "row_coverage": 0.9841,
+              "group_mean_coverage": 0.9882
+            },
+            "distant_gt_0.25": {
+              "n_rows": 23,
+              "n_groups": 12,
+              "row_coverage": 0.913,
+              "group_mean_coverage": 0.9167
+            },
+            "supported_clusters_0_to_10": {
+              "n_rows": 272,
+              "n_groups": 56,
+              "row_coverage": 0.9816,
+              "group_mean_coverage": 0.9752
+            }
+          }
+        }
+      },
+      "uts_mpa": {
+        "row_wise": {
+          "half_width": 242.2255,
+          "full_width": 484.451,
+          "row_coverage": 0.9088,
+          "group_mean_coverage": 0.8977,
+          "group_simultaneous_coverage": 0.7679,
+          "slices": {
+            "near_le_0.05": {
+              "n_rows": 62,
+              "n_groups": 16,
+              "row_coverage": 0.9355,
+              "group_mean_coverage": 0.8906
+            },
+            "moderate_0.05_to_0.25": {
+              "n_rows": 189,
+              "n_groups": 33,
+              "row_coverage": 0.9153,
+              "group_mean_coverage": 0.9603
+            },
+            "distant_gt_0.25": {
+              "n_rows": 23,
+              "n_groups": 12,
+              "row_coverage": 0.7826,
+              "group_mean_coverage": 0.7222
+            },
+            "supported_clusters_0_to_10": {
+              "n_rows": 272,
+              "n_groups": 56,
+              "row_coverage": 0.9081,
+              "group_mean_coverage": 0.8977
+            }
+          }
+        },
+        "group_weighted": {
+          "half_width": 237.5567,
+          "full_width": 475.1134,
+          "row_coverage": 0.9015,
+          "group_mean_coverage": 0.8945,
+          "group_simultaneous_coverage": 0.75,
+          "slices": {
+            "near_le_0.05": {
+              "n_rows": 62,
+              "n_groups": 16,
+              "row_coverage": 0.9355,
+              "group_mean_coverage": 0.8906
+            },
+            "moderate_0.05_to_0.25": {
+              "n_rows": 189,
+              "n_groups": 33,
+              "row_coverage": 0.9048,
+              "group_mean_coverage": 0.9548
+            },
+            "distant_gt_0.25": {
+              "n_rows": 23,
+              "n_groups": 12,
+              "row_coverage": 0.7826,
+              "group_mean_coverage": 0.7222
+            },
+            "supported_clusters_0_to_10": {
+              "n_rows": 272,
+              "n_groups": 56,
+              "row_coverage": 0.9007,
+              "group_mean_coverage": 0.8945
+            }
+          }
+        },
+        "group_max": {
+          "half_width": 710.1278,
+          "full_width": 1420.2556,
+          "row_coverage": 0.9927,
+          "group_mean_coverage": 0.9821,
+          "group_simultaneous_coverage": 0.9821,
+          "slices": {
+            "near_le_0.05": {
+              "n_rows": 62,
+              "n_groups": 16,
+              "row_coverage": 1.0,
+              "group_mean_coverage": 1.0
+            },
+            "moderate_0.05_to_0.25": {
+              "n_rows": 189,
+              "n_groups": 33,
+              "row_coverage": 1.0,
+              "group_mean_coverage": 1.0
+            },
+            "distant_gt_0.25": {
+              "n_rows": 23,
+              "n_groups": 12,
+              "row_coverage": 0.913,
+              "group_mean_coverage": 0.9167
+            },
+            "supported_clusters_0_to_10": {
+              "n_rows": 272,
+              "n_groups": 56,
+              "row_coverage": 0.9926,
+              "group_mean_coverage": 0.9821
+            }
+          }
+        }
+      },
+      "ductility_pct": {
+        "row_wise": {
+          "half_width": 7.611,
+          "full_width": 15.222,
+          "row_coverage": 0.9453,
+          "group_mean_coverage": 0.9062,
+          "group_simultaneous_coverage": 0.8571,
+          "slices": {
+            "near_le_0.05": {
+              "n_rows": 62,
+              "n_groups": 16,
+              "row_coverage": 0.9839,
+              "group_mean_coverage": 0.9375
+            },
+            "moderate_0.05_to_0.25": {
+              "n_rows": 189,
+              "n_groups": 33,
+              "row_coverage": 0.9524,
+              "group_mean_coverage": 0.9596
+            },
+            "distant_gt_0.25": {
+              "n_rows": 23,
+              "n_groups": 12,
+              "row_coverage": 0.7826,
+              "group_mean_coverage": 0.75
+            },
+            "supported_clusters_0_to_10": {
+              "n_rows": 272,
+              "n_groups": 56,
+              "row_coverage": 0.9449,
+              "group_mean_coverage": 0.9062
+            }
+          }
+        },
+        "group_weighted": {
+          "half_width": 8.6145,
+          "full_width": 17.229,
+          "row_coverage": 0.9672,
+          "group_mean_coverage": 0.9335,
+          "group_simultaneous_coverage": 0.8929,
+          "slices": {
+            "near_le_0.05": {
+              "n_rows": 62,
+              "n_groups": 16,
+              "row_coverage": 0.9839,
+              "group_mean_coverage": 0.9375
+            },
+            "moderate_0.05_to_0.25": {
+              "n_rows": 189,
+              "n_groups": 33,
+              "row_coverage": 0.9735,
+              "group_mean_coverage": 0.9882
+            },
+            "distant_gt_0.25": {
+              "n_rows": 23,
+              "n_groups": 12,
+              "row_coverage": 0.8696,
+              "group_mean_coverage": 0.8056
+            },
+            "supported_clusters_0_to_10": {
+              "n_rows": 272,
+              "n_groups": 56,
+              "row_coverage": 0.9669,
+              "group_mean_coverage": 0.9335
+            }
+          }
+        },
+        "group_max": {
+          "half_width": 12.4346,
+          "full_width": 24.8692,
+          "row_coverage": 0.9891,
+          "group_mean_coverage": 0.9583,
+          "group_simultaneous_coverage": 0.9464,
+          "slices": {
+            "near_le_0.05": {
+              "n_rows": 62,
+              "n_groups": 16,
+              "row_coverage": 1.0,
+              "group_mean_coverage": 1.0
+            },
+            "moderate_0.05_to_0.25": {
+              "n_rows": 189,
+              "n_groups": 33,
+              "row_coverage": 1.0,
+              "group_mean_coverage": 1.0
+            },
+            "distant_gt_0.25": {
+              "n_rows": 23,
+              "n_groups": 12,
+              "row_coverage": 0.8696,
+              "group_mean_coverage": 0.8056
+            },
+            "supported_clusters_0_to_10": {
+              "n_rows": 272,
+              "n_groups": 56,
+              "row_coverage": 0.989,
+              "group_mean_coverage": 0.9583
+            }
+          }
+        }
+      }
+    }
+  },
+  "applicability_thresholds": {
+    "overall_linf_low_support_q90": 0.258,
+    "overall_linf_unsupported_q99": 1.6058,
+    "same_cluster_linf_low_support_q90": 0.35,
+    "same_cluster_linf_unsupported_q99": 5.12,
+    "fe_min_wt_pct": 50.0,
+    "comp_sum_min_wt_pct": 98.5,
+    "comp_sum_max_wt_pct": 101.5,
+    "blocked_clusters": [
+      11
+    ]
+  },
+  "calibration_ood_tier_counts": {
+    "supported": 134,
+    "low_support": 126,
+    "unsupported": 8
+  },
+  "test_ood_tier_summary": {
+    "supported": {
+      "n_rows": 203,
+      "ys_mae": 111.63,
+      "uts_mae": 101.16,
+      "ductility_mae": 2.49
+    },
+    "low_support": {
+      "n_rows": 62,
+      "ys_mae": 150.81,
+      "uts_mae": 164.35,
+      "ductility_mae": 3.55
+    },
+    "unsupported": {
+      "n_rows": 9,
+      "ys_mae": 287.57,
+      "uts_mae": 163.33,
+      "ductility_mae": 9.57
+    }
+  },
+  "offline_vs_engine_max_abs_diff": {
+    "ys_mpa": 0.0004999999999881766,
+    "uts_mpa": 0.00049740242786811,
+    "ductility_pct": 0.0004960000000018283
+  },
+  "global_explanations": {
+    "ys_mpa": {
+      "method": "mean_abs_tree_path_on_train",
+      "category_importance_share_pct": {
+        "processing": 51.65,
+        "chemistry": 23.78,
+        "descriptors": 24.56
+      },
+      "top_15_features": [
+        {
+          "feature": "route_tempered",
+          "category": "processing",
+          "mean_abs_contribution": 97.2617,
+          "share_pct": 22.86
+        },
+        {
+          "feature": "cluster_id",
+          "category": "processing",
+          "mean_abs_contribution": 29.9326,
+          "share_pct": 7.04
+        },
+        {
+          "feature": "quench_medium",
+          "category": "processing",
+          "mean_abs_contribution": 26.6213,
+          "share_pct": 6.26
+        },
+        {
+          "feature": "Si",
+          "category": "chemistry",
+          "mean_abs_contribution": 19.4494,
+          "share_pct": 4.57
+        },
+        {
+          "feature": "route_quenched",
+          "category": "processing",
+          "mean_abs_contribution": 18.3235,
+          "share_pct": 4.31
+        },
+        {
+          "feature": "mixing_entropy_r",
+          "category": "descriptors",
+          "mean_abs_contribution": 18.1338,
+          "share_pct": 4.26
+        },
+        {
+          "feature": "carbide_formers_wt_pct",
+          "category": "descriptors",
+          "mean_abs_contribution": 14.83,
+          "share_pct": 3.49
+        },
+        {
+          "feature": "Mo",
+          "category": "chemistry",
+          "mean_abs_contribution": 13.3289,
+          "share_pct": 3.13
+        },
+        {
+          "feature": "cr_eq_schaeffler",
+          "category": "descriptors",
+          "mean_abs_contribution": 12.41,
+          "share_pct": 2.92
+        },
+        {
+          "feature": "Fe",
+          "category": "chemistry",
+          "mean_abs_contribution": 12.142,
+          "share_pct": 2.85
+        },
+        {
+          "feature": "total_alloying_wt_pct",
+          "category": "descriptors",
+          "mean_abs_contribution": 11.9839,
+          "share_pct": 2.82
+        },
+        {
+          "feature": "Al",
+          "category": "chemistry",
+          "mean_abs_contribution": 11.6621,
+          "share_pct": 2.74
+        },
+        {
+          "feature": "route_carburized",
+          "category": "processing",
+          "mean_abs_contribution": 11.0341,
+          "share_pct": 2.59
+        },
+        {
+          "feature": "Co",
+          "category": "chemistry",
+          "mean_abs_contribution": 10.1443,
+          "share_pct": 2.38
+        },
+        {
+          "feature": "route_cold_worked",
+          "category": "processing",
+          "mean_abs_contribution": 9.665,
+          "share_pct": 2.27
+        }
+      ],
+      "note": "Feature contributions reflect statistical model associations across correlated steel chemistry, processing, and descriptor variables, not causal metallurgical laws."
+    },
+    "uts_mpa": {
+      "method": "mean_abs_tree_path_on_train",
+      "category_importance_share_pct": {
+        "processing": 49.89,
+        "chemistry": 23.27,
+        "descriptors": 26.85
+      },
+      "top_15_features": [
+        {
+          "feature": "route_tempered",
+          "category": "processing",
+          "mean_abs_contribution": 48.2464,
+          "share_pct": 11.11
+        },
+        {
+          "feature": "cluster_id",
+          "category": "processing",
+          "mean_abs_contribution": 35.3321,
+          "share_pct": 8.13
+        },
+        {
+          "feature": "quench_medium",
+          "category": "processing",
+          "mean_abs_contribution": 29.4987,
+          "share_pct": 6.79
+        },
+        {
+          "feature": "route_quenched",
+          "category": "processing",
+          "mean_abs_contribution": 21.1383,
+          "share_pct": 4.87
+        },
+        {
+          "feature": "route_carburized",
+          "category": "processing",
+          "mean_abs_contribution": 20.5557,
+          "share_pct": 4.73
+        },
+        {
+          "feature": "cooling_mode",
+          "category": "processing",
+          "mean_abs_contribution": 19.6618,
+          "share_pct": 4.53
+        },
+        {
+          "feature": "Mo",
+          "category": "chemistry",
+          "mean_abs_contribution": 14.8642,
+          "share_pct": 3.42
+        },
+        {
+          "feature": "Si",
+          "category": "chemistry",
+          "mean_abs_contribution": 14.7177,
+          "share_pct": 3.39
+        },
+        {
+          "feature": "mixing_entropy_r",
+          "category": "descriptors",
+          "mean_abs_contribution": 13.4534,
+          "share_pct": 3.1
+        },
+        {
+          "feature": "route_mock_or_pseudo_carburized",
+          "category": "processing",
+          "mean_abs_contribution": 13.3655,
+          "share_pct": 3.08
+        },
+        {
+          "feature": "route_normalized",
+          "category": "processing",
+          "mean_abs_contribution": 13.2516,
+          "share_pct": 3.05
+        },
+        {
+          "feature": "total_alloying_wt_pct",
+          "category": "descriptors",
+          "mean_abs_contribution": 12.302,
+          "share_pct": 2.83
+        },
+        {
+          "feature": "ce_iiw_wt_pct",
+          "category": "descriptors",
+          "mean_abs_contribution": 12.0704,
+          "share_pct": 2.78
+        },
+        {
+          "feature": "carbide_formers_wt_pct",
+          "category": "descriptors",
+          "mean_abs_contribution": 11.8822,
+          "share_pct": 2.74
+        },
+        {
+          "feature": "Ni",
+          "category": "chemistry",
+          "mean_abs_contribution": 11.551,
+          "share_pct": 2.66
+        }
+      ],
+      "note": "Feature contributions reflect statistical model associations across correlated steel chemistry, processing, and descriptor variables, not causal metallurgical laws."
+    },
+    "ductility_pct": {
+      "method": "mean_abs_treeshap_on_train",
+      "category_importance_share_pct": {
+        "processing": 45.03,
+        "chemistry": 19.21,
+        "descriptors": 35.74
+      },
+      "top_15_features": [
+        {
+          "feature": "route_cold_worked",
+          "category": "processing",
+          "mean_abs_contribution": 1.1718,
+          "share_pct": 13.27
+        },
+        {
+          "feature": "cluster_id",
+          "category": "processing",
+          "mean_abs_contribution": 1.1124,
+          "share_pct": 12.6
+        },
+        {
+          "feature": "Fe",
+          "category": "chemistry",
+          "mean_abs_contribution": 1.0288,
+          "share_pct": 11.65
+        },
+        {
+          "feature": "ce_iiw_wt_pct",
+          "category": "descriptors",
+          "mean_abs_contribution": 0.7234,
+          "share_pct": 8.19
+        },
+        {
+          "feature": "mixing_entropy_r",
+          "category": "descriptors",
+          "mean_abs_contribution": 0.7091,
+          "share_pct": 8.03
+        },
+        {
+          "feature": "mean_electronegativity",
+          "category": "descriptors",
+          "mean_abs_contribution": 0.5158,
+          "share_pct": 5.84
+        },
+        {
+          "feature": "route_annealed",
+          "category": "processing",
+          "mean_abs_contribution": 0.4149,
+          "share_pct": 4.7
+        },
+        {
+          "feature": "route_carburized",
+          "category": "processing",
+          "mean_abs_contribution": 0.3288,
+          "share_pct": 3.72
+        },
+        {
+          "feature": "route_grade_spec_only",
+          "category": "processing",
+          "mean_abs_contribution": 0.2461,
+          "share_pct": 2.79
+        },
+        {
+          "feature": "ni_eq_schaeffler",
+          "category": "descriptors",
+          "mean_abs_contribution": 0.219,
+          "share_pct": 2.48
+        },
+        {
+          "feature": "pcm_ito_bessyo_wt_pct",
+          "category": "descriptors",
+          "mean_abs_contribution": 0.2099,
+          "share_pct": 2.38
+        },
+        {
+          "feature": "mean_vec",
+          "category": "descriptors",
+          "mean_abs_contribution": 0.2027,
+          "share_pct": 2.3
+        },
+        {
+          "feature": "route_tempered",
+          "category": "processing",
+          "mean_abs_contribution": 0.1806,
+          "share_pct": 2.05
+        },
+        {
+          "feature": "cooling_mode",
+          "category": "processing",
+          "mean_abs_contribution": 0.1764,
+          "share_pct": 2.0
+        },
+        {
+          "feature": "Mn",
+          "category": "chemistry",
+          "mean_abs_contribution": 0.137,
+          "share_pct": 1.55
+        }
+      ],
+      "note": "Feature contributions reflect statistical model associations across correlated steel chemistry, processing, and descriptor variables, not causal metallurgical laws."
+    }
+  },
+  "scenarios": {
+    "supported_test_example": {
+      "record_id": "STEEL_0095",
+      "grade": "AISI 4150H Steel",
+      "cluster_id": 6,
+      "measured": {
+        "ys_mpa": 1105.0,
+        "uts_mpa": 1205.0,
+        "ductility_pct": 14.0
+      },
+      "engine_output": {
+        "status": "ok",
+        "reliable_inference_allowed": true,
+        "applicability": {
+          "status": "supported",
+          "reliable_inference_allowed": true,
+          "reasons": [
+            "Within train element ranges, Cluster 6 is supported, overall L_inf=0.100 wt.%, and same-cluster L_inf=0.100 wt.%."
+          ],
+          "overall_linf_wt_pct": 0.1,
+          "same_cluster_linf_wt_pct": 0.1,
+          "out_of_range_elements": [],
+          "nearest_train_references": [
+            {
+              "record_id": "STEEL_0067",
+              "grade_name_raw": "AISI 4140H Steel",
+              "cluster_id": 4,
+              "processing_condition_raw": "Normalized At 870C (1600F), Air Cooled, 25 mm (1 In.) Round",
+              "linf_wt_pct": 0.1,
+              "measured_ys_mpa": 655.0,
+              "measured_uts_mpa": 1020.0,
+              "measured_ductility_pct": 17.0
+            },
+            {
+              "record_id": "STEEL_0066",
+              "grade_name_raw": "AISI 4140H Steel",
+              "cluster_id": 6,
+              "processing_condition_raw": "Oil Quenched 845C (1550F), Tempered 540C (1000F), 50 mm (2 In.) Round",
+              "linf_wt_pct": 0.1,
+              "measured_ys_mpa": 800.0,
+              "measured_uts_mpa": 965.0,
+              "measured_ductility_pct": 17.0
+            },
+            {
+              "record_id": "STEEL_0071",
+              "grade_name_raw": "AISI 4140H Steel",
+              "cluster_id": 7,
+              "processing_condition_raw": "Annealed 815C",
+              "linf_wt_pct": 0.1,
+              "measured_ys_mpa": 420.0,
+              "measured_uts_mpa": 655.0,
+              "measured_ductility_pct": 25.0
+            }
+          ]
+        },
+        "physical_validity": {
+          "is_physically_consistent": true,
+          "warnings": []
+        },
+        "predictions": {
+          "ys_mpa": {
+            "value": 930.471,
+            "unit": "MPa",
+            "calibrated_interval_90": {
+              "nominal_coverage": 0.9,
+              "method": "group_weighted",
+              "half_width": 289.53,
+              "lower": 640.94,
+              "upper": 1220.01,
+              "note": "Group-weighted 90% split-conformal interval calibrated on Clusters 0-10; nominal coverage is NOT guaranteed under chemistry/processing distribution shift."
+            },
+            "interval_unavailable_reason": null,
+            "local_explanation": {
+              "method": "exact_tree_path_saabas",
+              "baseline_prediction": 620.2143,
+              "raw_prediction": 930.4708,
+              "additivity_residual": 0.0,
+              "category_net_contributions": {
+                "chemistry": 55.0514,
+                "descriptors": 127.2967,
+                "processing": 127.9084
+              },
+              "top_contributions": [
+                {
+                  "feature": "route_tempered",
+                  "category": "processing",
+                  "contribution": 89.9003
+                },
+                {
+                  "feature": "carbide_formers_wt_pct",
+                  "category": "descriptors",
+                  "contribution": 52.7742
+                },
+                {
+                  "feature": "cr_eq_schaeffler",
+                  "category": "descriptors",
+                  "contribution": 37.8757
+                },
+                {
+                  "feature": "quench_medium",
+                  "category": "processing",
+                  "contribution": 33.9707
+                },
+                {
+                  "feature": "Si",
+                  "category": "chemistry",
+                  "contribution": 24.1212
+                },
+                {
+                  "feature": "mixing_entropy_r",
+                  "category": "descriptors",
+                  "contribution": 22.5343
+                },
+                {
+                  "feature": "cluster_id",
+                  "category": "processing",
+                  "contribution": -21.0374
+                },
+                {
+                  "feature": "route_quenched",
+                  "category": "processing",
+                  "contribution": 19.4774
+                }
+              ],
+              "chemistry_contributions": [
+                {
+                  "feature": "Si",
+                  "contribution": 24.1212
+                },
+                {
+                  "feature": "Cr",
+                  "contribution": 17.8562
+                },
+                {
+                  "feature": "Mo",
+                  "contribution": 13.6907
+                },
+                {
+                  "feature": "Fe",
+                  "contribution": 5.7525
+                },
+                {
+                  "feature": "Al",
+                  "contribution": -5.7314
+                },
+                {
+                  "feature": "Co",
+                  "contribution": -5.0103
+                }
+              ],
+              "processing_contributions": [
+                {
+                  "feature": "route_tempered",
+                  "contribution": 89.9003
+                },
+                {
+                  "feature": "quench_medium",
+                  "contribution": 33.9707
+                },
+                {
+                  "feature": "cluster_id",
+                  "contribution": -21.0374
+                },
+                {
+                  "feature": "route_quenched",
+                  "contribution": 19.4774
+                },
+                {
+                  "feature": "cooling_mode",
+                  "contribution": 7.8363
+                },
+                {
+                  "feature": "route_normalized",
+                  "contribution": -6.8075
+                }
+              ],
+              "note": "Feature contributions reflect statistical model associations across correlated steel chemistry, processing, and descriptor variables, not causal metallurgical laws."
+            },
+            "model_id": "steel_ys_mpa_v1",
+            "model_version": "1.0.0-phase2"
+          },
+          "uts_mpa": {
+            "value": 1051.685,
+            "unit": "MPa",
+            "calibrated_interval_90": {
+              "nominal_coverage": 0.9,
+              "method": "group_weighted",
+              "half_width": 237.56,
+              "lower": 814.13,
+              "upper": 1289.24,
+              "note": "Group-weighted 90% split-conformal interval calibrated on Clusters 0-10; nominal coverage is NOT guaranteed under chemistry/processing distribution shift."
+            },
+            "interval_unavailable_reason": null,
+            "local_explanation": {
+              "method": "exact_tree_path_saabas",
+              "baseline_prediction": 825.3443,
+              "raw_prediction": 1051.6847,
+              "additivity_residual": 0.0,
+              "category_net_contributions": {
+                "chemistry": 50.2289,
+                "descriptors": 71.7466,
+                "processing": 104.3649
+              },
+              "top_contributions": [
+                {
+                  "feature": "quench_medium",
+                  "category": "processing",
+                  "contribution": 43.1861
+                },
+                {
+                  "feature": "route_tempered",
+                  "category": "processing",
+                  "contribution": 39.6392
+                },
+                {
+                  "feature": "carbide_formers_wt_pct",
+                  "category": "descriptors",
+                  "contribution": 36.6183
+                },
+                {
+                  "feature": "route_quenched",
+                  "category": "processing",
+                  "contribution": 24.598
+                },
+                {
+                  "feature": "Mo",
+                  "category": "chemistry",
+                  "contribution": 19.5271
+                },
+                {
+                  "feature": "cr_eq_schaeffler",
+                  "category": "descriptors",
+                  "contribution": 19.3086
+                },
+                {
+                  "feature": "cooling_mode",
+                  "category": "processing",
+                  "contribution": 19.1371
+                },
+                {
+                  "feature": "Cr",
+                  "category": "chemistry",
+                  "contribution": 14.6259
+                }
+              ],
+              "chemistry_contributions": [
+                {
+                  "feature": "Mo",
+                  "contribution": 19.5271
+                },
+                {
+                  "feature": "Cr",
+                  "contribution": 14.6259
+                },
+                {
+                  "feature": "Fe",
+                  "contribution": 10.2136
+                },
+                {
+                  "feature": "Si",
+                  "contribution": 10.0729
+                },
+                {
+                  "feature": "Ni",
+                  "contribution": -6.5259
+                },
+                {
+                  "feature": "Mn",
+                  "contribution": 3.5916
+                }
+              ],
+              "processing_contributions": [
+                {
+                  "feature": "quench_medium",
+                  "contribution": 43.1861
+                },
+                {
+                  "feature": "route_tempered",
+                  "contribution": 39.6392
+                },
+                {
+                  "feature": "route_quenched",
+                  "contribution": 24.598
+                },
+                {
+                  "feature": "cooling_mode",
+                  "contribution": 19.1371
+                },
+                {
+                  "feature": "cluster_id",
+                  "contribution": -10.6098
+                },
+                {
+                  "feature": "route_carburized",
+                  "contribution": -7.4343
+                }
+              ],
+              "note": "Feature contributions reflect statistical model associations across correlated steel chemistry, processing, and descriptor variables, not causal metallurgical laws."
+            },
+            "model_id": "steel_uts_mpa_v1",
+            "model_version": "1.0.0-phase2"
+          },
+          "ductility_pct": {
+            "value": 17.904,
+            "unit": "%",
+            "calibrated_interval_90": {
+              "nominal_coverage": 0.9,
+              "method": "group_weighted",
+              "half_width": 8.61,
+              "lower": 9.29,
+              "upper": 26.52,
+              "note": "Group-weighted 90% split-conformal interval calibrated on Clusters 0-10; nominal coverage is NOT guaranteed under chemistry/processing distribution shift."
+            },
+            "interval_unavailable_reason": null,
+            "local_explanation": {
+              "method": "exact_treeshap",
+              "baseline_prediction": 19.1692,
+              "raw_prediction": 17.9041,
+              "additivity_residual": 7e-06,
+              "category_net_contributions": {
+                "chemistry": -0.8702,
+                "descriptors": -1.887,
+                "processing": 1.492
+              },
+              "top_contributions": [
+                {
+                  "feature": "ce_iiw_wt_pct",
+                  "category": "descriptors",
+                  "contribution": -0.9551
+                },
+                {
+                  "feature": "Fe",
+                  "category": "chemistry",
+                  "contribution": -0.7595
+                },
+                {
+                  "feature": "cluster_id",
+                  "category": "processing",
+                  "contribution": 0.6683
+                },
+                {
+                  "feature": "mixing_entropy_r",
+                  "category": "descriptors",
+                  "contribution": -0.5926
+                },
+                {
+                  "feature": "route_cold_worked",
+                  "category": "processing",
+                  "contribution": 0.5172
+                },
+                {
+                  "feature": "mean_vec",
+                  "category": "descriptors",
+                  "contribution": 0.2943
+                },
+                {
+                  "feature": "route_annealed",
+                  "category": "processing",
+                  "contribution": -0.2278
+                },
+                {
+                  "feature": "route_carburized",
+                  "category": "processing",
+                  "contribution": 0.1564
+                }
+              ],
+              "chemistry_contributions": [
+                {
+                  "feature": "Fe",
+                  "contribution": -0.7595
+                },
+                {
+                  "feature": "Cr",
+                  "contribution": -0.0589
+                },
+                {
+                  "feature": "P",
+                  "contribution": 0.0541
+                },
+                {
+                  "feature": "Si",
+                  "contribution": -0.0422
+                },
+                {
+                  "feature": "C",
+                  "contribution": -0.0416
+                },
+                {
+                  "feature": "Mn",
+                  "contribution": -0.0409
+                }
+              ],
+              "processing_contributions": [
+                {
+                  "feature": "cluster_id",
+                  "contribution": 0.6683
+                },
+                {
+                  "feature": "route_cold_worked",
+                  "contribution": 0.5172
+                },
+                {
+                  "feature": "route_annealed",
+                  "contribution": -0.2278
+                },
+                {
+                  "feature": "route_carburized",
+                  "contribution": 0.1564
+                },
+                {
+                  "feature": "cooling_mode",
+                  "contribution": 0.1561
+                },
+                {
+                  "feature": "route_tempered",
+                  "contribution": 0.1535
+                }
+              ],
+              "note": "Feature contributions reflect statistical model associations across correlated steel chemistry, processing, and descriptor variables, not causal metallurgical laws."
+            },
+            "model_id": "steel_ductility_pct_v1",
+            "model_version": "1.0.0-phase2"
+          }
+        },
+        "nearest_experimental_references": [
+          {
+            "record_id": "STEEL_0067",
+            "grade_name_raw": "AISI 4140H Steel",
+            "cluster_id": 4,
+            "processing_condition_raw": "Normalized At 870C (1600F), Air Cooled, 25 mm (1 In.) Round",
+            "linf_wt_pct": 0.1,
+            "measured_ys_mpa": 655.0,
+            "measured_uts_mpa": 1020.0,
+            "measured_ductility_pct": 17.0
+          },
+          {
+            "record_id": "STEEL_0066",
+            "grade_name_raw": "AISI 4140H Steel",
+            "cluster_id": 6,
+            "processing_condition_raw": "Oil Quenched 845C (1550F), Tempered 540C (1000F), 50 mm (2 In.) Round",
+            "linf_wt_pct": 0.1,
+            "measured_ys_mpa": 800.0,
+            "measured_uts_mpa": 965.0,
+            "measured_ductility_pct": 17.0
+          },
+          {
+            "record_id": "STEEL_0071",
+            "grade_name_raw": "AISI 4140H Steel",
+            "cluster_id": 7,
+            "processing_condition_raw": "Annealed 815C",
+            "linf_wt_pct": 0.1,
+            "measured_ys_mpa": 420.0,
+            "measured_uts_mpa": 655.0,
+            "measured_ductility_pct": 25.0
+          }
+        ],
+        "provenance": {
+          "engine_id": "primary_steel_engine_v1",
+          "registry_version": "1.0.0-phase3",
+          "dataset_id": "birbilis_steel_2025",
+          "dataset_clean_sha256": "66dfbd110e187ede63f13155db6e28be3f84b64967a485376b7241364ebcf286",
+          "split_manifest_sha256": "34e7f82db80da73fdd1157876de4ec8cf75da1688e40e7653669e818c757b3a4",
+          "calibration_rows": 268,
+          "calibration_groups": 54
+        },
+        "disclaimer": "Research screening estimate only. Not a structural certification, design allowable, or substitute for experimental mechanical testing."
+      }
+    },
+    "blocked_cluster11_ys_gt_uts": {
+      "record_id": "STEEL_1249",
+      "grade": "ASTM A678 Steel",
+      "cluster_id": 11,
+      "engine_output": {
+        "status": "blocked_unsupported",
+        "reliable_inference_allowed": false,
+        "applicability": {
+          "status": "unsupported",
+          "reliable_inference_allowed": false,
+          "reasons": [
+            "Cluster 11 (C11: Plate - as-rolled/grade spec [INSUFFICIENT COVERAGE: 2 GROUPS]) has only 2 connected groups in the dataset and 0 calibration records; reliable inference and design are blocked."
+          ],
+          "overall_linf_wt_pct": 0.225,
+          "same_cluster_linf_wt_pct": 0.275,
+          "out_of_range_elements": [],
+          "nearest_train_references": [
+            {
+              "record_id": "STEEL_1215",
+              "grade_name_raw": "ASTM A131 Steel",
+              "cluster_id": 1,
+              "processing_condition_raw": "Grade Ah32",
+              "linf_wt_pct": 0.225,
+              "measured_ys_mpa": 315.0,
+              "measured_uts_mpa": 470.0,
+              "measured_ductility_pct": 19.0
+            },
+            {
+              "record_id": "STEEL_1168",
+              "grade_name_raw": "ASTM A131 Steel",
+              "cluster_id": 1,
+              "processing_condition_raw": "Grade Dh36",
+              "linf_wt_pct": 0.225,
+              "measured_ys_mpa": 350.0,
+              "measured_uts_mpa": 490.0,
+              "measured_ductility_pct": 19.0
+            },
+            {
+              "record_id": "STEEL_1337",
+              "grade_name_raw": "ASTM A724 Carbon Steel",
+              "cluster_id": 1,
+              "processing_condition_raw": "Grade C",
+              "linf_wt_pct": 0.255,
+              "measured_ys_mpa": 485.0,
+              "measured_uts_mpa": 620.0,
+              "measured_ductility_pct": 19.0
+            }
+          ]
+        },
+        "physical_validity": {
+          "is_physically_consistent": false,
+          "warnings": [
+            "Physical consistency violation: predicted YS (676.82 MPa) > predicted UTS (650.87 MPa). Raw predictions preserved without clipping."
+          ]
+        },
+        "predictions": {
+          "ys_mpa": {
+            "value": 676.82,
+            "unit": "MPa",
+            "calibrated_interval_90": null,
+            "interval_unavailable_reason": "Calibrated interval suppressed because query is unsupported or in blocked Cluster 11.",
+            "local_explanation": {
+              "method": "exact_tree_path_saabas",
+              "baseline_prediction": 620.2143,
+              "raw_prediction": 676.8204,
+              "additivity_residual": 0.0,
+              "category_net_contributions": {
+                "chemistry": -7.7609,
+                "descriptors": -2.8388,
+                "processing": 67.2059
+              },
+              "top_contributions": [
+                {
+                  "feature": "cluster_id",
+                  "category": "processing",
+                  "contribution": 233.3677
+                },
+                {
+                  "feature": "route_tempered",
+                  "category": "processing",
+                  "contribution": -106.6471
+                },
+                {
+                  "feature": "quench_medium",
+                  "category": "processing",
+                  "contribution": -22.9412
+                },
+                {
+                  "feature": "route_quenched",
+                  "category": "processing",
+                  "contribution": -16.0923
+                },
+                {
+                  "feature": "route_carburized",
+                  "category": "processing",
+                  "contribution": -10.142
+                },
+                {
+                  "feature": "route_mock_or_pseudo_carburized",
+                  "category": "processing",
+                  "contribution": -6.7781
+                },
+                {
+                  "feature": "Al",
+                  "category": "chemistry",
+                  "contribution": -6.2161
+                },
+                {
+                  "feature": "Co",
+                  "category": "chemistry",
+                  "contribution": -5.2418
+                }
+              ],
+              "chemistry_contributions": [
+                {
+                  "feature": "Al",
+                  "contribution": -6.2161
+                },
+                {
+                  "feature": "Co",
+                  "contribution": -5.2418
+                },
+                {
+                  "feature": "Fe",
+                  "contribution": 4.7744
+                },
+                {
+                  "feature": "Si",
+                  "contribution": 2.0944
+                },
+                {
+                  "feature": "P",
+                  "contribution": -1.4257
+                },
+                {
+                  "feature": "Cr",
+                  "contribution": 1.1816
+                }
+              ],
+              "processing_contributions": [
+                {
+                  "feature": "cluster_id",
+                  "contribution": 233.3677
+                },
+                {
+                  "feature": "route_tempered",
+                  "contribution": -106.6471
+                },
+                {
+                  "feature": "quench_medium",
+                  "contribution": -22.9412
+                },
+                {
+                  "feature": "route_quenched",
+                  "contribution": -16.0923
+                },
+                {
+                  "feature": "route_carburized",
+                  "contribution": -10.142
+                },
+                {
+                  "feature": "route_mock_or_pseudo_carburized",
+                  "contribution": -6.7781
+                }
+              ],
+              "note": "Feature contributions reflect statistical model associations across correlated steel chemistry, processing, and descriptor variables, not causal metallurgical laws."
+            },
+            "model_id": "steel_ys_mpa_v1",
+            "model_version": "1.0.0-phase2"
+          },
+          "uts_mpa": {
+            "value": 650.869,
+            "unit": "MPa",
+            "calibrated_interval_90": null,
+            "interval_unavailable_reason": "Calibrated interval suppressed because query is unsupported or in blocked Cluster 11.",
+            "local_explanation": {
+              "method": "exact_tree_path_saabas",
+              "baseline_prediction": 825.3443,
+              "raw_prediction": 650.8686,
+              "additivity_residual": 0.0,
+              "category_net_contributions": {
+                "chemistry": -43.3922,
+                "descriptors": -28.6603,
+                "processing": -102.4232
+              },
+              "top_contributions": [
+                {
+                  "feature": "cluster_id",
+                  "category": "processing",
+                  "contribution": 66.8439
+                },
+                {
+                  "feature": "route_tempered",
+                  "category": "processing",
+                  "contribution": -50.7019
+                },
+                {
+                  "feature": "quench_medium",
+                  "category": "processing",
+                  "contribution": -26.8663
+                },
+                {
+                  "feature": "cooling_mode",
+                  "category": "processing",
+                  "contribution": -19.426
+                },
+                {
+                  "feature": "route_quenched",
+                  "category": "processing",
+                  "contribution": -18.4521
+                },
+                {
+                  "feature": "route_grade_spec_only",
+                  "category": "processing",
+                  "contribution": -17.0889
+                },
+                {
+                  "feature": "route_carburized",
+                  "category": "processing",
+                  "contribution": -16.8591
+                },
+                {
+                  "feature": "route_normalized",
+                  "category": "processing",
+                  "contribution": -12.6384
+                }
+              ],
+              "chemistry_contributions": [
+                {
+                  "feature": "Si",
+                  "contribution": 9.6562
+                },
+                {
+                  "feature": "P",
+                  "contribution": -8.2668
+                },
+                {
+                  "feature": "C",
+                  "contribution": -6.9333
+                },
+                {
+                  "feature": "Cu",
+                  "contribution": -6.4338
+                },
+                {
+                  "feature": "S",
+                  "contribution": -6.4165
+                },
+                {
+                  "feature": "Mn",
+                  "contribution": -4.7983
+                }
+              ],
+              "processing_contributions": [
+                {
+                  "feature": "cluster_id",
+                  "contribution": 66.8439
+                },
+                {
+                  "feature": "route_tempered",
+                  "contribution": -50.7019
+                },
+                {
+                  "feature": "quench_medium",
+                  "contribution": -26.8663
+                },
+                {
+                  "feature": "cooling_mode",
+                  "contribution": -19.426
+                },
+                {
+                  "feature": "route_quenched",
+                  "contribution": -18.4521
+                },
+                {
+                  "feature": "route_grade_spec_only",
+                  "contribution": -17.0889
+                }
+              ],
+              "note": "Feature contributions reflect statistical model associations across correlated steel chemistry, processing, and descriptor variables, not causal metallurgical laws."
+            },
+            "model_id": "steel_uts_mpa_v1",
+            "model_version": "1.0.0-phase2"
+          },
+          "ductility_pct": {
+            "value": 17.394,
+            "unit": "%",
+            "calibrated_interval_90": null,
+            "interval_unavailable_reason": "Calibrated interval suppressed because query is unsupported or in blocked Cluster 11.",
+            "local_explanation": {
+              "method": "exact_treeshap",
+              "baseline_prediction": 19.1692,
+              "raw_prediction": 17.3944,
+              "additivity_residual": 1.5e-05,
+              "category_net_contributions": {
+                "chemistry": -0.9797,
+                "descriptors": -0.5075,
+                "processing": -0.2877
+              },
+              "top_contributions": [
+                {
+                  "feature": "route_grade_spec_only",
+                  "category": "processing",
+                  "contribution": -0.7787
+                },
+                {
+                  "feature": "Fe",
+                  "category": "chemistry",
+                  "contribution": -0.588
+                },
+                {
+                  "feature": "Cu",
+                  "category": "chemistry",
+                  "contribution": -0.5544
+                },
+                {
+                  "feature": "route_cold_worked",
+                  "category": "processing",
+                  "contribution": 0.5186
+                },
+                {
+                  "feature": "mean_vec",
+                  "category": "descriptors",
+                  "contribution": -0.3076
+                },
+                {
+                  "feature": "route_annealed",
+                  "category": "processing",
+                  "contribution": -0.2925
+                },
+                {
+                  "feature": "pcm_ito_bessyo_wt_pct",
+                  "category": "descriptors",
+                  "contribution": -0.2455
+                },
+                {
+                  "feature": "cluster_id",
+                  "category": "processing",
+                  "contribution": 0.2037
+                }
+              ],
+              "chemistry_contributions": [
+                {
+                  "feature": "Fe",
+                  "contribution": -0.588
+                },
+                {
+                  "feature": "Cu",
+                  "contribution": -0.5544
+                },
+                {
+                  "feature": "Mo",
+                  "contribution": 0.1173
+                },
+                {
+                  "feature": "C",
+                  "contribution": -0.0992
+                },
+                {
+                  "feature": "Mn",
+                  "contribution": 0.0711
+                },
+                {
+                  "feature": "Si",
+                  "contribution": 0.0611
+                }
+              ],
+              "processing_contributions": [
+                {
+                  "feature": "route_grade_spec_only",
+                  "contribution": -0.7787
+                },
+                {
+                  "feature": "route_cold_worked",
+                  "contribution": 0.5186
+                },
+                {
+                  "feature": "route_annealed",
+                  "contribution": -0.2925
+                },
+                {
+                  "feature": "cluster_id",
+                  "contribution": 0.2037
+                },
+                {
+                  "feature": "route_carburized",
+                  "contribution": 0.1705
+                },
+                {
+                  "feature": "route_tempered",
+                  "contribution": -0.1163
+                }
+              ],
+              "note": "Feature contributions reflect statistical model associations across correlated steel chemistry, processing, and descriptor variables, not causal metallurgical laws."
+            },
+            "model_id": "steel_ductility_pct_v1",
+            "model_version": "1.0.0-phase2"
+          }
+        },
+        "nearest_experimental_references": [
+          {
+            "record_id": "STEEL_1215",
+            "grade_name_raw": "ASTM A131 Steel",
+            "cluster_id": 1,
+            "processing_condition_raw": "Grade Ah32",
+            "linf_wt_pct": 0.225,
+            "measured_ys_mpa": 315.0,
+            "measured_uts_mpa": 470.0,
+            "measured_ductility_pct": 19.0
+          },
+          {
+            "record_id": "STEEL_1168",
+            "grade_name_raw": "ASTM A131 Steel",
+            "cluster_id": 1,
+            "processing_condition_raw": "Grade Dh36",
+            "linf_wt_pct": 0.225,
+            "measured_ys_mpa": 350.0,
+            "measured_uts_mpa": 490.0,
+            "measured_ductility_pct": 19.0
+          },
+          {
+            "record_id": "STEEL_1337",
+            "grade_name_raw": "ASTM A724 Carbon Steel",
+            "cluster_id": 1,
+            "processing_condition_raw": "Grade C",
+            "linf_wt_pct": 0.255,
+            "measured_ys_mpa": 485.0,
+            "measured_uts_mpa": 620.0,
+            "measured_ductility_pct": 19.0
+          }
+        ],
+        "provenance": {
+          "engine_id": "primary_steel_engine_v1",
+          "registry_version": "1.0.0-phase3",
+          "dataset_id": "birbilis_steel_2025",
+          "dataset_clean_sha256": "66dfbd110e187ede63f13155db6e28be3f84b64967a485376b7241364ebcf286",
+          "split_manifest_sha256": "34e7f82db80da73fdd1157876de4ec8cf75da1688e40e7653669e818c757b3a4",
+          "calibration_rows": 268,
+          "calibration_groups": 54
+        },
+        "disclaimer": "Research screening estimate only. Not a structural certification, design allowable, or substitute for experimental mechanical testing."
+      }
+    },
+    "unfamiliar_maraging_ood": {
+      "status": "blocked_unsupported",
+      "reliable_inference_allowed": false,
+      "applicability": {
+        "status": "unsupported",
+        "reliable_inference_allowed": false,
+        "reasons": [
+          "Joint (chemistry, Cluster 6) nearest training L_inf=26.700 wt.% exceeds supported joint threshold (5.120 wt.%).",
+          "Nearest training composition L_inf=0.750 wt.% exceeds train 90th-percentile threshold (0.258 wt.%).",
+          "Element(s) above training max: Al=0.200 > train max 0.100 wt.%"
+        ],
+        "overall_linf_wt_pct": 0.75,
+        "same_cluster_linf_wt_pct": 26.7,
+        "out_of_range_elements": [
+          "Al=0.200 > train max 0.100 wt.%"
+        ],
+        "nearest_train_references": [
+          {
+            "record_id": "STEEL_1033",
+            "grade_name_raw": "AISI Grade 18Ni (200) Maraging Steel",
+            "cluster_id": 2,
+            "processing_condition_raw": "Aged, 6 mm Square Bar, Tested In Transverse Direction",
+            "linf_wt_pct": 0.75,
+            "measured_ys_mpa": 1830.0,
+            "measured_uts_mpa": 1874.0,
+            "measured_ductility_pct": 8.0
+          },
+          {
+            "record_id": "STEEL_1024",
+            "grade_name_raw": "AISI Grade 18Ni (200) Maraging Steel",
+            "cluster_id": 2,
+            "processing_condition_raw": "Aged, 32 mm Round Bar, Tested In Longitudinal Direction",
+            "linf_wt_pct": 0.75,
+            "measured_ys_mpa": 1780.0,
+            "measured_uts_mpa": 1844.0,
+            "measured_ductility_pct": 11.0
+          },
+          {
+            "record_id": "STEEL_1056",
+            "grade_name_raw": "AISI Grade 18Ni (200) Maraging Steel",
+            "cluster_id": 2,
+            "processing_condition_raw": "Aged, 150 mm (2 In.) Round Bar, Tested In Longitudinal Direction",
+            "linf_wt_pct": 0.75,
+            "measured_ys_mpa": 1690.0,
+            "measured_uts_mpa": 1731.0,
+            "measured_ductility_pct": 10.0
+          }
+        ]
+      },
+      "physical_validity": {
+        "is_physically_consistent": false,
+        "warnings": [
+          "Physical consistency violation: predicted YS (1602.87 MPa) > predicted UTS (1449.37 MPa). Raw predictions preserved without clipping."
+        ]
+      },
+      "predictions": {
+        "ys_mpa": {
+          "value": 1602.874,
+          "unit": "MPa",
+          "calibrated_interval_90": null,
+          "interval_unavailable_reason": "Calibrated interval suppressed because query is unsupported or in blocked Cluster 11.",
+          "local_explanation": {
+            "method": "exact_tree_path_saabas",
+            "baseline_prediction": 620.2143,
+            "raw_prediction": 1602.8737,
+            "additivity_residual": 0.0,
+            "category_net_contributions": {
+              "chemistry": 680.5031,
+              "descriptors": 341.767,
+              "processing": -39.6108
+            },
+            "top_contributions": [
+              {
+                "feature": "Al",
+                "category": "chemistry",
+                "contribution": 317.9065
+              },
+              {
+                "feature": "Co",
+                "category": "chemistry",
+                "contribution": 284.8256
+              },
+              {
+                "feature": "mean_atomic_mass_amu",
+                "category": "descriptors",
+                "contribution": 186.7042
+              },
+              {
+                "feature": "mean_vec",
+                "category": "descriptors",
+                "contribution": 143.6814
+              },
+              {
+                "feature": "cluster_id",
+                "category": "processing",
+                "contribution": -67.5216
+              },
+              {
+                "feature": "Mo",
+                "category": "chemistry",
+                "contribution": 55.8787
+              },
+              {
+                "feature": "Ti",
+                "category": "chemistry",
+                "contribution": 52.6915
+              },
+              {
+                "feature": "mean_atomic_radius_pm",
+                "category": "descriptors",
+                "contribution": 38.9403
+              }
+            ],
+            "chemistry_contributions": [
+              {
+                "feature": "Al",
+                "contribution": 317.9065
+              },
+              {
+                "feature": "Co",
+                "contribution": 284.8256
+              },
+              {
+                "feature": "Mo",
+                "contribution": 55.8787
+              },
+              {
+                "feature": "Ti",
+                "contribution": 52.6915
+              },
+              {
+                "feature": "Zr",
+                "contribution": -18.0917
+              },
+              {
+                "feature": "Si",
+                "contribution": -10.6457
+              }
+            ],
+            "processing_contributions": [
+              {
+                "feature": "cluster_id",
+                "contribution": -67.5216
+              },
+              {
+                "feature": "route_annealed",
+                "contribution": 24.4149
+              },
+              {
+                "feature": "cooling_mode",
+                "contribution": -9.5483
+              },
+              {
+                "feature": "route_tempered",
+                "contribution": 7.3648
+              },
+              {
+                "feature": "route_grade_spec_only",
+                "contribution": 3.0821
+              },
+              {
+                "feature": "quench_medium",
+                "contribution": 1.5223
+              }
+            ],
+            "note": "Feature contributions reflect statistical model associations across correlated steel chemistry, processing, and descriptor variables, not causal metallurgical laws."
+          },
+          "model_id": "steel_ys_mpa_v1",
+          "model_version": "1.0.0-phase2"
+        },
+        "uts_mpa": {
+          "value": 1449.371,
+          "unit": "MPa",
+          "calibrated_interval_90": null,
+          "interval_unavailable_reason": "Calibrated interval suppressed because query is unsupported or in blocked Cluster 11.",
+          "local_explanation": {
+            "method": "exact_tree_path_saabas",
+            "baseline_prediction": 825.3443,
+            "raw_prediction": 1449.3714,
+            "additivity_residual": 0.0,
+            "category_net_contributions": {
+              "chemistry": 420.321,
+              "descriptors": 179.9787,
+              "processing": 23.7274
+            },
+            "top_contributions": [
+              {
+                "feature": "Al",
+                "category": "chemistry",
+                "contribution": 119.965
+              },
+              {
+                "feature": "Co",
+                "category": "chemistry",
+                "contribution": 80.06
+              },
+              {
+                "feature": "mean_atomic_mass_amu",
+                "category": "descriptors",
+                "contribution": 71.3893
+              },
+              {
+                "feature": "Mo",
+                "category": "chemistry",
+                "contribution": 67.6755
+              },
+              {
+                "feature": "Ti",
+                "category": "chemistry",
+                "contribution": 65.2044
+              },
+              {
+                "feature": "Ni",
+                "category": "chemistry",
+                "contribution": 57.6342
+              },
+              {
+                "feature": "cluster_id",
+                "category": "processing",
+                "contribution": -54.0642
+              },
+              {
+                "feature": "mean_vec",
+                "category": "descriptors",
+                "contribution": 36.0634
+              }
+            ],
+            "chemistry_contributions": [
+              {
+                "feature": "Al",
+                "contribution": 119.965
+              },
+              {
+                "feature": "Co",
+                "contribution": 80.06
+              },
+              {
+                "feature": "Mo",
+                "contribution": 67.6755
+              },
+              {
+                "feature": "Ti",
+                "contribution": 65.2044
+              },
+              {
+                "feature": "Ni",
+                "contribution": 57.6342
+              },
+              {
+                "feature": "Mn",
+                "contribution": 17.2339
+              }
+            ],
+            "processing_contributions": [
+              {
+                "feature": "cluster_id",
+                "contribution": -54.0642
+              },
+              {
+                "feature": "route_tempered",
+                "contribution": 24.3717
+              },
+              {
+                "feature": "quench_medium",
+                "contribution": 17.2857
+              },
+              {
+                "feature": "cooling_mode",
+                "contribution": 17.1287
+              },
+              {
+                "feature": "route_quenched",
+                "contribution": 12.4844
+              },
+              {
+                "feature": "route_annealed",
+                "contribution": 8.2151
+              }
+            ],
+            "note": "Feature contributions reflect statistical model associations across correlated steel chemistry, processing, and descriptor variables, not causal metallurgical laws."
+          },
+          "model_id": "steel_uts_mpa_v1",
+          "model_version": "1.0.0-phase2"
+        },
+        "ductility_pct": {
+          "value": 13.073,
+          "unit": "%",
+          "calibrated_interval_90": null,
+          "interval_unavailable_reason": "Calibrated interval suppressed because query is unsupported or in blocked Cluster 11.",
+          "local_explanation": {
+            "method": "exact_treeshap",
+            "baseline_prediction": 19.1692,
+            "raw_prediction": 13.0733,
+            "additivity_residual": 1e-06,
+            "category_net_contributions": {
+              "chemistry": -1.8758,
+              "descriptors": -6.0977,
+              "processing": 1.8776
+            },
+            "top_contributions": [
+              {
+                "feature": "mean_electronegativity",
+                "category": "descriptors",
+                "contribution": -3.1837
+              },
+              {
+                "feature": "mixing_entropy_r",
+                "category": "descriptors",
+                "contribution": -1.472
+              },
+              {
+                "feature": "ce_iiw_wt_pct",
+                "category": "descriptors",
+                "contribution": -1.0555
+              },
+              {
+                "feature": "Fe",
+                "category": "chemistry",
+                "contribution": -0.9235
+              },
+              {
+                "feature": "cluster_id",
+                "category": "processing",
+                "contribution": 0.6427
+              },
+              {
+                "feature": "route_tempered",
+                "category": "processing",
+                "contribution": 0.4651
+              },
+              {
+                "feature": "route_cold_worked",
+                "category": "processing",
+                "contribution": 0.4405
+              },
+              {
+                "feature": "Mo",
+                "category": "chemistry",
+                "contribution": -0.4061
+              }
+            ],
+            "chemistry_contributions": [
+              {
+                "feature": "Fe",
+                "contribution": -0.9235
+              },
+              {
+                "feature": "Mo",
+                "contribution": -0.4061
+              },
+              {
+                "feature": "Mn",
+                "contribution": -0.3896
+              },
+              {
+                "feature": "Ni",
+                "contribution": 0.2669
+              },
+              {
+                "feature": "P",
+                "contribution": -0.1399
+              },
+              {
+                "feature": "Ti",
+                "contribution": -0.1345
+              }
+            ],
+            "processing_contributions": [
+              {
+                "feature": "cluster_id",
+                "contribution": 0.6427
+              },
+              {
+                "feature": "route_tempered",
+                "contribution": 0.4651
+              },
+              {
+                "feature": "route_cold_worked",
+                "contribution": 0.4405
+              },
+              {
+                "feature": "route_quenched",
+                "contribution": 0.1795
+              },
+              {
+                "feature": "route_carburized",
+                "contribution": 0.1122
+              },
+              {
+                "feature": "route_annealed",
+                "contribution": -0.1066
+              }
+            ],
+            "note": "Feature contributions reflect statistical model associations across correlated steel chemistry, processing, and descriptor variables, not causal metallurgical laws."
+          },
+          "model_id": "steel_ductility_pct_v1",
+          "model_version": "1.0.0-phase2"
+        }
+      },
+      "nearest_experimental_references": [
+        {
+          "record_id": "STEEL_1033",
+          "grade_name_raw": "AISI Grade 18Ni (200) Maraging Steel",
+          "cluster_id": 2,
+          "processing_condition_raw": "Aged, 6 mm Square Bar, Tested In Transverse Direction",
+          "linf_wt_pct": 0.75,
+          "measured_ys_mpa": 1830.0,
+          "measured_uts_mpa": 1874.0,
+          "measured_ductility_pct": 8.0
+        },
+        {
+          "record_id": "STEEL_1024",
+          "grade_name_raw": "AISI Grade 18Ni (200) Maraging Steel",
+          "cluster_id": 2,
+          "processing_condition_raw": "Aged, 32 mm Round Bar, Tested In Longitudinal Direction",
+          "linf_wt_pct": 0.75,
+          "measured_ys_mpa": 1780.0,
+          "measured_uts_mpa": 1844.0,
+          "measured_ductility_pct": 11.0
+        },
+        {
+          "record_id": "STEEL_1056",
+          "grade_name_raw": "AISI Grade 18Ni (200) Maraging Steel",
+          "cluster_id": 2,
+          "processing_condition_raw": "Aged, 150 mm (2 In.) Round Bar, Tested In Longitudinal Direction",
+          "linf_wt_pct": 0.75,
+          "measured_ys_mpa": 1690.0,
+          "measured_uts_mpa": 1731.0,
+          "measured_ductility_pct": 10.0
+        }
+      ],
+      "provenance": {
+        "engine_id": "primary_steel_engine_v1",
+        "registry_version": "1.0.0-phase3",
+        "dataset_id": "birbilis_steel_2025",
+        "dataset_clean_sha256": "66dfbd110e187ede63f13155db6e28be3f84b64967a485376b7241364ebcf286",
+        "split_manifest_sha256": "34e7f82db80da73fdd1157876de4ec8cf75da1688e40e7653669e818c757b3a4",
+        "calibration_rows": 268,
+        "calibration_groups": 54
+      },
+      "disclaimer": "Research screening estimate only. Not a structural certification, design allowable, or substitute for experimental mechanical testing."
+    },
+    "non_steel_copper_alloy": {
+      "status": "blocked_unsupported",
+      "reliable_inference_allowed": false,
+      "applicability": {
+        "status": "unsupported",
+        "reliable_inference_allowed": false,
+        "reasons": [
+          "Fe=5.00 wt.% < 50.0 wt.% (outside conventional Fe-based steel domain).",
+          "Nearest training composition L_inf=93.850 wt.% exceeds train 99th-percentile threshold (1.606 wt.%).",
+          "Joint (chemistry, Cluster 1) nearest training L_inf=93.850 wt.% exceeds supported joint threshold (5.120 wt.%).",
+          "Element(s) above training max: Cu=95.000 > train max 1.150 wt.%"
+        ],
+        "overall_linf_wt_pct": 93.85,
+        "same_cluster_linf_wt_pct": 93.85,
+        "out_of_range_elements": [
+          "Cu=95.000 > train max 1.150 wt.%"
+        ],
+        "nearest_train_references": [
+          {
+            "record_id": "STEEL_1383",
+            "grade_name_raw": "ASTM A710 Steel",
+            "cluster_id": 1,
+            "processing_condition_raw": "Grade A, Class 1, 6.4 - 8.0 mm Thick",
+            "linf_wt_pct": 93.85,
+            "measured_ys_mpa": 585.0,
+            "measured_uts_mpa": 620.0,
+            "measured_ductility_pct": 20.0
+          },
+          {
+            "record_id": "STEEL_1117",
+            "grade_name_raw": "ASTM A710 Steel",
+            "cluster_id": 1,
+            "processing_condition_raw": "Grade A, Class 3, 6.4 - 50 mm Inclusive",
+            "linf_wt_pct": 93.85,
+            "measured_ys_mpa": 515.0,
+            "measured_uts_mpa": 585.0,
+            "measured_ductility_pct": 20.0
+          },
+          {
+            "record_id": "STEEL_1145",
+            "grade_name_raw": "ASTM A710 Steel",
+            "cluster_id": 1,
+            "processing_condition_raw": "Grade A, Class 2, 25 - 50 mm Inclusive",
+            "linf_wt_pct": 93.85,
+            "measured_ys_mpa": 415.0,
+            "measured_uts_mpa": 495.0,
+            "measured_ductility_pct": 20.0
+          }
+        ]
+      },
+      "physical_validity": {
+        "is_physically_consistent": false,
+        "warnings": [
+          "Physical consistency violation: predicted YS (865.53 MPa) > predicted UTS (769.21 MPa). Raw predictions preserved without clipping."
+        ]
+      },
+      "predictions": {
+        "ys_mpa": {
+          "value": 865.533,
+          "unit": "MPa",
+          "calibrated_interval_90": null,
+          "interval_unavailable_reason": "Calibrated interval suppressed because query is unsupported or in blocked Cluster 11.",
+          "local_explanation": null,
+          "model_id": "steel_ys_mpa_v1",
+          "model_version": "1.0.0-phase2"
+        },
+        "uts_mpa": {
+          "value": 769.21,
+          "unit": "MPa",
+          "calibrated_interval_90": null,
+          "interval_unavailable_reason": "Calibrated interval suppressed because query is unsupported or in blocked Cluster 11.",
+          "local_explanation": null,
+          "model_id": "steel_uts_mpa_v1",
+          "model_version": "1.0.0-phase2"
+        },
+        "ductility_pct": {
+          "value": 11.824,
+          "unit": "%",
+          "calibrated_interval_90": null,
+          "interval_unavailable_reason": "Calibrated interval suppressed because query is unsupported or in blocked Cluster 11.",
+          "local_explanation": null,
+          "model_id": "steel_ductility_pct_v1",
+          "model_version": "1.0.0-phase2"
+        }
+      },
+      "nearest_experimental_references": [
+        {
+          "record_id": "STEEL_1383",
+          "grade_name_raw": "ASTM A710 Steel",
+          "cluster_id": 1,
+          "processing_condition_raw": "Grade A, Class 1, 6.4 - 8.0 mm Thick",
+          "linf_wt_pct": 93.85,
+          "measured_ys_mpa": 585.0,
+          "measured_uts_mpa": 620.0,
+          "measured_ductility_pct": 20.0
+        },
+        {
+          "record_id": "STEEL_1117",
+          "grade_name_raw": "ASTM A710 Steel",
+          "cluster_id": 1,
+          "processing_condition_raw": "Grade A, Class 3, 6.4 - 50 mm Inclusive",
+          "linf_wt_pct": 93.85,
+          "measured_ys_mpa": 515.0,
+          "measured_uts_mpa": 585.0,
+          "measured_ductility_pct": 20.0
+        },
+        {
+          "record_id": "STEEL_1145",
+          "grade_name_raw": "ASTM A710 Steel",
+          "cluster_id": 1,
+          "processing_condition_raw": "Grade A, Class 2, 25 - 50 mm Inclusive",
+          "linf_wt_pct": 93.85,
+          "measured_ys_mpa": 415.0,
+          "measured_uts_mpa": 495.0,
+          "measured_ductility_pct": 20.0
+        }
+      ],
+      "provenance": {
+        "engine_id": "primary_steel_engine_v1",
+        "registry_version": "1.0.0-phase3",
+        "dataset_id": "birbilis_steel_2025",
+        "dataset_clean_sha256": "66dfbd110e187ede63f13155db6e28be3f84b64967a485376b7241364ebcf286",
+        "split_manifest_sha256": "34e7f82db80da73fdd1157876de4ec8cf75da1688e40e7653669e818c757b3a4",
+        "calibration_rows": 268,
+        "calibration_groups": 54
+      },
+      "disclaimer": "Research screening estimate only. Not a structural certification, design allowable, or substitute for experimental mechanical testing."
+    },
+    "invalid_negative_c": {
+      "rejected": true,
+      "error": "Element 'C'=-0.2 wt.% is outside valid [0, 100] wt.% range."
+    },
+    "contradictory_processing": {
+      "rejected": true,
+      "error": "Contradictory processing: Cluster 6 (Oil Q&T) requires route_quenched=1 and quench_medium='oil'."
+    }
+  },
+  "generated_plots": [
+    "phase3_conformal_coverage.png",
+    "phase3_global_explanations.png",
+    "phase3_ood_error_stratification.png"
+  ]
+}

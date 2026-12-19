@@ -1,0 +1,217 @@
+{
+  "birbilis_steel_2025": {
+    "id_and_provenance_excluded_from_features": [
+      "record_id",
+      "source_dataset",
+      "primary_source_entry",
+      "source_entry_ids",
+      "duplicate_merge_count",
+      "group_id",
+      "grade_name_raw",
+      "grade_name_norm",
+      "processing_condition_raw",
+      "cluster_label_raw",
+      "cluster_display_name",
+      "cluster_insufficient_coverage",
+      "comp_sum_wt_pct"
+    ],
+    "chemistry_features_wt_pct": [
+      "Al",
+      "Cu",
+      "Mn",
+      "N",
+      "Ni",
+      "Ti",
+      "S",
+      "Fe",
+      "Zr",
+      "P",
+      "Si",
+      "V",
+      "Mo",
+      "Co",
+      "C",
+      "Nb",
+      "B",
+      "Cr"
+    ],
+    "processing_features": {
+      "cluster_id": {
+        "type": "categorical_int",
+        "values": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "note": "Cluster 11 has only 2 groups (insufficient coverage)"
+      },
+      "route_flags_binary": [
+        "route_carburized",
+        "route_mock_or_pseudo_carburized",
+        "route_normalized",
+        "route_annealed",
+        "route_quenched",
+        "route_tempered",
+        "route_cold_worked",
+        "route_hot_rolled",
+        "route_grade_spec_only"
+      ],
+      "categorical_process": [
+        "quench_medium",
+        "cooling_mode"
+      ]
+    },
+    "targets": {
+      "ys_mpa": "MPa",
+      "uts_mpa": "MPa",
+      "ductility_pct": "%"
+    }
+  },
+  "cambridge_creep_taka": {
+    "id_and_provenance_excluded_from_features": [
+      "record_id",
+      "source_dataset",
+      "source_row_id",
+      "group_id",
+      "steel_subfamily",
+      "is_core_subfamily",
+      "is_replicate_condition",
+      "temperature_c"
+    ],
+    "chemistry_features_wt_pct": [
+      "C",
+      "Si",
+      "Mn",
+      "P",
+      "S",
+      "Cr",
+      "Mo",
+      "W",
+      "Ni",
+      "Cu",
+      "V",
+      "Nb",
+      "N",
+      "Al",
+      "B",
+      "Co",
+      "Ta",
+      "O",
+      "Re"
+    ],
+    "heat_treatment_features": {
+      "normalizing": [
+        "norm_temp_k",
+        "norm_time_h",
+        "norm_cooling_code"
+      ],
+      "tempering": [
+        "temper_temp_k",
+        "temper_time_h",
+        "temper_cooling_code"
+      ],
+      "annealing": [
+        "is_annealed",
+        "anneal_temp_k",
+        "anneal_time_h",
+        "anneal_cooling_code"
+      ],
+      "anneal_sentinel_rule": "When is_annealed==0, anneal_temp_k/time_h/cooling_code are NaN; train-only imputer/indicator required."
+    },
+    "loading_features": {
+      "rupture_stress_mpa": "MPa",
+      "temperature_k": "K"
+    },
+    "targets": {
+      "lifetime_h": "hours",
+      "log10_lifetime_h": "log10(hours)"
+    }
+  },
+  "nims_fatigue_data": {
+    "id_and_provenance_excluded_from_features": [
+      "record_id",
+      "source_dataset",
+      "source_row_id",
+      "group_id"
+    ],
+    "chemistry_features_wt_pct": [
+      "C",
+      "Si",
+      "Mn",
+      "P",
+      "S",
+      "Ni",
+      "Cr",
+      "Cu",
+      "Mo"
+    ],
+    "stage_active_flags_binary": [
+      "has_through_hardening",
+      "has_carburizing",
+      "has_diffusion",
+      "has_tempering"
+    ],
+    "heat_treatment_and_rolling_features": [
+      "NT",
+      "THT",
+      "THt",
+      "THQCr",
+      "CT",
+      "Ct",
+      "DT",
+      "Dt",
+      "QmT",
+      "TT",
+      "Tt",
+      "TCr",
+      "RedRatio"
+    ],
+    "optional_measured_inclusion_features": [
+      "dA",
+      "dB",
+      "dC"
+    ],
+    "targets": {
+      "fatigue_strength_mpa": "MPa (rotating-bending at 10^7 cycles)"
+    }
+  },
+  "matminer_steel_strength_aux": {
+    "id_and_provenance_excluded_from_features": [
+      "record_id",
+      "source_dataset",
+      "source_row_id",
+      "group_id",
+      "formula"
+    ],
+    "chemistry_features_wt_pct": [
+      "c",
+      "mn",
+      "si",
+      "cr",
+      "ni",
+      "mo",
+      "v",
+      "n",
+      "nb",
+      "co",
+      "w",
+      "al",
+      "ti"
+    ],
+    "zero_fill_policy": "Do NOT fill unreported elements (Fe, Cu, P, S, Zr, B) with zeros.",
+    "targets": {
+      "ys_mpa": "MPa",
+      "uts_mpa": "MPa",
+      "ductility_pct": "% (9 missing)"
+    }
+  }
+}

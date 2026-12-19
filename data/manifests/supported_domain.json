@@ -1,0 +1,96 @@
+{
+  "primary_steel_engine": {
+    "dataset_id": "birbilis_steel_2025",
+    "material_domain": "Conventional and specialty steels (228 grades across 12 processing clusters)",
+    "raw_records": 3234,
+    "expected_dedup_exact_records": 1943,
+    "anomalous_rows_to_quarantine_or_review": 2,
+    "targets": {
+      "yield_strength": {
+        "column": "Yield strength (MPa)",
+        "unit": "MPa",
+        "min_observed": 159.0,
+        "max_observed": 2395.0
+      },
+      "uts": {
+        "column": "(Ultimate) Tensile strength (MPa)",
+        "unit": "MPa",
+        "min_observed": 275.0,
+        "max_observed": 2451.0
+      },
+      "ductility": {
+        "column": "Ductility (%)",
+        "unit": "%",
+        "min_observed": 3.0,
+        "max_observed": 46.0
+      }
+    },
+    "composition_schema": {
+      "unit": "wt.%",
+      "elements": [
+        "Al",
+        "Cu",
+        "Mn",
+        "N",
+        "Ni",
+        "Ti",
+        "S",
+        "Fe",
+        "Zr",
+        "P",
+        "Si",
+        "V",
+        "Mo",
+        "Co",
+        "C",
+        "Nb",
+        "B",
+        "Cr"
+      ],
+      "fe_balance_rule": "Explicit Fe column; validate sum in [98.5, 101.5] wt.% and Fe >= 50 wt.% for steels"
+    },
+    "processing_schema": {
+      "categorical_cluster": "Cluster Number (0 to 11) + Cluster label (3234/3234 complete)",
+      "numeric_extraction_candidate": "Secondary/optional parsed temperatures (temper/quench) only if validated in Phase 1; primary Process Explorer uses verified categorical cluster comparisons"
+    },
+    "recommended_split_strategy": "Group split by exact 18-element composition (or Name where multiple grades share chemistry) -> 70/15/15 train/calibration/test grouped manifests so no identical steel grade/composition leaks across splits."
+  },
+  "creep_rupture_engine": {
+    "dataset_id": "cambridge_creep_taka",
+    "priority": "P2 (preferred durability branch)",
+    "material_domain": "Heat-resistant ferritic steels (primarily 2.25Cr and 9-12 wt.% Cr steels)",
+    "raw_records": 2066,
+    "usable_records_estimate": 2066,
+    "target": {
+      "column": "lifetime_h",
+      "model_space": "log10(hours)",
+      "unit": "hours",
+      "min_observed": 0.6,
+      "max_observed": 192607.0
+    },
+    "loading_inputs": {
+      "rupture_stress_mpa": "18-530 MPa",
+      "temperature_k": "723-977 K (UI may display C)"
+    },
+    "sentinel_handling": "When anneal_temp_k == 0 (1557 rows), set is_annealed=0 and mask anneal_temp_k / anneal_time_h / anneal_cooling_code as Not Applicable.",
+    "recommended_split_strategy": "Group split by 19-element composition signature (154 unique chemistries) -> grouped train/calibration/test or grouped K-fold CV with independent calibration.",
+    "limitations": "No censoring/runout indicator column in source; failure-only empirical screening under constant uniaxial stress & temperature; not RUL or component safety life."
+  },
+  "fatigue_resistance_engine": {
+    "dataset_id": "nims_fatigue_data",
+    "priority": "P2 (secondary/parallel if schedule permits)",
+    "material_domain": "NIMS rotating-bending fatigue steels (carbon, low-alloy, carburized)",
+    "raw_records": 437,
+    "target": {
+      "column": "Fatigue",
+      "unit": "MPa",
+      "criterion": "Rotating-bending fatigue strength at 10^7 cycles"
+    },
+    "recommended_split_strategy": "Group split by 9-element composition (155 unique chemistries); exclude Sl. No.; separate chemistry+HT model vs chemistry+HT+inclusions model."
+  },
+  "quarantined_or_deferred": {
+    "alloys_csv": "QUARANTINED \u2014 unit mismatch (psi label vs MPa values), conflicting UTS across 476 chemistries, no YS, unverified license.",
+    "matminer_steel_strength": "AUXILIARY \u2014 composition-only high-strength steels (312 rows); evaluate overlap (especially W-free rows) before any external challenge test.",
+    "borg_hea_2020": "DEFERRED P3 \u2014 separate tensile-only (n=357 dedup; 275 YS+UTS; 248 all 3) MPEA domain if Phases 0-7 complete ahead of schedule."
+  }
+}

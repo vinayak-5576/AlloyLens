@@ -1,0 +1,270 @@
+{
+  "dataset_id": "nims_fatigue_data",
+  "dataset_clean_sha256": "5f59eba11a694cafeb6253ecefbedce1eef7b17228746ec42d4c4040aa192225",
+  "split_manifest_sha256": "d792a3134c716a03c986fcc48cec532b89c93d566a1b48663ce9f0a340b30d8b",
+  "target_verified_definition": "Rotating-bending fatigue strength at 10^7 cycles (MPa), NIMS MatNavi / Agrawal & Choudhary (2014)",
+  "cv_comparison": [
+    {
+      "feature_set": "F1_process_design",
+      "model_family": "dummy",
+      "best_params_json": "{\"strategy\": \"mean\"}",
+      "cv_mae_mean": 132.65,
+      "cv_mae_std": 16.43,
+      "cv_rmse_mean": 190.13,
+      "cv_rmse_std": 20.48,
+      "cv_r2_mean": -0.0107,
+      "cv_r2_std": 0.0083
+    },
+    {
+      "feature_set": "F1_process_design",
+      "model_family": "ridge",
+      "best_params_json": "{\"alpha\": 1.0}",
+      "cv_mae_mean": 29.05,
+      "cv_mae_std": 2.85,
+      "cv_rmse_mean": 42.88,
+      "cv_rmse_std": 6.36,
+      "cv_r2_mean": 0.9481,
+      "cv_r2_std": 0.0097
+    },
+    {
+      "feature_set": "F1_process_design",
+      "model_family": "random_forest",
+      "best_params_json": "{\"max_depth\": 12, \"max_features\": 0.7, \"min_samples_leaf\": 1, \"n_estimators\": 200}",
+      "cv_mae_mean": 25.41,
+      "cv_mae_std": 6.31,
+      "cv_rmse_mean": 37.55,
+      "cv_rmse_std": 9.3,
+      "cv_r2_mean": 0.9596,
+      "cv_r2_std": 0.0155
+    },
+    {
+      "feature_set": "F1_process_design",
+      "model_family": "extra_trees",
+      "best_params_json": "{\"max_depth\": 12, \"max_features\": 0.7, \"min_samples_leaf\": 1, \"n_estimators\": 200}",
+      "cv_mae_mean": 24.88,
+      "cv_mae_std": 6.45,
+      "cv_rmse_mean": 37.59,
+      "cv_rmse_std": 12.88,
+      "cv_r2_mean": 0.9565,
+      "cv_r2_std": 0.027
+    },
+    {
+      "feature_set": "F1_process_design",
+      "model_family": "xgboost",
+      "best_params_json": "{\"colsample_bytree\": 0.8, \"learning_rate\": 0.08, \"max_depth\": 3, \"n_estimators\": 250, \"reg_lambda\": 5.0, \"subsample\": 0.8}",
+      "cv_mae_mean": 26.69,
+      "cv_mae_std": 5.16,
+      "cv_rmse_mean": 40.28,
+      "cv_rmse_std": 7.47,
+      "cv_r2_mean": 0.9535,
+      "cv_r2_std": 0.0134
+    },
+    {
+      "feature_set": "F2_enhanced_inclusions",
+      "model_family": "dummy",
+      "best_params_json": "{\"strategy\": \"mean\"}",
+      "cv_mae_mean": 132.65,
+      "cv_mae_std": 16.43,
+      "cv_rmse_mean": 190.13,
+      "cv_rmse_std": 20.48,
+      "cv_r2_mean": -0.0107,
+      "cv_r2_std": 0.0083
+    },
+    {
+      "feature_set": "F2_enhanced_inclusions",
+      "model_family": "ridge",
+      "best_params_json": "{\"alpha\": 1.0}",
+      "cv_mae_mean": 29.11,
+      "cv_mae_std": 3.38,
+      "cv_rmse_mean": 42.08,
+      "cv_rmse_std": 6.45,
+      "cv_r2_mean": 0.9498,
+      "cv_r2_std": 0.0104
+    },
+    {
+      "feature_set": "F2_enhanced_inclusions",
+      "model_family": "random_forest",
+      "best_params_json": "{\"max_depth\": 12, \"max_features\": 0.7, \"min_samples_leaf\": 1, \"n_estimators\": 200}",
+      "cv_mae_mean": 25.24,
+      "cv_mae_std": 6.1,
+      "cv_rmse_mean": 37.37,
+      "cv_rmse_std": 8.4,
+      "cv_r2_mean": 0.9597,
+      "cv_r2_std": 0.0143
+    },
+    {
+      "feature_set": "F2_enhanced_inclusions",
+      "model_family": "extra_trees",
+      "best_params_json": "{\"max_depth\": null, \"max_features\": \"sqrt\", \"min_samples_leaf\": 1, \"n_estimators\": 200}",
+      "cv_mae_mean": 26.1,
+      "cv_mae_std": 6.96,
+      "cv_rmse_mean": 38.72,
+      "cv_rmse_std": 13.27,
+      "cv_r2_mean": 0.9532,
+      "cv_r2_std": 0.0298
+    },
+    {
+      "feature_set": "F2_enhanced_inclusions",
+      "model_family": "xgboost",
+      "best_params_json": "{\"colsample_bytree\": 0.8, \"learning_rate\": 0.08, \"max_depth\": 3, \"n_estimators\": 250, \"reg_lambda\": 1.0, \"subsample\": 0.8}",
+      "cv_mae_mean": 26.05,
+      "cv_mae_std": 4.63,
+      "cv_rmse_mean": 39.51,
+      "cv_rmse_std": 7.47,
+      "cv_r2_mean": 0.9547,
+      "cv_r2_std": 0.0148
+    }
+  ],
+  "models": {
+    "F1_process_design": {
+      "model_id": "fatigue_F1_process_design_v1",
+      "model_version": "1.0.0-phase5",
+      "model_family": "random_forest",
+      "hyperparameters": {
+        "n_estimators": 200,
+        "max_depth": 12,
+        "min_samples_leaf": 1,
+        "max_features": 0.7
+      },
+      "cv_metrics": {
+        "feature_set": "F1_process_design",
+        "model_family": "random_forest",
+        "best_params_json": "{\"max_depth\": 12, \"max_features\": 0.7, \"min_samples_leaf\": 1, \"n_estimators\": 200}",
+        "cv_mae_mean": 25.41,
+        "cv_mae_std": 6.31,
+        "cv_rmse_mean": 37.55,
+        "cv_rmse_std": 9.3,
+        "cv_r2_mean": 0.9596,
+        "cv_r2_std": 0.0155
+      },
+      "calibration": {
+        "calibration_rows": 65,
+        "calibration_groups": 26,
+        "selected_method": "group_weighted",
+        "q_row_wise_mpa": 106.75,
+        "q_group_weighted_mpa": 125.72,
+        "q_group_max_mpa": 152.15,
+        "selected_half_width_mpa": 125.72
+      },
+      "test_metrics": {
+        "n_rows": 65,
+        "n_groups": 26,
+        "mae_mpa": 24.6,
+        "rmse_mpa": 37.78,
+        "r2": 0.9503,
+        "group_weighted_row_coverage": 0.9846,
+        "group_weighted_group_coverage": 0.9615,
+        "row_wise_coverage": 0.9692
+      },
+      "artifact_path": "artifacts/durability/fatigue_F1_process_design_v1.joblib",
+      "artifact_sha256": "ac1ad6c94c0be585e509f982e4e51dba45ebb74c36dfb7c190b7521d3a0fd8e7"
+    },
+    "F2_enhanced_inclusions": {
+      "model_id": "fatigue_F2_enhanced_inclusions_v1",
+      "model_version": "1.0.0-phase5",
+      "model_family": "random_forest",
+      "hyperparameters": {
+        "n_estimators": 200,
+        "max_depth": 12,
+        "min_samples_leaf": 1,
+        "max_features": 0.7
+      },
+      "cv_metrics": {
+        "feature_set": "F2_enhanced_inclusions",
+        "model_family": "random_forest",
+        "best_params_json": "{\"max_depth\": 12, \"max_features\": 0.7, \"min_samples_leaf\": 1, \"n_estimators\": 200}",
+        "cv_mae_mean": 25.24,
+        "cv_mae_std": 6.1,
+        "cv_rmse_mean": 37.37,
+        "cv_rmse_std": 8.4,
+        "cv_r2_mean": 0.9597,
+        "cv_r2_std": 0.0143
+      },
+      "calibration": {
+        "calibration_rows": 65,
+        "calibration_groups": 26,
+        "selected_method": "group_weighted",
+        "q_row_wise_mpa": 93.91,
+        "q_group_weighted_mpa": 120.11,
+        "q_group_max_mpa": 145.55,
+        "selected_half_width_mpa": 120.11
+      },
+      "test_metrics": {
+        "n_rows": 65,
+        "n_groups": 26,
+        "mae_mpa": 24.31,
+        "rmse_mpa": 37.11,
+        "r2": 0.9521,
+        "group_weighted_row_coverage": 0.9846,
+        "group_weighted_group_coverage": 0.9615,
+        "row_wise_coverage": 0.9692
+      },
+      "artifact_path": "artifacts/durability/fatigue_F2_enhanced_inclusions_v1.joblib",
+      "artifact_sha256": "c7c252fc081a0f9d2cab5510dffae0f7846d6e5b76a7a5bdc0696ee2cf048be7"
+    }
+  },
+  "applicability_path": "artifacts/durability/fatigue_applicability_domain.json",
+  "applicability_sha256": "63a88c0e333367ff6ed80de02625eeb3de64c222c1b9fa15282c02bab9652721",
+  "process_comparison_demo": {
+    "record_id": "FAT_0000",
+    "measured_fatigue_strength_mpa": 232.0,
+    "scenarios": [
+      {
+        "route_flags": {
+          "has_through_hardening": 0,
+          "has_carburizing": 0,
+          "has_diffusion": 0,
+          "has_tempering": 0
+        },
+        "TT_C": null,
+        "fatigue_strength_mpa": 241.07,
+        "calibrated_interval_90": {
+          "nominal_coverage": 0.9,
+          "method": "group_weighted",
+          "half_width_mpa": 125.72,
+          "lower_mpa": 115.35,
+          "upper_mpa": 366.79
+        },
+        "applicability_status": "supported"
+      },
+      {
+        "route_flags": {
+          "has_through_hardening": 0,
+          "has_carburizing": 1,
+          "has_diffusion": 1,
+          "has_tempering": 1
+        },
+        "TT_C": 160.0,
+        "fatigue_strength_mpa": 882.88,
+        "calibrated_interval_90": {
+          "nominal_coverage": 0.9,
+          "method": "group_weighted",
+          "half_width_mpa": 125.72,
+          "lower_mpa": 757.16,
+          "upper_mpa": 1008.6
+        },
+        "applicability_status": "supported"
+      },
+      {
+        "route_flags": {
+          "has_through_hardening": 1,
+          "has_carburizing": 0,
+          "has_diffusion": 0,
+          "has_tempering": 1
+        },
+        "TT_C": 550.0,
+        "fatigue_strength_mpa": 383.6,
+        "calibrated_interval_90": {
+          "nominal_coverage": 0.9,
+          "method": "group_weighted",
+          "half_width_mpa": 125.72,
+          "lower_mpa": 257.88,
+          "upper_mpa": 509.32
+        },
+        "applicability_status": "supported"
+      }
+    ]
+  },
+  "generated_plot": "phase5_fatigue_evaluation.png",
+  "disclaimer": "Predicts rotating-bending fatigue strength at 10^7 cycles (MPa) from NIMS MatNavi data. This is a stress endurance threshold under standardized laboratory rotating-bending testing, NOT S-N cycle life, fatigue life hours, or certified component structural endurance."
+}

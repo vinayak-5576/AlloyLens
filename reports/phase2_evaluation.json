@@ -1,0 +1,1079 @@
+{
+  "split_integrity": {
+    "train_rows": 1400,
+    "train_groups": 102,
+    "calibration_rows_preserved_untouched": 268,
+    "test_rows": 274,
+    "test_groups": 56
+  },
+  "selected_models": {
+    "ys_mpa": {
+      "selected_feature_set": "E3",
+      "selected_model_family": "extra_trees",
+      "selected_params": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 3,
+        "max_features": 0.6
+      },
+      "cv_metrics": {
+        "cv_mae_mean": 104.81288077803511,
+        "cv_mae_std": 18.93248167758267,
+        "cv_rmse_mean": 159.26626638378326,
+        "cv_rmse_std": 25.09367466618428,
+        "cv_r2_mean": 0.7245616851200674,
+        "cv_r2_std": 0.05106533908016845,
+        "oof_mae": 105.43652209965316,
+        "oof_rmse": 161.86308396345447,
+        "oof_r2": 0.7303428890243924
+      },
+      "test_overall": {
+        "n_rows": 274,
+        "n_groups": 56,
+        "mae": 126.27689495161464,
+        "rmse": 178.89383159306573,
+        "r2": 0.6046295188838335
+      },
+      "test_by_chemistry_distance": {
+        "near_le_0.05": {
+          "n_rows": 62,
+          "n_groups": 16,
+          "mae": 111.13980421592689,
+          "rmse": 147.28416769336363,
+          "r2": 0.6658304449759215
+        },
+        "moderate_0.05_to_0.25": {
+          "n_rows": 189,
+          "n_groups": 33,
+          "mae": 117.64063570990005,
+          "rmse": 165.5054599003621,
+          "r2": 0.6539284365811179
+        },
+        "distant_gt_0.25": {
+          "n_rows": 23,
+          "n_groups": 12,
+          "mae": 238.0487480949492,
+          "rmse": 312.5478175760986,
+          "r2": 0.29573987297433413
+        },
+        "all_gt_0.05": {
+          "n_rows": 212,
+          "n_groups": 43,
+          "mae": 130.70377997808933,
+          "rmse": 187.1317768184315,
+          "r2": 0.5910449428679887
+        }
+      }
+    },
+    "uts_mpa": {
+      "selected_feature_set": "E3",
+      "selected_model_family": "extra_trees",
+      "selected_params": {
+        "n_estimators": 200,
+        "max_depth": 16,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt"
+      },
+      "cv_metrics": {
+        "cv_mae_mean": 98.23614724949135,
+        "cv_mae_std": 14.323112559089951,
+        "cv_rmse_mean": 149.49468499779215,
+        "cv_rmse_std": 18.995157173586545,
+        "cv_r2_mean": 0.7712324711775624,
+        "cv_r2_std": 0.02886502985191284,
+        "oof_mae": 98.71709103597503,
+        "oof_rmse": 151.17511653251768,
+        "oof_r2": 0.7765390927707866
+      },
+      "test_overall": {
+        "n_rows": 274,
+        "n_groups": 56,
+        "mae": 117.49926384824455,
+        "rmse": 169.57699996753587,
+        "r2": 0.6744021568843331
+      },
+      "test_by_chemistry_distance": {
+        "near_le_0.05": {
+          "n_rows": 62,
+          "n_groups": 16,
+          "mae": 92.30534617310578,
+          "rmse": 125.72927973591125,
+          "r2": 0.8023515825816911
+        },
+        "moderate_0.05_to_0.25": {
+          "n_rows": 189,
+          "n_groups": 33,
+          "mae": 114.96635628290635,
+          "rmse": 152.97165104406363,
+          "r2": 0.6976851543983735
+        },
+        "distant_gt_0.25": {
+          "n_rows": 23,
+          "n_groups": 12,
+          "mae": 206.2271954007454,
+          "rmse": 328.13663078278194,
+          "r2": 0.4599888887282594
+        },
+        "all_gt_0.05": {
+          "n_rows": 212,
+          "n_groups": 43,
+          "mae": 124.86729637587946,
+          "rmse": 180.397301743573,
+          "r2": 0.6409891979951732
+        }
+      }
+    },
+    "ductility_pct": {
+      "selected_feature_set": "E3",
+      "selected_model_family": "xgboost",
+      "selected_params": {
+        "n_estimators": 300,
+        "max_depth": 4,
+        "learning_rate": 0.08,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_lambda": 5.0
+      },
+      "cv_metrics": {
+        "cv_mae_mean": 2.558106279373169,
+        "cv_mae_std": 0.18981868775160904,
+        "cv_rmse_mean": 3.431508111953735,
+        "cv_rmse_std": 0.3620256719885894,
+        "cv_r2_mean": 0.6641982436180115,
+        "cv_r2_std": 0.09411689740466433,
+        "oof_mae": 2.554022368362972,
+        "oof_rmse": 3.4380717097962123,
+        "oof_r2": 0.6874041255329588
+      },
+      "test_overall": {
+        "n_rows": 274,
+        "n_groups": 56,
+        "mae": 2.9637441635131836,
+        "rmse": 4.073444366455078,
+        "r2": 0.5679798126220703
+      },
+      "test_by_chemistry_distance": {
+        "near_le_0.05": {
+          "n_rows": 62,
+          "n_groups": 16,
+          "mae": 2.4348642826080322,
+          "rmse": 3.031118154525757,
+          "r2": 0.6715298891067505
+        },
+        "moderate_0.05_to_0.25": {
+          "n_rows": 189,
+          "n_groups": 33,
+          "mae": 2.8010551929473877,
+          "rmse": 3.641002893447876,
+          "r2": 0.6851054430007935
+        },
+        "distant_gt_0.25": {
+          "n_rows": 23,
+          "n_groups": 12,
+          "mae": 5.72629976272583,
+          "rmse": 7.998036861419678,
+          "r2": -1.7778186798095703
+        },
+        "all_gt_0.05": {
+          "n_rows": 212,
+          "n_groups": 43,
+          "mae": 3.1184165477752686,
+          "rmse": 4.331124782562256,
+          "r2": 0.5462238788604736
+        }
+      }
+    }
+  },
+  "ablation_frozen_comparison": {
+    "ys_mpa": {
+      "E1": {
+        "model_family": "extra_trees",
+        "cv_rmse_mean": 209.61009763156403,
+        "cv_r2_mean": 0.517068780059607,
+        "test": {
+          "mae": 154.3720638334118,
+          "rmse": 204.5790926364312,
+          "r2": 0.4829458772663071
+        }
+      },
+      "E2": {
+        "model_family": "random_forest",
+        "cv_rmse_mean": 159.65277524506354,
+        "cv_r2_mean": 0.7220401321310812,
+        "test": {
+          "mae": 135.25121853333914,
+          "rmse": 191.99770792053468,
+          "r2": 0.5445868177613338
+        }
+      },
+      "E3": {
+        "model_family": "extra_trees",
+        "cv_rmse_mean": 159.26626638378326,
+        "cv_r2_mean": 0.7245616851200674,
+        "test": {
+          "mae": 126.27689495161464,
+          "rmse": 178.89383159306573,
+          "r2": 0.6046295188838335
+        }
+      }
+    },
+    "uts_mpa": {
+      "E1": {
+        "model_family": "extra_trees",
+        "cv_rmse_mean": 202.3998348982836,
+        "cv_r2_mean": 0.5806289477521842,
+        "test": {
+          "mae": 130.9522822586725,
+          "rmse": 191.69678934074759,
+          "r2": 0.5839195581661427
+        }
+      },
+      "E2": {
+        "model_family": "random_forest",
+        "cv_rmse_mean": 152.74368038572877,
+        "cv_r2_mean": 0.7615016265776804,
+        "test": {
+          "mae": 124.96210756442886,
+          "rmse": 183.58578311035185,
+          "r2": 0.6183847544064025
+        }
+      },
+      "E3": {
+        "model_family": "extra_trees",
+        "cv_rmse_mean": 149.49468499779215,
+        "cv_r2_mean": 0.7712324711775624,
+        "test": {
+          "mae": 117.49926384824455,
+          "rmse": 169.57699996753587,
+          "r2": 0.6744021568843331
+        }
+      }
+    },
+    "ductility_pct": {
+      "E1": {
+        "model_family": "extra_trees",
+        "cv_rmse_mean": 5.315541858730767,
+        "cv_r2_mean": 0.20678864736415412,
+        "test": {
+          "mae": 4.4324592037601445,
+          "rmse": 5.667422224200958,
+          "r2": 0.16372001033213734
+        }
+      },
+      "E2": {
+        "model_family": "random_forest",
+        "cv_rmse_mean": 3.5742798541109764,
+        "cv_r2_mean": 0.6350981752917881,
+        "test": {
+          "mae": 3.205837463357675,
+          "rmse": 4.499558266235348,
+          "r2": 0.47286685150689967
+        }
+      },
+      "E3": {
+        "model_family": "xgboost",
+        "cv_rmse_mean": 3.431508111953735,
+        "cv_r2_mean": 0.6641982436180115,
+        "test": {
+          "mae": 2.9637441635131836,
+          "rmse": 4.073444366455078,
+          "r2": 0.5679798126220703
+        }
+      }
+    }
+  },
+  "per_cluster_test_errors": {
+    "ys_mpa": {
+      "0": {
+        "n_rows": 46,
+        "n_groups": 9,
+        "mae": 118.9451092271923,
+        "rmse": 151.49046253103046,
+        "insufficient_coverage_flag": false,
+        "r2": 0.45189047690156503
+      },
+      "1": {
+        "n_rows": 34,
+        "n_groups": 12,
+        "mae": 93.66208001516377,
+        "rmse": 107.68745317020928,
+        "insufficient_coverage_flag": false,
+        "r2": 0.4147944249397303
+      },
+      "2": {
+        "n_rows": 32,
+        "n_groups": 20,
+        "mae": 130.2142066598929,
+        "rmse": 182.27449875661816,
+        "insufficient_coverage_flag": false,
+        "r2": -0.3480011269542833
+      },
+      "3": {
+        "n_rows": 28,
+        "n_groups": 15,
+        "mae": 115.73797857983439,
+        "rmse": 233.57566170888444,
+        "insufficient_coverage_flag": false,
+        "r2": 0.2543668473920645
+      },
+      "4": {
+        "n_rows": 20,
+        "n_groups": 6,
+        "mae": 86.4074874574529,
+        "rmse": 120.59033199567156,
+        "insufficient_coverage_flag": false,
+        "r2": 0.6404871641452454
+      },
+      "5": {
+        "n_rows": 14,
+        "n_groups": 4,
+        "mae": 322.41908184874694,
+        "rmse": 382.7413331873342,
+        "insufficient_coverage_flag": false,
+        "r2": 0.2949820674239759
+      },
+      "6": {
+        "n_rows": 46,
+        "n_groups": 5,
+        "mae": 131.5678375314953,
+        "rmse": 158.2917375345133,
+        "insufficient_coverage_flag": false,
+        "r2": 0.0505036430383945
+      },
+      "7": {
+        "n_rows": 9,
+        "n_groups": 7,
+        "mae": 34.87594570371911,
+        "rmse": 38.13284799552027,
+        "insufficient_coverage_flag": false,
+        "r2": 0.07548475827153989
+      },
+      "8": {
+        "n_rows": 15,
+        "n_groups": 2,
+        "mae": 159.59319131461191,
+        "rmse": 188.74198272434023,
+        "insufficient_coverage_flag": false,
+        "r2": -2.7992764859343824
+      },
+      "9": {
+        "n_rows": 16,
+        "n_groups": 4,
+        "mae": 85.69798467451281,
+        "rmse": 132.39028983589895,
+        "insufficient_coverage_flag": false,
+        "r2": 0.33075831200968575
+      },
+      "10": {
+        "n_rows": 12,
+        "n_groups": 1,
+        "mae": 145.38650564713075,
+        "rmse": 162.70324506483246,
+        "insufficient_coverage_flag": false,
+        "r2": -0.003973424185553354
+      },
+      "11": {
+        "n_rows": 2,
+        "n_groups": 1,
+        "mae": 209.32041666666692,
+        "rmse": 210.05067682230174,
+        "insufficient_coverage_flag": true,
+        "r2": -143.06950802777814
+      }
+    },
+    "uts_mpa": {
+      "0": {
+        "n_rows": 46,
+        "n_groups": 9,
+        "mae": 104.66136876091403,
+        "rmse": 132.74278118316127,
+        "insufficient_coverage_flag": false,
+        "r2": 0.5703834622352952
+      },
+      "1": {
+        "n_rows": 34,
+        "n_groups": 12,
+        "mae": 99.05942903819792,
+        "rmse": 115.38260441119859,
+        "insufficient_coverage_flag": false,
+        "r2": 0.1745125407763778
+      },
+      "2": {
+        "n_rows": 32,
+        "n_groups": 20,
+        "mae": 93.44171726052186,
+        "rmse": 127.38461792226644,
+        "insufficient_coverage_flag": false,
+        "r2": 0.3064713690657793
+      },
+      "3": {
+        "n_rows": 28,
+        "n_groups": 15,
+        "mae": 91.51507700091202,
+        "rmse": 190.3650132541997,
+        "insufficient_coverage_flag": false,
+        "r2": 0.4532712530410914
+      },
+      "4": {
+        "n_rows": 20,
+        "n_groups": 6,
+        "mae": 153.02210738523877,
+        "rmse": 182.07754272200944,
+        "insufficient_coverage_flag": false,
+        "r2": 0.6687984447893309
+      },
+      "5": {
+        "n_rows": 14,
+        "n_groups": 4,
+        "mae": 326.53171568627465,
+        "rmse": 430.4327518121108,
+        "insufficient_coverage_flag": false,
+        "r2": 0.2423901283471268
+      },
+      "6": {
+        "n_rows": 46,
+        "n_groups": 5,
+        "mae": 107.28870542623608,
+        "rmse": 127.99962998404509,
+        "insufficient_coverage_flag": false,
+        "r2": 0.08679772616976078
+      },
+      "7": {
+        "n_rows": 9,
+        "n_groups": 7,
+        "mae": 46.13057005151747,
+        "rmse": 57.87541433215669,
+        "insufficient_coverage_flag": false,
+        "r2": 0.800913524738352
+      },
+      "8": {
+        "n_rows": 15,
+        "n_groups": 2,
+        "mae": 162.588847619646,
+        "rmse": 177.49782487767965,
+        "insufficient_coverage_flag": false,
+        "r2": -1.2382521313514805
+      },
+      "9": {
+        "n_rows": 16,
+        "n_groups": 4,
+        "mae": 109.55537535441759,
+        "rmse": 160.07266933802788,
+        "insufficient_coverage_flag": false,
+        "r2": 0.3896078872424582
+      },
+      "10": {
+        "n_rows": 12,
+        "n_groups": 1,
+        "mae": 99.08333333333333,
+        "rmse": 113.13345631400583,
+        "insufficient_coverage_flag": false,
+        "r2": -0.000646491571782315
+      },
+      "11": {
+        "n_rows": 2,
+        "n_groups": 1,
+        "mae": 48.368584203743126,
+        "rmse": 51.43704830056434,
+        "insufficient_coverage_flag": true,
+        "r2": -7.639248776733352
+      }
+    },
+    "ductility_pct": {
+      "0": {
+        "n_rows": 46,
+        "n_groups": 9,
+        "mae": 1.6564937829971313,
+        "rmse": 2.5148420333862305,
+        "insufficient_coverage_flag": false,
+        "r2": 0.37546682357788086
+      },
+      "1": {
+        "n_rows": 34,
+        "n_groups": 12,
+        "mae": 2.6598870754241943,
+        "rmse": 3.332185983657837,
+        "insufficient_coverage_flag": false,
+        "r2": 0.05090177059173584
+      },
+      "2": {
+        "n_rows": 32,
+        "n_groups": 20,
+        "mae": 4.799371719360352,
+        "rmse": 7.093095302581787,
+        "insufficient_coverage_flag": false,
+        "r2": 0.378384530544281
+      },
+      "3": {
+        "n_rows": 28,
+        "n_groups": 15,
+        "mae": 2.295501232147217,
+        "rmse": 3.114835500717163,
+        "insufficient_coverage_flag": false,
+        "r2": 0.8095845580101013
+      },
+      "4": {
+        "n_rows": 20,
+        "n_groups": 6,
+        "mae": 5.540816307067871,
+        "rmse": 5.886556625366211,
+        "insufficient_coverage_flag": false,
+        "r2": 0.6490626335144043
+      },
+      "5": {
+        "n_rows": 14,
+        "n_groups": 4,
+        "mae": 3.7763240337371826,
+        "rmse": 4.4898362159729,
+        "insufficient_coverage_flag": false,
+        "r2": 0.30779755115509033
+      },
+      "6": {
+        "n_rows": 46,
+        "n_groups": 5,
+        "mae": 2.428788423538208,
+        "rmse": 2.8336551189422607,
+        "insufficient_coverage_flag": false,
+        "r2": 0.04761016368865967
+      },
+      "7": {
+        "n_rows": 9,
+        "n_groups": 7,
+        "mae": 3.0224006175994873,
+        "rmse": 3.4356141090393066,
+        "insufficient_coverage_flag": false,
+        "r2": 0.6889787912368774
+      },
+      "8": {
+        "n_rows": 15,
+        "n_groups": 2,
+        "mae": 3.572152614593506,
+        "rmse": 4.360935688018799,
+        "insufficient_coverage_flag": false,
+        "r2": -0.6688754558563232
+      },
+      "9": {
+        "n_rows": 16,
+        "n_groups": 4,
+        "mae": 2.6193337440490723,
+        "rmse": 3.2308406829833984,
+        "insufficient_coverage_flag": false,
+        "r2": 0.6014002561569214
+      },
+      "10": {
+        "n_rows": 12,
+        "n_groups": 1,
+        "mae": 2.1886212825775146,
+        "rmse": 2.709559917449951,
+        "insufficient_coverage_flag": false,
+        "r2": -0.04055798053741455
+      },
+      "11": {
+        "n_rows": 2,
+        "n_groups": 1,
+        "mae": 1.6056385040283203,
+        "rmse": 1.6056385040283203,
+        "insufficient_coverage_flag": true
+      }
+    }
+  },
+  "near_chemistry_cv_sensitivity": {
+    "train_group_counts": {
+      "primary_212_cg_in_train": 102,
+      "strict_linf_0_01_in_train": 99,
+      "strict_linf_0_05_in_train": 84
+    },
+    "by_target": {
+      "ys_mpa": {
+        "selected_pipeline": "extra_trees (E3)",
+        "primary_212_cg": {
+          "cv_mae_mean": 104.81288077803511,
+          "cv_mae_std": 18.93248167758267,
+          "cv_rmse_mean": 159.26626638378326,
+          "cv_rmse_std": 25.09367466618428,
+          "cv_r2_mean": 0.7245616851200674,
+          "cv_r2_std": 0.05106533908016845
+        },
+        "strict_linf_0_01": {
+          "cv_mae_mean": 114.16296175464736,
+          "cv_mae_std": 12.742044725110572,
+          "cv_rmse_mean": 171.74231797949275,
+          "cv_rmse_std": 28.04853180489436,
+          "cv_r2_mean": 0.6805980312110382,
+          "cv_r2_std": 0.08730454137799207,
+          "oof_mae": 114.11357474607665,
+          "oof_rmse": 173.43422656492828,
+          "oof_r2": 0.6904107502614607
+        },
+        "strict_linf_0_05": {
+          "cv_mae_mean": 117.14328272526714,
+          "cv_mae_std": 21.117766649488964,
+          "cv_rmse_mean": 176.97161223532294,
+          "cv_rmse_std": 32.75804575176785,
+          "cv_r2_mean": 0.6557572744008293,
+          "cv_r2_std": 0.1065316114798904,
+          "oof_mae": 116.86286515929753,
+          "oof_rmse": 179.47847538773377,
+          "oof_r2": 0.6684561325066884
+        }
+      },
+      "uts_mpa": {
+        "selected_pipeline": "extra_trees (E3)",
+        "primary_212_cg": {
+          "cv_mae_mean": 98.23614724949135,
+          "cv_mae_std": 14.323112559089951,
+          "cv_rmse_mean": 149.49468499779215,
+          "cv_rmse_std": 18.995157173586545,
+          "cv_r2_mean": 0.7712324711775624,
+          "cv_r2_std": 0.02886502985191284
+        },
+        "strict_linf_0_01": {
+          "cv_mae_mean": 105.57243557847664,
+          "cv_mae_std": 12.519048861419835,
+          "cv_rmse_mean": 162.4243814735758,
+          "cv_rmse_std": 26.039431681238725,
+          "cv_r2_mean": 0.7347567148125753,
+          "cv_r2_std": 0.052169775750609264,
+          "oof_mae": 105.30106604921592,
+          "oof_rmse": 163.4768199601902,
+          "oof_r2": 0.7386916452747387
+        },
+        "strict_linf_0_05": {
+          "cv_mae_mean": 108.74711917517466,
+          "cv_mae_std": 15.393163032630833,
+          "cv_rmse_mean": 163.90312271268073,
+          "cv_rmse_std": 33.245974636100236,
+          "cv_r2_mean": 0.7296207680275464,
+          "cv_r2_std": 0.06767449333017218,
+          "oof_mae": 108.41347961741596,
+          "oof_rmse": 166.6247469474745,
+          "oof_r2": 0.7285311899603429
+        }
+      },
+      "ductility_pct": {
+        "selected_pipeline": "xgboost (E3)",
+        "primary_212_cg": {
+          "cv_mae_mean": 2.558106279373169,
+          "cv_mae_std": 0.18981868775160904,
+          "cv_rmse_mean": 3.431508111953735,
+          "cv_rmse_std": 0.3620256719885894,
+          "cv_r2_mean": 0.6641982436180115,
+          "cv_r2_std": 0.09411689740466433
+        },
+        "strict_linf_0_01": {
+          "cv_mae_mean": 2.692134141921997,
+          "cv_mae_std": 0.19360853568513656,
+          "cv_rmse_mean": 3.5876416683197023,
+          "cv_rmse_std": 0.29480602615036894,
+          "cv_r2_mean": 0.6586692094802856,
+          "cv_r2_std": 0.03884011008993767,
+          "oof_mae": 2.682286039079939,
+          "oof_rmse": 3.583756774398432,
+          "oof_r2": 0.6603509264463279
+        },
+        "strict_linf_0_05": {
+          "cv_mae_mean": 2.6988659381866453,
+          "cv_mae_std": 0.2854080844639451,
+          "cv_rmse_mean": 3.5607651710510253,
+          "cv_rmse_std": 0.3438735052226487,
+          "cv_r2_mean": 0.6588032960891723,
+          "cv_r2_std": 0.030845370821115256,
+          "oof_mae": 2.6910289539609638,
+          "oof_rmse": 3.569600549654073,
+          "oof_r2": 0.663028927532564
+        }
+      }
+    }
+  },
+  "physical_validity": {
+    "train_cv_oof": {
+      "n_records": 1400,
+      "ys_pred_le_0": 0,
+      "uts_pred_le_0": 0,
+      "ductility_pred_lt_0": 0,
+      "ys_pred_gt_uts_pred_count": 14,
+      "ys_pred_gt_uts_pred_pct": 1.0,
+      "ys_pred_gt_uts_examples": [
+        {
+          "record_id": "STEEL_1046",
+          "grade_name_raw": "AISI Grade 18Ni (250) Maraging Steel",
+          "cluster_id": 0,
+          "ys_actual": 1769.0,
+          "uts_actual": 1824.0,
+          "ys_pred": 1888.99,
+          "uts_pred": 1761.16,
+          "pred_excess_ys_minus_uts": 127.82
+        },
+        {
+          "record_id": "STEEL_1047",
+          "grade_name_raw": "AISI Grade 18Ni (250) Maraging Steel",
+          "cluster_id": 7,
+          "ys_actual": 655.0,
+          "uts_actual": 965.0,
+          "ys_pred": 1888.93,
+          "uts_pred": 1677.85,
+          "pred_excess_ys_minus_uts": 211.08
+        },
+        {
+          "record_id": "STEEL_1064",
+          "grade_name_raw": "AISI Grade 18Ni (200) Maraging Steel",
+          "cluster_id": 7,
+          "ys_actual": 660.0,
+          "uts_actual": 965.0,
+          "ys_pred": 1546.16,
+          "uts_pred": 1038.49,
+          "pred_excess_ys_minus_uts": 507.67
+        },
+        {
+          "record_id": "STEEL_1085",
+          "grade_name_raw": "AISI Grade 18Ni (250) Maraging Steel",
+          "cluster_id": 0,
+          "ys_actual": 1809.0,
+          "uts_actual": 1865.0,
+          "ys_pred": 1888.99,
+          "uts_pred": 1761.16,
+          "pred_excess_ys_minus_uts": 127.82
+        },
+        {
+          "record_id": "STEEL_1092",
+          "grade_name_raw": "AISI Grade 18Ni (250) Maraging Steel",
+          "cluster_id": 0,
+          "ys_actual": 1844.0,
+          "uts_actual": 1931.0,
+          "ys_pred": 1888.99,
+          "uts_pred": 1761.16,
+          "pred_excess_ys_minus_uts": 127.82
+        },
+        {
+          "record_id": "STEEL_1095",
+          "grade_name_raw": "AISI Grade 18Ni (250) Maraging Steel",
+          "cluster_id": 0,
+          "ys_actual": 1770.0,
+          "uts_actual": 1810.0,
+          "ys_pred": 1888.99,
+          "uts_pred": 1761.16,
+          "pred_excess_ys_minus_uts": 127.82
+        },
+        {
+          "record_id": "STEEL_1098",
+          "grade_name_raw": "AISI Grade 18Ni (250) Maraging Steel",
+          "cluster_id": 0,
+          "ys_actual": 1932.0,
+          "uts_actual": 1979.0,
+          "ys_pred": 1888.99,
+          "uts_pred": 1761.16,
+          "pred_excess_ys_minus_uts": 127.82
+        },
+        {
+          "record_id": "STEEL_1186",
+          "grade_name_raw": "ASTM A514 Steel",
+          "cluster_id": 11,
+          "ys_actual": 690.0,
+          "uts_actual": 760.0,
+          "ys_pred": 741.53,
+          "uts_pred": 713.97,
+          "pred_excess_ys_minus_uts": 27.56
+        },
+        {
+          "record_id": "STEEL_1198",
+          "grade_name_raw": "ASTM A514 Steel",
+          "cluster_id": 11,
+          "ys_actual": 690.0,
+          "uts_actual": 760.0,
+          "ys_pred": 776.55,
+          "uts_pred": 759.52,
+          "pred_excess_ys_minus_uts": 17.03
+        },
+        {
+          "record_id": "STEEL_1211",
+          "grade_name_raw": "ASTM A514 Steel",
+          "cluster_id": 11,
+          "ys_actual": 690.0,
+          "uts_actual": 760.0,
+          "ys_pred": 773.79,
+          "uts_pred": 766.53,
+          "pred_excess_ys_minus_uts": 7.26
+        },
+        {
+          "record_id": "STEEL_1220",
+          "grade_name_raw": "ASTM A514 Steel",
+          "cluster_id": 11,
+          "ys_actual": 690.0,
+          "uts_actual": 760.0,
+          "ys_pred": 773.79,
+          "uts_pred": 766.53,
+          "pred_excess_ys_minus_uts": 7.26
+        },
+        {
+          "record_id": "STEEL_1262",
+          "grade_name_raw": "ASTM A514 Steel",
+          "cluster_id": 11,
+          "ys_actual": 690.0,
+          "uts_actual": 760.0,
+          "ys_pred": 741.53,
+          "uts_pred": 713.97,
+          "pred_excess_ys_minus_uts": 27.56
+        },
+        {
+          "record_id": "STEEL_1338",
+          "grade_name_raw": "ASTM A734 Low Alloy Steel",
+          "cluster_id": 1,
+          "ys_actual": 450.0,
+          "uts_actual": 530.0,
+          "ys_pred": 810.47,
+          "uts_pred": 752.73,
+          "pred_excess_ys_minus_uts": 57.74
+        },
+        {
+          "record_id": "STEEL_1358",
+          "grade_name_raw": "ASTM A734 Low Alloy Steel",
+          "cluster_id": 1,
+          "ys_actual": 450.0,
+          "uts_actual": 530.0,
+          "ys_pred": 846.88,
+          "uts_pred": 817.03,
+          "pred_excess_ys_minus_uts": 29.85
+        }
+      ]
+    },
+    "frozen_test": {
+      "n_records": 274,
+      "ys_pred_le_0": 0,
+      "uts_pred_le_0": 0,
+      "ductility_pred_lt_0": 0,
+      "ys_pred_gt_uts_pred_count": 2,
+      "ys_pred_gt_uts_pred_pct": 0.73,
+      "ys_pred_gt_uts_examples": [
+        {
+          "record_id": "STEEL_1249",
+          "grade_name_raw": "ASTM A678 Steel",
+          "cluster_id": 11,
+          "ys_actual": 450.0,
+          "uts_actual": 585.0,
+          "ys_pred": 676.82,
+          "uts_pred": 650.87,
+          "pred_excess_ys_minus_uts": 25.95
+        },
+        {
+          "record_id": "STEEL_1261",
+          "grade_name_raw": "ASTM A678 Steel",
+          "cluster_id": 11,
+          "ys_actual": 485.0,
+          "uts_actual": 620.0,
+          "ys_pred": 676.82,
+          "uts_pred": 650.87,
+          "pred_excess_ys_minus_uts": 25.95
+        }
+      ]
+    }
+  },
+  "train_fold0_permutation_importance": {
+    "ys_mpa": [
+      {
+        "feature": "num__route_tempered",
+        "importance_rmse_drop": 81.33,
+        "std": 7.291
+      },
+      {
+        "feature": "cat__quench_medium_none",
+        "importance_rmse_drop": 33.712,
+        "std": 3.884
+      },
+      {
+        "feature": "num__route_quenched",
+        "importance_rmse_drop": 21.628,
+        "std": 2.656
+      },
+      {
+        "feature": "num__Si",
+        "importance_rmse_drop": 13.27,
+        "std": 1.691
+      },
+      {
+        "feature": "num__mixing_entropy_r",
+        "importance_rmse_drop": 9.982,
+        "std": 1.172
+      },
+      {
+        "feature": "num__total_alloying_wt_pct",
+        "importance_rmse_drop": 5.262,
+        "std": 1.161
+      },
+      {
+        "feature": "num__cr_eq_schaeffler",
+        "importance_rmse_drop": 5.209,
+        "std": 0.968
+      },
+      {
+        "feature": "num__route_cold_worked",
+        "importance_rmse_drop": 4.611,
+        "std": 0.537
+      },
+      {
+        "feature": "num__carbide_formers_wt_pct",
+        "importance_rmse_drop": 3.978,
+        "std": 0.638
+      },
+      {
+        "feature": "num__Fe",
+        "importance_rmse_drop": 3.523,
+        "std": 1.014
+      },
+      {
+        "feature": "cat__cluster_id_0",
+        "importance_rmse_drop": 3.065,
+        "std": 2.516
+      },
+      {
+        "feature": "num__P",
+        "importance_rmse_drop": 2.729,
+        "std": 0.338
+      }
+    ],
+    "uts_mpa": [
+      {
+        "feature": "num__route_tempered",
+        "importance_rmse_drop": 28.275,
+        "std": 4.277
+      },
+      {
+        "feature": "num__route_carburized",
+        "importance_rmse_drop": 14.109,
+        "std": 2.172
+      },
+      {
+        "feature": "num__route_quenched",
+        "importance_rmse_drop": 13.018,
+        "std": 1.645
+      },
+      {
+        "feature": "cat__quench_medium_none",
+        "importance_rmse_drop": 11.843,
+        "std": 1.441
+      },
+      {
+        "feature": "num__route_annealed",
+        "importance_rmse_drop": 6.15,
+        "std": 0.614
+      },
+      {
+        "feature": "num__route_mock_or_pseudo_carburized",
+        "importance_rmse_drop": 6.092,
+        "std": 1.331
+      },
+      {
+        "feature": "cat__quench_medium_oil",
+        "importance_rmse_drop": 5.094,
+        "std": 0.83
+      },
+      {
+        "feature": "cat__cluster_id_0",
+        "importance_rmse_drop": 5.053,
+        "std": 1.035
+      },
+      {
+        "feature": "num__Si",
+        "importance_rmse_drop": 4.04,
+        "std": 1.47
+      },
+      {
+        "feature": "cat__cooling_mode_oil",
+        "importance_rmse_drop": 3.112,
+        "std": 0.631
+      },
+      {
+        "feature": "cat__cluster_id_1",
+        "importance_rmse_drop": 2.533,
+        "std": 0.847
+      },
+      {
+        "feature": "num__mean_atomic_radius_pm",
+        "importance_rmse_drop": 2.524,
+        "std": 0.798
+      }
+    ],
+    "ductility_pct": [
+      {
+        "feature": "num__route_cold_worked",
+        "importance_rmse_drop": 1.086,
+        "std": 0.121
+      },
+      {
+        "feature": "num__mean_electronegativity",
+        "importance_rmse_drop": 0.681,
+        "std": 0.062
+      },
+      {
+        "feature": "num__Fe",
+        "importance_rmse_drop": 0.631,
+        "std": 0.097
+      },
+      {
+        "feature": "cat__cluster_id_0",
+        "importance_rmse_drop": 0.494,
+        "std": 0.052
+      },
+      {
+        "feature": "num__mixing_entropy_r",
+        "importance_rmse_drop": 0.468,
+        "std": 0.061
+      },
+      {
+        "feature": "num__ce_iiw_wt_pct",
+        "importance_rmse_drop": 0.266,
+        "std": 0.024
+      },
+      {
+        "feature": "num__route_annealed",
+        "importance_rmse_drop": 0.263,
+        "std": 0.045
+      },
+      {
+        "feature": "num__route_carburized",
+        "importance_rmse_drop": 0.177,
+        "std": 0.027
+      },
+      {
+        "feature": "cat__cluster_id_3",
+        "importance_rmse_drop": 0.129,
+        "std": 0.036
+      },
+      {
+        "feature": "cat__cluster_id_6",
+        "importance_rmse_drop": 0.087,
+        "std": 0.016
+      },
+      {
+        "feature": "cat__cooling_mode_unspecified_quench",
+        "importance_rmse_drop": 0.072,
+        "std": 0.02
+      },
+      {
+        "feature": "num__mean_vec",
+        "importance_rmse_drop": 0.065,
+        "std": 0.026
+      }
+    ]
+  },
+  "descriptor_documentation": {
+    "mean_atomic_mass_amu": "Atomic-fraction weighted mean atomic mass sum(x_i * M_i) [amu], converting wt.% via M_i.",
+    "mean_atomic_radius_pm": "Atomic-fraction weighted mean empirical radius sum(x_i * r_i) [pm].",
+    "std_atomic_radius_pm": "Atomic-fraction weighted radius spread sqrt(sum(x_i * (r_i - r_bar)^2)) [pm].",
+    "mean_electronegativity": "Atomic-fraction weighted Pauling electronegativity sum(x_i * chi_i) [dimensionless].",
+    "std_electronegativity": "Atomic-fraction weighted electronegativity spread sqrt(sum(x_i * (chi_i - chi_bar)^2)).",
+    "mean_vec": "Atomic-fraction weighted valence electron concentration sum(x_i * VEC_i) [e/atom].",
+    "mixing_entropy_r": "Ideal configurational entropy -sum(x_i * ln(x_i)) [units of gas constant R].",
+    "ce_iiw_wt_pct": "IIW Carbon Equivalent: C + Mn/6 + (Cr+Mo+V)/5 + (Ni+Cu)/15 [wt.% eq.; standard for C/low-alloy steels].",
+    "pcm_ito_bessyo_wt_pct": "Ito-Bessyo weldability parameter Pcm: C + Si/30 + (Mn+Cu+Cr)/20 + Ni/60 + Mo/15 + V/10 + 5*B [wt.% eq.].",
+    "total_alloying_wt_pct": "Total non-Fe alloying content 100 - Fe [wt.%].",
+    "interstitial_cn_wt_pct": "Interstitial solute content C + N [wt.%].",
+    "carbide_formers_wt_pct": "Strong carbide/nitride formers Cr + Mo + V + Nb + Ti [wt.%].",
+    "ni_eq_schaeffler": "Austenite stabilizer equivalent Ni + 30*C + 0.5*Mn [wt.% eq., Schaeffler-type].",
+    "cr_eq_schaeffler": "Ferrite stabilizer equivalent Cr + Mo + 1.5*Si + 0.5*Nb [wt.% eq., Schaeffler-type]."
+  },
+  "generated_plots": [
+    "phase2_pred_vs_actual.png",
+    "phase2_ablation_comparison.png",
+    "phase2_cluster_and_distance_errors.png"
+  ]
+}

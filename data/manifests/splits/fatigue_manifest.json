@@ -1,0 +1,274 @@
+{
+  "seed": 42,
+  "group_col": "group_id",
+  "coverage": {
+    "total_rows": 437,
+    "total_groups": 155,
+    "group_overlaps": {
+      "train_vs_calibration": 0,
+      "train_vs_test": 0,
+      "calibration_vs_test": 0
+    },
+    "per_split": {
+      "train": {
+        "rows": 307,
+        "row_pct": 70.25,
+        "groups": 103,
+        "group_pct": 66.45,
+        "target_stats": {
+          "fatigue_strength_mpa": {
+            "mean": 557.651,
+            "median": 504.0,
+            "min": 225.0,
+            "max": 1190.0
+          }
+        }
+      },
+      "calibration": {
+        "rows": 65,
+        "row_pct": 14.87,
+        "groups": 26,
+        "group_pct": 16.77,
+        "target_stats": {
+          "fatigue_strength_mpa": {
+            "mean": 546.369,
+            "median": 505.0,
+            "min": 235.0,
+            "max": 1120.0
+          }
+        }
+      },
+      "test": {
+        "rows": 65,
+        "row_pct": 14.87,
+        "groups": 26,
+        "group_pct": 16.77,
+        "target_stats": {
+          "fatigue_strength_mpa": {
+            "mean": 537.015,
+            "median": 508.0,
+            "min": 232.0,
+            "max": 1030.0
+          }
+        }
+      }
+    },
+    "strata_coverage": {
+      "0": {
+        "total_rows": 389,
+        "total_groups": 143,
+        "splits": {
+          "train": {
+            "rows": 267,
+            "groups": 93
+          },
+          "calibration": {
+            "rows": 61,
+            "groups": 25
+          },
+          "test": {
+            "rows": 61,
+            "groups": 25
+          }
+        },
+        "missing_from_splits": [],
+        "insufficient_coverage_flag": false
+      },
+      "1": {
+        "total_rows": 48,
+        "total_groups": 12,
+        "splits": {
+          "train": {
+            "rows": 40,
+            "groups": 10
+          },
+          "calibration": {
+            "rows": 4,
+            "groups": 1
+          },
+          "test": {
+            "rows": 4,
+            "groups": 1
+          }
+        },
+        "missing_from_splits": [],
+        "insufficient_coverage_flag": false
+      }
+    },
+    "cross_split_near_identical_chemistry": {
+      "train_vs_calibration": {
+        "unique_eval_chems": 26,
+        "within_0_01_wt_pct": 0,
+        "within_0_05_wt_pct": 13,
+        "within_0_10_wt_pct": 22,
+        "min_linf_wt_pct": 0.01,
+        "median_linf_wt_pct": 0.05
+      },
+      "train_vs_test": {
+        "unique_eval_chems": 26,
+        "within_0_01_wt_pct": 0,
+        "within_0_05_wt_pct": 15,
+        "within_0_10_wt_pct": 20,
+        "min_linf_wt_pct": 0.02,
+        "median_linf_wt_pct": 0.05
+      }
+    }
+  },
+  "group_assignments": {
+    "FAT_G_000": "train",
+    "FAT_G_001": "train",
+    "FAT_G_002": "train",
+    "FAT_G_003": "train",
+    "FAT_G_004": "train",
+    "FAT_G_005": "test",
+    "FAT_G_006": "train",
+    "FAT_G_007": "train",
+    "FAT_G_008": "train",
+    "FAT_G_009": "train",
+    "FAT_G_010": "calibration",
+    "FAT_G_011": "calibration",
+    "FAT_G_012": "train",
+    "FAT_G_013": "train",
+    "FAT_G_014": "train",
+    "FAT_G_015": "train",
+    "FAT_G_016": "test",
+    "FAT_G_017": "test",
+    "FAT_G_018": "calibration",
+    "FAT_G_019": "calibration",
+    "FAT_G_020": "test",
+    "FAT_G_021": "test",
+    "FAT_G_022": "train",
+    "FAT_G_023": "test",
+    "FAT_G_024": "test",
+    "FAT_G_025": "train",
+    "FAT_G_026": "train",
+    "FAT_G_027": "train",
+    "FAT_G_028": "train",
+    "FAT_G_029": "calibration",
+    "FAT_G_030": "train",
+    "FAT_G_031": "test",
+    "FAT_G_032": "train",
+    "FAT_G_033": "train",
+    "FAT_G_034": "train",
+    "FAT_G_035": "train",
+    "FAT_G_036": "train",
+    "FAT_G_037": "train",
+    "FAT_G_038": "train",
+    "FAT_G_039": "train",
+    "FAT_G_040": "train",
+    "FAT_G_041": "calibration",
+    "FAT_G_042": "test",
+    "FAT_G_043": "train",
+    "FAT_G_044": "test",
+    "FAT_G_045": "test",
+    "FAT_G_046": "train",
+    "FAT_G_047": "train",
+    "FAT_G_048": "test",
+    "FAT_G_049": "train",
+    "FAT_G_050": "train",
+    "FAT_G_051": "train",
+    "FAT_G_052": "calibration",
+    "FAT_G_053": "train",
+    "FAT_G_054": "calibration",
+    "FAT_G_055": "train",
+    "FAT_G_056": "train",
+    "FAT_G_057": "test",
+    "FAT_G_058": "train",
+    "FAT_G_059": "train",
+    "FAT_G_060": "calibration",
+    "FAT_G_061": "train",
+    "FAT_G_062": "train",
+    "FAT_G_063": "calibration",
+    "FAT_G_064": "test",
+    "FAT_G_065": "test",
+    "FAT_G_066": "calibration",
+    "FAT_G_067": "train",
+    "FAT_G_068": "train",
+    "FAT_G_069": "train",
+    "FAT_G_070": "train",
+    "FAT_G_071": "train",
+    "FAT_G_072": "train",
+    "FAT_G_073": "train",
+    "FAT_G_074": "train",
+    "FAT_G_075": "train",
+    "FAT_G_076": "train",
+    "FAT_G_077": "test",
+    "FAT_G_078": "train",
+    "FAT_G_079": "calibration",
+    "FAT_G_080": "calibration",
+    "FAT_G_081": "train",
+    "FAT_G_082": "train",
+    "FAT_G_083": "train",
+    "FAT_G_084": "train",
+    "FAT_G_085": "train",
+    "FAT_G_086": "calibration",
+    "FAT_G_087": "train",
+    "FAT_G_088": "train",
+    "FAT_G_089": "train",
+    "FAT_G_090": "train",
+    "FAT_G_091": "test",
+    "FAT_G_092": "train",
+    "FAT_G_093": "train",
+    "FAT_G_094": "train",
+    "FAT_G_095": "calibration",
+    "FAT_G_096": "train",
+    "FAT_G_097": "train",
+    "FAT_G_098": "train",
+    "FAT_G_099": "calibration",
+    "FAT_G_100": "test",
+    "FAT_G_101": "train",
+    "FAT_G_102": "train",
+    "FAT_G_103": "train",
+    "FAT_G_104": "train",
+    "FAT_G_105": "train",
+    "FAT_G_106": "train",
+    "FAT_G_107": "train",
+    "FAT_G_108": "train",
+    "FAT_G_109": "train",
+    "FAT_G_110": "train",
+    "FAT_G_111": "train",
+    "FAT_G_112": "train",
+    "FAT_G_113": "calibration",
+    "FAT_G_114": "train",
+    "FAT_G_115": "calibration",
+    "FAT_G_116": "test",
+    "FAT_G_117": "test",
+    "FAT_G_118": "train",
+    "FAT_G_119": "train",
+    "FAT_G_120": "train",
+    "FAT_G_121": "train",
+    "FAT_G_122": "train",
+    "FAT_G_123": "train",
+    "FAT_G_124": "train",
+    "FAT_G_125": "train",
+    "FAT_G_126": "train",
+    "FAT_G_127": "train",
+    "FAT_G_128": "train",
+    "FAT_G_129": "calibration",
+    "FAT_G_130": "train",
+    "FAT_G_131": "calibration",
+    "FAT_G_132": "test",
+    "FAT_G_133": "train",
+    "FAT_G_134": "test",
+    "FAT_G_135": "calibration",
+    "FAT_G_136": "calibration",
+    "FAT_G_137": "calibration",
+    "FAT_G_138": "test",
+    "FAT_G_139": "test",
+    "FAT_G_140": "train",
+    "FAT_G_141": "train",
+    "FAT_G_142": "train",
+    "FAT_G_143": "train",
+    "FAT_G_144": "train",
+    "FAT_G_145": "train",
+    "FAT_G_146": "train",
+    "FAT_G_147": "calibration",
+    "FAT_G_148": "train",
+    "FAT_G_149": "calibration",
+    "FAT_G_150": "test",
+    "FAT_G_151": "train",
+    "FAT_G_152": "train",
+    "FAT_G_153": "calibration",
+    "FAT_G_154": "test"
+  }
+}

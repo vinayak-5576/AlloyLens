@@ -1,0 +1,321 @@
+{
+  "birbilis_steel_2025": {
+    "Entry": {
+      "role": "id",
+      "dtype": "int",
+      "unit": "none",
+      "notes": "Row index 1..3234; never use as feature"
+    },
+    "Name": {
+      "role": "group_id",
+      "dtype": "string",
+      "unit": "none",
+      "notes": "Steel grade designation (228 unique); use for provenance and grouped split analysis"
+    },
+    "Processing condition": {
+      "role": "raw_text_context",
+      "dtype": "string",
+      "unit": "mixed",
+      "notes": "Free-text processing description; source for categorical/regex parser"
+    },
+    "Cluster Number (0 to 11)": {
+      "role": "feature_categorical",
+      "dtype": "int",
+      "unit": "category_0_11",
+      "notes": "NLP-derived processing cluster ID; verified 0 mismatches with col AD"
+    },
+    "Cluster Number": {
+      "role": "duplicate_metadata",
+      "dtype": "int",
+      "unit": "category_0_11",
+      "notes": "Identical to Cluster Number (0 to 11); drop duplicate col"
+    },
+    "Cluster label": {
+      "role": "metadata_label",
+      "dtype": "string",
+      "unit": "none",
+      "notes": "Human-readable label for each cluster 0..11"
+    },
+    "elements_wt_pct": {
+      "columns": [
+        "Al",
+        "Cu",
+        "Mn",
+        "N",
+        "Ni",
+        "Ti",
+        "S",
+        "Fe",
+        "Zr",
+        "P",
+        "Si",
+        "V",
+        "Mo",
+        "Co",
+        "C",
+        "Nb",
+        "B",
+        "Cr"
+      ],
+      "role": "feature_chemistry",
+      "dtype": "float",
+      "unit": "wt.%",
+      "notes": "18 elemental weight percentages; Fe tracks 100 - sum(others)"
+    },
+    "(Ultimate) Tensile strength (MPa)": {
+      "role": "target",
+      "dtype": "float",
+      "unit": "MPa",
+      "notes": "UTS target; 3234 non-null"
+    },
+    "Yield strength (MPa)": {
+      "role": "target",
+      "dtype": "float",
+      "unit": "MPa",
+      "notes": "YS target; 3234 non-null; 2 anomalous rows where YS > UTS"
+    },
+    "Ductility (%)": {
+      "role": "target_optional",
+      "dtype": "float",
+      "unit": "%",
+      "notes": "Elongation/ductility target; 3234 non-null"
+    }
+  },
+  "cambridge_creep_taka": {
+    "lifetime_h": {
+      "col_1_based": 1,
+      "role": "target",
+      "dtype": "float",
+      "unit": "hours",
+      "notes": "Model as log10(lifetime_h); all 2066 rows > 0; no explicit censoring flag"
+    },
+    "rupture_stress_mpa": {
+      "col_1_based": 2,
+      "role": "feature_loading",
+      "dtype": "float",
+      "unit": "MPa",
+      "notes": "Constant uniaxial applied stress"
+    },
+    "temperature_k": {
+      "col_1_based": 3,
+      "role": "feature_loading",
+      "dtype": "float",
+      "unit": "K",
+      "notes": "Creep test temperature in Kelvin"
+    },
+    "elements_wt_pct": {
+      "cols_1_based": "4-21, 31",
+      "columns": [
+        "C",
+        "Si",
+        "Mn",
+        "P",
+        "S",
+        "Cr",
+        "Mo",
+        "W",
+        "Ni",
+        "Cu",
+        "V",
+        "Nb",
+        "N",
+        "Al",
+        "B",
+        "Co",
+        "Ta",
+        "O",
+        "Re"
+      ],
+      "role": "feature_chemistry",
+      "dtype": "float",
+      "unit": "wt.%",
+      "notes": "19 elements in wt.%; Fe balance implicit"
+    },
+    "norm_temp_k": {
+      "col_1_based": 22,
+      "role": "feature_process",
+      "dtype": "float",
+      "unit": "K",
+      "notes": "Normalising temperature (1123-1453 K)"
+    },
+    "norm_time_h": {
+      "col_1_based": 23,
+      "role": "feature_process",
+      "dtype": "float",
+      "unit": "hours",
+      "notes": "Normalising duration"
+    },
+    "norm_cooling_code": {
+      "col_1_based": 24,
+      "role": "feature_process_cat",
+      "dtype": "int",
+      "unit": "code",
+      "notes": "0=furnace, 1=air, 2=oil quench, 3=water quench"
+    },
+    "temper_temp_k": {
+      "col_1_based": 25,
+      "role": "feature_process",
+      "dtype": "float",
+      "unit": "K",
+      "notes": "Tempering temperature (823-1133 K)"
+    },
+    "temper_time_h": {
+      "col_1_based": 26,
+      "role": "feature_process",
+      "dtype": "float",
+      "unit": "hours",
+      "notes": "Tempering duration"
+    },
+    "temper_cooling_code": {
+      "col_1_based": 27,
+      "role": "feature_process_cat",
+      "dtype": "int",
+      "unit": "code",
+      "notes": "0=furnace, 1=air, 2=oil quench, 3=water quench"
+    },
+    "anneal_temp_k": {
+      "col_1_based": 28,
+      "role": "feature_process",
+      "dtype": "float",
+      "unit": "K",
+      "notes": "SENTINEL: 0 means no annealing applied (1557/2066 rows); nonzero 873-1023 K"
+    },
+    "anneal_time_h": {
+      "col_1_based": 29,
+      "role": "feature_process",
+      "dtype": "float",
+      "unit": "hours",
+      "notes": "Placeholder/non-zero value even when anneal_temp_k==0; must gate on anneal_temp_k > 0"
+    },
+    "anneal_cooling_code": {
+      "col_1_based": 30,
+      "role": "feature_process_cat",
+      "dtype": "int",
+      "unit": "code",
+      "notes": "Must treat as 'not annealed' when anneal_temp_k==0"
+    }
+  },
+  "matminer_steel_strength": {
+    "formula": {
+      "role": "group_id_provenance",
+      "dtype": "string",
+      "unit": "atomic_fraction_formula",
+      "notes": "Provenance & grouping key only"
+    },
+    "elements_wt_pct": {
+      "columns": [
+        "c",
+        "mn",
+        "si",
+        "cr",
+        "ni",
+        "mo",
+        "v",
+        "n",
+        "nb",
+        "co",
+        "w",
+        "al",
+        "ti"
+      ],
+      "role": "feature_chemistry",
+      "dtype": "float",
+      "unit": "wt.%",
+      "notes": "13 elements in wt.% (Fe omitted)"
+    },
+    "yield strength": {
+      "role": "target",
+      "dtype": "float",
+      "unit": "MPa",
+      "notes": "312/312 present (1005.9-2510.3 MPa)"
+    },
+    "tensile strength": {
+      "role": "target",
+      "dtype": "float",
+      "unit": "MPa",
+      "notes": "312/312 present (1019-2570 MPa)"
+    },
+    "elongation": {
+      "role": "target_optional",
+      "dtype": "float",
+      "unit": "%",
+      "notes": "303/312 present (9 missing)"
+    }
+  },
+  "nims_fatigue_data": {
+    "Sl. No.": {
+      "role": "id",
+      "dtype": "int",
+      "unit": "none",
+      "notes": "Row serial number; EXCLUDE from features (corr with Fatigue = -0.26)"
+    },
+    "heat_treatment": {
+      "columns": [
+        "NT",
+        "THT",
+        "THt",
+        "THQCr",
+        "CT",
+        "Ct",
+        "DT",
+        "Dt",
+        "QmT",
+        "TT",
+        "Tt",
+        "TCr"
+      ],
+      "role": "feature_process",
+      "dtype": "float",
+      "unit": "C / min_or_h / C_per_s",
+      "notes": "30 C + 0 time codes inactive treatment step (e.g., non-carburized steels have CT=30, Ct=0, DT=30, Dt=0)"
+    },
+    "elements_wt_pct": {
+      "columns": [
+        "C",
+        "Si",
+        "Mn",
+        "P",
+        "S",
+        "Ni",
+        "Cr",
+        "Cu",
+        "Mo"
+      ],
+      "role": "feature_chemistry",
+      "dtype": "float",
+      "unit": "wt.%",
+      "notes": "9 elements in wt.% (Fe balance implicit)"
+    },
+    "RedRatio": {
+      "role": "feature_process",
+      "dtype": "float",
+      "unit": "ratio",
+      "notes": "Ingot-to-bar reduction ratio"
+    },
+    "dA_dB_dC": {
+      "columns": [
+        "dA",
+        "dB",
+        "dC"
+      ],
+      "role": "feature_optional_measured",
+      "dtype": "float",
+      "unit": "area_%",
+      "notes": "Measured inclusion area fractions (JIS/NIMS); exclude from composition+HT-only design mode"
+    },
+    "Fatigue": {
+      "role": "target",
+      "dtype": "float",
+      "unit": "MPa",
+      "notes": "Rotating-bending fatigue strength at 10^7 cycles (MPa)"
+    }
+  },
+  "alloys_csv": {
+    "status": "QUARANTINED",
+    "reason": "UTS header says (psi) while inspected values (e.g., CA15=700) are MPa; 476 compositions have conflicting UTS; spec sums 95.01-105.23%; no YS; unverified license"
+  },
+  "borg_hea_2020": {
+    "status": "DEFERRED_P3",
+    "notes": "Tensile-only subset (Type of test == 'T', n=357 after dedup) must be strictly separated from compression ('C', n=780) and unknown (n=388). Atomic/molar formula basis."
+  }
+}

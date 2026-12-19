@@ -1,0 +1,2 @@
+Name,Processing condition,Cluster Number (0 to 11),Al,Cu,Mn,N,Ni,Ti,S,Fe,Zr,P,Si,V,Mo,Co,C,Nb,B,Cr,(Ultimate) Tensile strength (MPa),Yield strength (MPa),Ductility (%),Cluster Number,Cluster label,source_entry_ids,duplicate_merge_count,primary_source_entry,quarantine_reason
+ASTM A611 Steel,Grade D,1,0.0,0.2,0.9,0.0,0.0,0.0,0.04,98.62,0.0,0.04,0.0,0.0,0.0,0.0,0.2,0.0,0.0,0.0,275,360,20,1,Hot rolled – general construction steel,1357;2664,2,1357,YS > UTS physical consistency violation (YS=360 > UTS=275 MPa)

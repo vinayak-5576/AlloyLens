@@ -1,0 +1,1143 @@
+{
+  "steel_primary": {
+    "coverage": {
+      "total_rows": 1942,
+      "total_groups": 212,
+      "group_overlaps": {
+        "train_vs_calibration": 0,
+        "train_vs_test": 0,
+        "calibration_vs_test": 0
+      },
+      "per_split": {
+        "train": {
+          "rows": 1400,
+          "row_pct": 72.09,
+          "groups": 102,
+          "group_pct": 48.11,
+          "target_stats": {
+            "ys_mpa": {
+              "mean": 620.214,
+              "median": 550.0,
+              "min": 165.0,
+              "max": 2395.0
+            },
+            "uts_mpa": {
+              "mean": 825.344,
+              "median": 786.0,
+              "min": 275.0,
+              "max": 2451.0
+            },
+            "ductility_pct": {
+              "mean": 19.163,
+              "median": 18.0,
+              "min": 3.0,
+              "max": 45.0
+            }
+          }
+        },
+        "calibration": {
+          "rows": 268,
+          "row_pct": 13.8,
+          "groups": 54,
+          "group_pct": 25.47,
+          "target_stats": {
+            "ys_mpa": {
+              "mean": 590.944,
+              "median": 542.5,
+              "min": 178.0,
+              "max": 2000.0
+            },
+            "uts_mpa": {
+              "mean": 807.884,
+              "median": 774.5,
+              "min": 300.0,
+              "max": 2150.0
+            },
+            "ductility_pct": {
+              "mean": 18.873,
+              "median": 18.0,
+              "min": 3.0,
+              "max": 46.0
+            }
+          }
+        },
+        "test": {
+          "rows": 274,
+          "row_pct": 14.11,
+          "groups": 56,
+          "group_pct": 26.42,
+          "target_stats": {
+            "ys_mpa": {
+              "mean": 610.923,
+              "median": 590.0,
+              "min": 159.0,
+              "max": 1800.0
+            },
+            "uts_mpa": {
+              "mean": 817.734,
+              "median": 803.5,
+              "min": 290.0,
+              "max": 2310.0
+            },
+            "ductility_pct": {
+              "mean": 18.679,
+              "median": 18.0,
+              "min": 5.0,
+              "max": 44.0
+            }
+          }
+        }
+      },
+      "strata_coverage": {
+        "0": {
+          "total_rows": 278,
+          "total_groups": 42,
+          "splits": {
+            "train": {
+              "rows": 185,
+              "groups": 25
+            },
+            "calibration": {
+              "rows": 47,
+              "groups": 8
+            },
+            "test": {
+              "rows": 46,
+              "groups": 9
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "1": {
+          "total_rows": 206,
+          "total_groups": 41,
+          "splits": {
+            "train": {
+              "rows": 138,
+              "groups": 18
+            },
+            "calibration": {
+              "rows": 34,
+              "groups": 11
+            },
+            "test": {
+              "rows": 34,
+              "groups": 12
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "2": {
+          "total_rows": 196,
+          "total_groups": 91,
+          "splits": {
+            "train": {
+              "rows": 131,
+              "groups": 50
+            },
+            "calibration": {
+              "rows": 33,
+              "groups": 21
+            },
+            "test": {
+              "rows": 32,
+              "groups": 20
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "3": {
+          "total_rows": 168,
+          "total_groups": 67,
+          "splits": {
+            "train": {
+              "rows": 113,
+              "groups": 39
+            },
+            "calibration": {
+              "rows": 27,
+              "groups": 13
+            },
+            "test": {
+              "rows": 28,
+              "groups": 15
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "4": {
+          "total_rows": 165,
+          "total_groups": 42,
+          "splits": {
+            "train": {
+              "rows": 126,
+              "groups": 30
+            },
+            "calibration": {
+              "rows": 19,
+              "groups": 6
+            },
+            "test": {
+              "rows": 20,
+              "groups": 6
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "5": {
+          "total_rows": 87,
+          "total_groups": 17,
+          "splits": {
+            "train": {
+              "rows": 60,
+              "groups": 10
+            },
+            "calibration": {
+              "rows": 13,
+              "groups": 3
+            },
+            "test": {
+              "rows": 14,
+              "groups": 4
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "6": {
+          "total_rows": 391,
+          "total_groups": 28,
+          "splits": {
+            "train": {
+              "rows": 305,
+              "groups": 19
+            },
+            "calibration": {
+              "rows": 40,
+              "groups": 4
+            },
+            "test": {
+              "rows": 46,
+              "groups": 5
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "7": {
+          "total_rows": 75,
+          "total_groups": 43,
+          "splits": {
+            "train": {
+              "rows": 58,
+              "groups": 30
+            },
+            "calibration": {
+              "rows": 8,
+              "groups": 6
+            },
+            "test": {
+              "rows": 9,
+              "groups": 7
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "8": {
+          "total_rows": 134,
+          "total_groups": 19,
+          "splits": {
+            "train": {
+              "rows": 99,
+              "groups": 14
+            },
+            "calibration": {
+              "rows": 20,
+              "groups": 3
+            },
+            "test": {
+              "rows": 15,
+              "groups": 2
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "9": {
+          "total_rows": 96,
+          "total_groups": 20,
+          "splits": {
+            "train": {
+              "rows": 68,
+              "groups": 13
+            },
+            "calibration": {
+              "rows": 12,
+              "groups": 3
+            },
+            "test": {
+              "rows": 16,
+              "groups": 4
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "10": {
+          "total_rows": 112,
+          "total_groups": 12,
+          "splits": {
+            "train": {
+              "rows": 85,
+              "groups": 8
+            },
+            "calibration": {
+              "rows": 15,
+              "groups": 3
+            },
+            "test": {
+              "rows": 12,
+              "groups": 1
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "11": {
+          "total_rows": 34,
+          "total_groups": 2,
+          "splits": {
+            "train": {
+              "rows": 32,
+              "groups": 1
+            },
+            "calibration": {
+              "rows": 0,
+              "groups": 0
+            },
+            "test": {
+              "rows": 2,
+              "groups": 1
+            }
+          },
+          "missing_from_splits": [
+            "calibration"
+          ],
+          "insufficient_coverage_flag": true
+        }
+      },
+      "cross_split_near_identical_chemistry": {
+        "train_vs_calibration": {
+          "unique_eval_chems": 71,
+          "within_0_01_wt_pct": 1,
+          "within_0_05_wt_pct": 13,
+          "within_0_10_wt_pct": 32,
+          "min_linf_wt_pct": 0.00175,
+          "median_linf_wt_pct": 0.11
+        },
+        "train_vs_test": {
+          "unique_eval_chems": 75,
+          "within_0_01_wt_pct": 2,
+          "within_0_05_wt_pct": 16,
+          "within_0_10_wt_pct": 38,
+          "min_linf_wt_pct": 0.005,
+          "median_linf_wt_pct": 0.1
+        }
+      }
+    },
+    "near_identical_chemistry_all_groups": {
+      "unique_chem_group_pairs_checked": 345,
+      "cross_group_pairs_linf_le_0.01": 12,
+      "cross_group_pairs_linf_le_0.05": 95,
+      "sample_pairs_le_0_05": [
+        {
+          "group_a": "CG_065",
+          "group_b": "CG_066",
+          "linf_wt_pct": 0.03,
+          "label_a": "AISI 4118 Steel",
+          "label_b": "AISI 4118H Steel"
+        },
+        {
+          "group_a": "CG_067",
+          "group_b": "CG_068",
+          "linf_wt_pct": 0.045,
+          "label_a": "AISI 4130 Steel",
+          "label_b": "AISI 4130H Steel"
+        },
+        {
+          "group_a": "CG_069",
+          "group_b": "CG_070",
+          "linf_wt_pct": 0.05,
+          "label_a": "AISI 4140 Steel",
+          "label_b": "AISI 4140H Steel"
+        },
+        {
+          "group_a": "CG_069",
+          "group_b": "CG_070",
+          "linf_wt_pct": 0.025,
+          "label_a": "AISI 4140 Steel",
+          "label_b": "AISI 4140H Steel"
+        },
+        {
+          "group_a": "CG_072",
+          "group_b": "CG_071",
+          "linf_wt_pct": 0.025,
+          "label_a": "AISI 4150H Steel",
+          "label_b": "AISI 4150 Steel"
+        },
+        {
+          "group_a": "CG_077",
+          "group_b": "CG_078",
+          "linf_wt_pct": 0.005,
+          "label_a": "AISI 4419 Steel",
+          "label_b": "AISI 4419H Steel"
+        },
+        {
+          "group_a": "CG_075",
+          "group_b": "CG_187",
+          "linf_wt_pct": 0.025,
+          "label_a": "AISI 4340 Steel",
+          "label_b": "ATI Allvac\u00c2\u00ae Nickelvac\u00c2\u00ae 43-40 UNS G43400"
+        },
+        {
+          "group_a": "CG_076",
+          "group_b": "CG_117",
+          "linf_wt_pct": 0.05,
+          "label_a": "AISI 4340H Steel",
+          "label_b": "AISI E4340 H Steel"
+        },
+        {
+          "group_a": "CG_086",
+          "group_b": "CG_085",
+          "linf_wt_pct": 0.005,
+          "label_a": "AISI 4815H Steel",
+          "label_b": "AISI 4815 Steel"
+        },
+        {
+          "group_a": "CG_087",
+          "group_b": "CG_088",
+          "linf_wt_pct": 0.005,
+          "label_a": "AISI 4820 Steel",
+          "label_b": "AISI 4820H Steel"
+        },
+        {
+          "group_a": "CG_089",
+          "group_b": "CG_090",
+          "linf_wt_pct": 0.005,
+          "label_a": "AISI 5120 Steel",
+          "label_b": "AISI 5120H Steel"
+        },
+        {
+          "group_a": "CG_093",
+          "group_b": "CG_094",
+          "linf_wt_pct": 0.00175,
+          "label_a": "AISI 5160 Steel",
+          "label_b": "AISI 51B60 Steel"
+        },
+        {
+          "group_a": "CG_095",
+          "group_b": "CG_096",
+          "linf_wt_pct": 0.025,
+          "label_a": "AISI 6150 Steel",
+          "label_b": "AISI 6150H Steel"
+        },
+        {
+          "group_a": "CG_100",
+          "group_b": "CG_101",
+          "linf_wt_pct": 0.025,
+          "label_a": "AISI 8620 Steel",
+          "label_b": "AISI 8620H Steel"
+        },
+        {
+          "group_a": "CG_100",
+          "group_b": "CG_102",
+          "linf_wt_pct": 0.025,
+          "label_a": "AISI 8620 Steel",
+          "label_b": "AISI 8622 Steel"
+        },
+        {
+          "group_a": "CG_100",
+          "group_b": "CG_103",
+          "linf_wt_pct": 0.04,
+          "label_a": "AISI 8620 Steel",
+          "label_b": "AISI 8622H Steel"
+        },
+        {
+          "group_a": "CG_098",
+          "group_b": "CG_099",
+          "linf_wt_pct": 0.005,
+          "label_a": "AISI 8617 Steel",
+          "label_b": "AISI 8617H Steel"
+        },
+        {
+          "group_a": "CG_098",
+          "group_b": "CG_101",
+          "linf_wt_pct": 0.03,
+          "label_a": "AISI 8617 Steel",
+          "label_b": "AISI 8620H Steel"
+        },
+        {
+          "group_a": "CG_098",
+          "group_b": "CG_103",
+          "linf_wt_pct": 0.045,
+          "label_a": "AISI 8617 Steel",
+          "label_b": "AISI 8622H Steel"
+        },
+        {
+          "group_a": "CG_098",
+          "group_b": "CG_097",
+          "linf_wt_pct": 0.02,
+          "label_a": "AISI 8617 Steel",
+          "label_b": "AISI 8615 Steel"
+        },
+        {
+          "group_a": "CG_099",
+          "group_b": "CG_101",
+          "linf_wt_pct": 0.035,
+          "label_a": "AISI 8617H Steel",
+          "label_b": "AISI 8620H Steel"
+        },
+        {
+          "group_a": "CG_099",
+          "group_b": "CG_103",
+          "linf_wt_pct": 0.05,
+          "label_a": "AISI 8617H Steel",
+          "label_b": "AISI 8622H Steel"
+        },
+        {
+          "group_a": "CG_099",
+          "group_b": "CG_097",
+          "linf_wt_pct": 0.015,
+          "label_a": "AISI 8617H Steel",
+          "label_b": "AISI 8615 Steel"
+        },
+        {
+          "group_a": "CG_101",
+          "group_b": "CG_102",
+          "linf_wt_pct": 0.025,
+          "label_a": "AISI 8620H Steel",
+          "label_b": "AISI 8622 Steel"
+        },
+        {
+          "group_a": "CG_101",
+          "group_b": "CG_103",
+          "linf_wt_pct": 0.025,
+          "label_a": "AISI 8620H Steel",
+          "label_b": "AISI 8622H Steel"
+        }
+      ],
+      "cross_group_pairs_linf_le_0.10": 342
+    },
+    "cluster_purity": {
+      "processing_strings_mapping_to_multiple_clusters": 0,
+      "cluster_5_and_8_raw_label_identical": true,
+      "cluster_11_group_count": 2,
+      "cluster_11_row_count": 34,
+      "cluster_11_group_ids": [
+        "CG_159",
+        "CG_175"
+      ]
+    }
+  },
+  "creep": {
+    "coverage": {
+      "total_rows": 2066,
+      "total_groups": 154,
+      "group_overlaps": {
+        "train_vs_calibration": 0,
+        "train_vs_test": 0,
+        "calibration_vs_test": 0
+      },
+      "per_split": {
+        "train": {
+          "rows": 1455,
+          "row_pct": 70.43,
+          "groups": 81,
+          "group_pct": 52.6,
+          "target_stats": {
+            "log10_lifetime_h": {
+              "mean": 3.06,
+              "median": 3.123,
+              "min": -0.222,
+              "max": 5.225
+            },
+            "lifetime_h": {
+              "mean": 7865.193,
+              "median": 1328.0,
+              "min": 0.6,
+              "max": 167723.0
+            }
+          }
+        },
+        "calibration": {
+          "rows": 305,
+          "row_pct": 14.76,
+          "groups": 36,
+          "group_pct": 23.38,
+          "target_stats": {
+            "log10_lifetime_h": {
+              "mean": 2.922,
+              "median": 3.031,
+              "min": 0.146,
+              "max": 5.285
+            },
+            "lifetime_h": {
+              "mean": 6781.87,
+              "median": 1075.0,
+              "min": 1.4,
+              "max": 192607.0
+            }
+          }
+        },
+        "test": {
+          "rows": 306,
+          "row_pct": 14.81,
+          "groups": 37,
+          "group_pct": 24.03,
+          "target_stats": {
+            "log10_lifetime_h": {
+              "mean": 2.934,
+              "median": 3.004,
+              "min": 0.0,
+              "max": 5.073
+            },
+            "lifetime_h": {
+              "mean": 5555.943,
+              "median": 1009.0,
+              "min": 1.0,
+              "max": 118313.0
+            }
+          }
+        }
+      },
+      "strata_coverage": {
+        "2.25Cr_low_alloy": {
+          "total_rows": 410,
+          "total_groups": 15,
+          "splits": {
+            "train": {
+              "rows": 285,
+              "groups": 9
+            },
+            "calibration": {
+              "rows": 62,
+              "groups": 3
+            },
+            "test": {
+              "rows": 63,
+              "groups": 3
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "9_to_12Cr_ferritic_martensitic": {
+          "total_rows": 1652,
+          "total_groups": 138,
+          "splits": {
+            "train": {
+              "rows": 1166,
+              "groups": 71
+            },
+            "calibration": {
+              "rows": 243,
+              "groups": 33
+            },
+            "test": {
+              "rows": 243,
+              "groups": 34
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "other_Cr_transitional": {
+          "total_rows": 4,
+          "total_groups": 1,
+          "splits": {
+            "train": {
+              "rows": 4,
+              "groups": 1
+            },
+            "calibration": {
+              "rows": 0,
+              "groups": 0
+            },
+            "test": {
+              "rows": 0,
+              "groups": 0
+            }
+          },
+          "missing_from_splits": [
+            "calibration",
+            "test"
+          ],
+          "insufficient_coverage_flag": true
+        }
+      },
+      "cross_split_near_identical_chemistry": {
+        "train_vs_calibration": {
+          "unique_eval_chems": 36,
+          "within_0_01_wt_pct": 0,
+          "within_0_05_wt_pct": 1,
+          "within_0_10_wt_pct": 11,
+          "min_linf_wt_pct": 0.05,
+          "median_linf_wt_pct": 0.2525
+        },
+        "train_vs_test": {
+          "unique_eval_chems": 37,
+          "within_0_01_wt_pct": 1,
+          "within_0_05_wt_pct": 5,
+          "within_0_10_wt_pct": 8,
+          "min_linf_wt_pct": 0.005,
+          "median_linf_wt_pct": 0.24
+        }
+      }
+    },
+    "near_identical_chemistry_all_groups": {
+      "unique_chem_group_pairs_checked": 154,
+      "cross_group_pairs_linf_le_0.01": 7,
+      "cross_group_pairs_linf_le_0.05": 25,
+      "sample_pairs_le_0_05": [
+        {
+          "group_a": "CREEP_G_122",
+          "group_b": "CREEP_G_123",
+          "linf_wt_pct": 0.04,
+          "label_a": "2.25Cr_low_alloy",
+          "label_b": "2.25Cr_low_alloy"
+        },
+        {
+          "group_a": "CREEP_G_129",
+          "group_b": "CREEP_G_130",
+          "linf_wt_pct": 0.04,
+          "label_a": "2.25Cr_low_alloy",
+          "label_b": "2.25Cr_low_alloy"
+        },
+        {
+          "group_a": "CREEP_G_042",
+          "group_b": "CREEP_G_112",
+          "linf_wt_pct": 0.04,
+          "label_a": "2.25Cr_low_alloy",
+          "label_b": "2.25Cr_low_alloy"
+        },
+        {
+          "group_a": "CREEP_G_123",
+          "group_b": "CREEP_G_108",
+          "linf_wt_pct": 0.04,
+          "label_a": "2.25Cr_low_alloy",
+          "label_b": "2.25Cr_low_alloy"
+        },
+        {
+          "group_a": "CREEP_G_087",
+          "group_b": "CREEP_G_111",
+          "linf_wt_pct": 0.02,
+          "label_a": "2.25Cr_low_alloy",
+          "label_b": "2.25Cr_low_alloy"
+        },
+        {
+          "group_a": "CREEP_G_067",
+          "group_b": "CREEP_G_068",
+          "linf_wt_pct": 0.05,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_093",
+          "group_b": "CREEP_G_092",
+          "linf_wt_pct": 0.005,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_093",
+          "group_b": "CREEP_G_094",
+          "linf_wt_pct": 0.004,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_093",
+          "group_b": "CREEP_G_032",
+          "linf_wt_pct": 0.04,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_093",
+          "group_b": "CREEP_G_054",
+          "linf_wt_pct": 0.04,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_092",
+          "group_b": "CREEP_G_094",
+          "linf_wt_pct": 0.005,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_092",
+          "group_b": "CREEP_G_032",
+          "linf_wt_pct": 0.04,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_092",
+          "group_b": "CREEP_G_054",
+          "linf_wt_pct": 0.04,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_063",
+          "group_b": "CREEP_G_062",
+          "linf_wt_pct": 0.004,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_079",
+          "group_b": "CREEP_G_078",
+          "linf_wt_pct": 0.004,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_094",
+          "group_b": "CREEP_G_032",
+          "linf_wt_pct": 0.04,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_094",
+          "group_b": "CREEP_G_054",
+          "linf_wt_pct": 0.04,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_032",
+          "group_b": "CREEP_G_054",
+          "linf_wt_pct": 0.04,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_032",
+          "group_b": "CREEP_G_059",
+          "linf_wt_pct": 0.04,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_054",
+          "group_b": "CREEP_G_059",
+          "linf_wt_pct": 0.03,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_071",
+          "group_b": "CREEP_G_069",
+          "linf_wt_pct": 0.05,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_060",
+          "group_b": "CREEP_G_043",
+          "linf_wt_pct": 0.03,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_103",
+          "group_b": "CREEP_G_102",
+          "linf_wt_pct": 0.002,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_142",
+          "group_b": "CREEP_G_143",
+          "linf_wt_pct": 0.002,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        },
+        {
+          "group_a": "CREEP_G_083",
+          "group_b": "CREEP_G_082",
+          "linf_wt_pct": 0.05,
+          "label_a": "9_to_12Cr_ferritic_martensitic",
+          "label_b": "9_to_12Cr_ferritic_martensitic"
+        }
+      ],
+      "cross_group_pairs_linf_le_0.10": 95
+    },
+    "anneal_sentinel_masked_rows": 1557,
+    "replicate_condition_rows_preserved": 131
+  },
+  "fatigue": {
+    "coverage": {
+      "total_rows": 437,
+      "total_groups": 155,
+      "group_overlaps": {
+        "train_vs_calibration": 0,
+        "train_vs_test": 0,
+        "calibration_vs_test": 0
+      },
+      "per_split": {
+        "train": {
+          "rows": 307,
+          "row_pct": 70.25,
+          "groups": 103,
+          "group_pct": 66.45,
+          "target_stats": {
+            "fatigue_strength_mpa": {
+              "mean": 557.651,
+              "median": 504.0,
+              "min": 225.0,
+              "max": 1190.0
+            }
+          }
+        },
+        "calibration": {
+          "rows": 65,
+          "row_pct": 14.87,
+          "groups": 26,
+          "group_pct": 16.77,
+          "target_stats": {
+            "fatigue_strength_mpa": {
+              "mean": 546.369,
+              "median": 505.0,
+              "min": 235.0,
+              "max": 1120.0
+            }
+          }
+        },
+        "test": {
+          "rows": 65,
+          "row_pct": 14.87,
+          "groups": 26,
+          "group_pct": 16.77,
+          "target_stats": {
+            "fatigue_strength_mpa": {
+              "mean": 537.015,
+              "median": 508.0,
+              "min": 232.0,
+              "max": 1030.0
+            }
+          }
+        }
+      },
+      "strata_coverage": {
+        "0": {
+          "total_rows": 389,
+          "total_groups": 143,
+          "splits": {
+            "train": {
+              "rows": 267,
+              "groups": 93
+            },
+            "calibration": {
+              "rows": 61,
+              "groups": 25
+            },
+            "test": {
+              "rows": 61,
+              "groups": 25
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        },
+        "1": {
+          "total_rows": 48,
+          "total_groups": 12,
+          "splits": {
+            "train": {
+              "rows": 40,
+              "groups": 10
+            },
+            "calibration": {
+              "rows": 4,
+              "groups": 1
+            },
+            "test": {
+              "rows": 4,
+              "groups": 1
+            }
+          },
+          "missing_from_splits": [],
+          "insufficient_coverage_flag": false
+        }
+      },
+      "cross_split_near_identical_chemistry": {
+        "train_vs_calibration": {
+          "unique_eval_chems": 26,
+          "within_0_01_wt_pct": 0,
+          "within_0_05_wt_pct": 13,
+          "within_0_10_wt_pct": 22,
+          "min_linf_wt_pct": 0.01,
+          "median_linf_wt_pct": 0.05
+        },
+        "train_vs_test": {
+          "unique_eval_chems": 26,
+          "within_0_01_wt_pct": 0,
+          "within_0_05_wt_pct": 15,
+          "within_0_10_wt_pct": 20,
+          "min_linf_wt_pct": 0.02,
+          "median_linf_wt_pct": 0.05
+        }
+      }
+    },
+    "near_identical_chemistry_all_groups": {
+      "unique_chem_group_pairs_checked": 155,
+      "cross_group_pairs_linf_le_0.01": 0,
+      "cross_group_pairs_linf_le_0.05": 97,
+      "sample_pairs_le_0_05": [
+        {
+          "group_a": "FAT_G_016",
+          "group_b": "FAT_G_009",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_016",
+          "group_b": "FAT_G_017",
+          "linf_wt_pct": 0.03
+        },
+        {
+          "group_a": "FAT_G_019",
+          "group_b": "FAT_G_010",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_018",
+          "group_b": "FAT_G_022",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_018",
+          "group_b": "FAT_G_021",
+          "linf_wt_pct": 0.03
+        },
+        {
+          "group_a": "FAT_G_018",
+          "group_b": "FAT_G_010",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_018",
+          "group_b": "FAT_G_012",
+          "linf_wt_pct": 0.03
+        },
+        {
+          "group_a": "FAT_G_009",
+          "group_b": "FAT_G_017",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_017",
+          "group_b": "FAT_G_010",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_022",
+          "group_b": "FAT_G_021",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_021",
+          "group_b": "FAT_G_012",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_010",
+          "group_b": "FAT_G_012",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_040",
+          "group_b": "FAT_G_032",
+          "linf_wt_pct": 0.02
+        },
+        {
+          "group_a": "FAT_G_040",
+          "group_b": "FAT_G_044",
+          "linf_wt_pct": 0.05
+        },
+        {
+          "group_a": "FAT_G_047",
+          "group_b": "FAT_G_033",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_047",
+          "group_b": "FAT_G_056",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_038",
+          "group_b": "FAT_G_028",
+          "linf_wt_pct": 0.02
+        },
+        {
+          "group_a": "FAT_G_038",
+          "group_b": "FAT_G_055",
+          "linf_wt_pct": 0.03
+        },
+        {
+          "group_a": "FAT_G_049",
+          "group_b": "FAT_G_064",
+          "linf_wt_pct": 0.03
+        },
+        {
+          "group_a": "FAT_G_032",
+          "group_b": "FAT_G_055",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_033",
+          "group_b": "FAT_G_056",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_028",
+          "group_b": "FAT_G_055",
+          "linf_wt_pct": 0.05
+        },
+        {
+          "group_a": "FAT_G_121",
+          "group_b": "FAT_G_122",
+          "linf_wt_pct": 0.03
+        },
+        {
+          "group_a": "FAT_G_121",
+          "group_b": "FAT_G_129",
+          "linf_wt_pct": 0.04
+        },
+        {
+          "group_a": "FAT_G_121",
+          "group_b": "FAT_G_109",
+          "linf_wt_pct": 0.04
+        }
+      ],
+      "cross_group_pairs_linf_le_0.10": 625
+    },
+    "inactive_stage_counts": {
+      "no_through_hardening": 59,
+      "no_carburizing": 389,
+      "no_diffusion": 389,
+      "no_tempering": 11
+    }
+  }
+}

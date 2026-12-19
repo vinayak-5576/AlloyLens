@@ -1,0 +1,1943 @@
+record_id,cluster_id,processing_condition_raw,temper_temp_c,n_temper_steps,quench_temp_c,norm_temp_c,anneal_temp_c,section_mm,section_status
+STEEL_0000,0,"Normalized At 925C (1700F), Machined To 25 mm (1 In.) Rounds, Pseudocarburized At 925C (1700F), Box Cooled To Rt, Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper",150.0,1,800.0,925.0,,25.0,single_mm
+STEEL_0001,10,"Water Quenched 865C (1590F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,865.0,,,100.0,single_mm
+STEEL_0002,10,"Water Quenched 865C (1590F), 480C (900F) Temper, 50 mm (2 In.) Round",480.0,1,865.0,,,50.0,single_mm
+STEEL_0003,10,"Water Quenched 865C (1590F), 480C (900F) Temper, 25 mm (1 In.) Round",480.0,1,865.0,,,25.0,single_mm
+STEEL_0004,10,"Water Quenched 865C (1590F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,865.0,,,50.0,single_mm
+STEEL_0005,10,"Water Quenched 865C (1590F), 480C (900F) Temper, 100 mm (4 In.) Round",480.0,1,865.0,,,100.0,single_mm
+STEEL_0006,0,"Normalized At 925C (1700F), Machined To 13.7 mm (0.540 In.) Rounds, Pseudocarburized At 925C (1700F), Box Cooled To Rt, Reheated To 775C (1430F) And Oil Quenched, 150C (300F) Temper",150.0,1,775.0,925.0,,13.7,single_mm
+STEEL_0007,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0008,4,"Normalized At 910C (1670F), Air Cooled, 100 mm (4 In.) Round",,0,,910.0,,100.0,single_mm
+STEEL_0009,4,"Normalized At 910C (1670F), Air Cooled, 50 mm (2 In.) Round",,0,,910.0,,50.0,single_mm
+STEEL_0010,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 230C (450F) Temper, 25 mm (1 In.) Round",230.0,2,830.0,,,25.0,single_mm
+STEEL_0011,10,"Water Quenched 855C (1570F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,855.0,,,13.0,single_mm
+STEEL_0012,5,"Direct Quenched From Pot, Carburized, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0013,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 150C (300F) Temper, 100 mm (4 In.) Round",150.0,2,830.0,,,100.0,single_mm
+STEEL_0014,10,"Water Quenched 855C (1570F), 480C (900F) Temper, 100 mm (4 In.) Round",480.0,1,855.0,,,100.0,single_mm
+STEEL_0015,10,"Water Quenched 855C (1570F), 480C (900F) Temper, 25 mm (1 In.) Round",480.0,1,855.0,,,25.0,single_mm
+STEEL_0016,10,"Water Quenched 855C (1570F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,855.0,,,50.0,single_mm
+STEEL_0017,4,"Normalized At 870C (1600F), Air Cooled, 13 mm (0.5 In.) Round",,0,,870.0,,13.0,single_mm
+STEEL_0018,4,"Normalized At 870C (1600F), Air Cooled, 100 mm (4 In.) Round",,0,,870.0,,100.0,single_mm
+STEEL_0019,8,"Mock Carburized, 150C (300F) Temper, 14 mm (0.55 In.) Round",150.0,1,,,,14.0,single_mm
+STEEL_0020,4,"Normalized At 870C (1600F), Air Cooled, 100 mm (4 In.) Round",,0,,870.0,,100.0,single_mm
+STEEL_0021,6,"Oil Quenched, 100 mm (4 In.) Round (845C (1550F) Quench, 650C (1200F) Temper)",650.0,1,845.0,,,100.0,single_mm
+STEEL_0022,4,"Normalized At 870C (1600F), Air Cooled, 25 mm (1 In.) Round",,0,,870.0,,25.0,single_mm
+STEEL_0023,4,Normalized At 870C (1600F),,0,,870.0,,,absent
+STEEL_0024,4,"Normalized At 870C (1600F), Air Cooled, 25 mm (1 In.) Round",,0,,870.0,,25.0,single_mm
+STEEL_0025,6,"Oil Quenched, 25 mm (1 In.) Round (845C (1550F) Quench, 595C (1100F) Temper)",595.0,1,845.0,,,25.0,single_mm
+STEEL_0026,6,"Oil Quenched, 50 mm (2 In.) Round (845C (1550F) Quench, 595C (1100F) Temper)",595.0,1,845.0,,,50.0,single_mm
+STEEL_0027,7,"Annealed At 870C (1600F), Furnace Cooled At 11C (20F)/Hour, 25 mm (1 In.) Round",,0,,,870.0,25.0,single_mm
+STEEL_0028,4,"Normalized At 910C (1670F), Air Cooled, 25 mm (1 In.) Round",,0,,910.0,,25.0,single_mm
+STEEL_0029,6,"Oil Quenched, 100 mm (4 In.) Round [845C (1550F) Quench, 540C (1000F) Temper]",540.0,1,845.0,,,100.0,single_mm
+STEEL_0030,0,"Normalized At 925C (1700F), Machined To 25 mm (1 In.) Rounds, Pseudocarburized At 925C (1700F), Box Cooled To Rt, Reheated To 855C (1570F) And Oil Quenched, 150C (300F) Temper",150.0,1,855.0,925.0,,25.0,single_mm
+STEEL_0031,10,"Water Quenched 865C (1590F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,865.0,,,25.0,single_mm
+STEEL_0032,10,"Water Quenched 865C (1590F), 540C (1000F) Temper, 14 mm (0.55 In.) Round",540.0,1,865.0,,,14.0,single_mm
+STEEL_0033,5,"Single Quenched And Tempered, Carburized, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0034,4,"Normalized At 870C (1600F), Air Cooled, 50 mm (2 In.) Round",,0,,870.0,,50.0,single_mm
+STEEL_0035,4,"Normalized At 870C (1600F), Air Cooled, 25 mm (1 In.) Round",,0,,870.0,,25.0,single_mm
+STEEL_0036,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0037,6,"Oil Quenched, 315C (600F) Temper, 25 mm (1 In.) Round",315.0,1,,,,25.0,single_mm
+STEEL_0038,6,"Oil Quenched, 205C (400F) Temper, 25 mm (1 In.) Round",205.0,1,,,,25.0,single_mm
+STEEL_0039,10,"Water Quenched 855C (1570F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,855.0,,,50.0,single_mm
+STEEL_0040,4,"Normalized At 870C (1600F), Air Cooled, 50 mm (2 In.) Round",,0,,870.0,,50.0,single_mm
+STEEL_0041,0,"Normalized At 870C (1600F), Reheated To 845C (1550F), Oil Quenched, 370C (700F) Temper, 25 mm (1 In.) Round",370.0,1,845.0,870.0,,25.0,single_mm
+STEEL_0042,10,"Water Quenched 865C (1590F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,865.0,,,25.0,single_mm
+STEEL_0043,4,"Normalized At 910C (1670F), Air Cooled, 25 mm (1 In.) Round",,0,,910.0,,25.0,single_mm
+STEEL_0044,4,"Normalized At 910C (1670F), Air Cooled, 50 mm (2 In.) Round",,0,,910.0,,50.0,single_mm
+STEEL_0045,10,"Water Quenched 865C (1590F), 480C (900F) Temper, 14 mm (0.55 In.) Round",480.0,1,865.0,,,14.0,single_mm
+STEEL_0046,10,"Water Quenched 855C (1570F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,855.0,,,50.0,single_mm
+STEEL_0047,7,"Annealed At 865C (1585F), Furnace Cooled 11C (20F)/Hour To 680C (1255F), Air Cooled, 25 mm (1 In.) Round",,0,,,865.0,25.0,single_mm
+STEEL_0048,0,"Normalized At 870C (1600F), Reheated To 845C (1550F), Oil Quenched, 260C (500F) Temper, 25 mm (1 In.) Round",260.0,1,845.0,870.0,,25.0,single_mm
+STEEL_0049,0,"Normalized At 870C (1600F), Reheated To 845C (1550F), Oil Quenched, 425C (800F) Temper, 25 mm (1 In.) Round",425.0,1,845.0,870.0,,25.0,single_mm
+STEEL_0050,4,"Normalized At 910C (1670F), Air Cooled, 14 mm (0.55 In.) Round",,0,,910.0,,14.0,single_mm
+STEEL_0051,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,845.0,,,100.0,single_mm
+STEEL_0052,4,Normalized At 870C (1600F),,0,,870.0,,,absent
+STEEL_0053,6,"Oil Quenched, 25 mm (1 In.) Round [845C (1550F) Quench, 540C (1000F) Temper]",540.0,1,845.0,,,25.0,single_mm
+STEEL_0054,10,"Water Quenched 855C (1570F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,855.0,,,100.0,single_mm
+STEEL_0055,10,"Water Quenched 855C (1570F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,855.0,,,50.0,single_mm
+STEEL_0056,0,"Normalized At 925C (1700F), Machined To 13.7 mm (0.540 In.) Rounds, Pseudocarburized At 925C (1700F), Box Cooled To Rt, Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper",150.0,1,800.0,925.0,,13.7,single_mm
+STEEL_0057,6,"Oil Quenched, 25 mm (1 In.) Round (845C (1550F) Quench, 650C (1200F) Temper)",650.0,1,845.0,,,25.0,single_mm
+STEEL_0058,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,845.0,,,13.0,single_mm
+STEEL_0059,6,"Oil Quenched, 13 mm (0.5 In.) Round [845C (1550F) Quench, 540C (1000F) Temper]",540.0,1,845.0,,,13.0,single_mm
+STEEL_0060,10,"Water Quenched 855C (1570F), 480C (900F) Temper, 100 mm (4 In.) Round",480.0,1,855.0,,,100.0,single_mm
+STEEL_0061,6,"Oil Quenched, 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,,,,25.0,single_mm
+STEEL_0062,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,845.0,,,100.0,single_mm
+STEEL_0063,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,845.0,,,50.0,single_mm
+STEEL_0064,0,"Normalized At 870C (1600F), Reheated To 845C (1550F), Oil Quenched, 315C (600F) Temper, 25 mm (1 In.) Round",315.0,1,845.0,870.0,,25.0,single_mm
+STEEL_0065,0,"Normalized At 870C (1600F), Reheated To 845C (1550F), Oil Quenched, 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,870.0,,25.0,single_mm
+STEEL_0066,6,"Oil Quenched 845C (1550F), Tempered 540C (1000F), 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_0067,4,"Normalized At 870C (1600F), Air Cooled, 25 mm (1 In.) Round",,0,,870.0,,25.0,single_mm
+STEEL_0068,6,"Oil Quenched, Tempered 205C (400F), 25 mm (1 In.) Round",205.0,1,,,,25.0,single_mm
+STEEL_0069,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 230C (450F) Temper, 100 mm (4 In.) Round",230.0,2,830.0,,,100.0,single_mm
+STEEL_0070,5,"Double Quenched And Tempered, Carburized, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0071,7,Annealed 815C,,0,,,815.0,,absent
+STEEL_0072,10,"Water Quenched 855C (1570F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,855.0,,,13.0,single_mm
+STEEL_0073,6,"Oil Quenched, 50 mm (2 In.) Round (845C (1550F) Quench, 650C (1200F) Temper)",650.0,1,845.0,,,50.0,single_mm
+STEEL_0074,4,"Normalized At 870C (1600F), Air Cooled, 50 mm (2 In.) Round",,0,,870.0,,50.0,single_mm
+STEEL_0075,10,"Water Quenched 855C (1570F), 480C (900F) Temper, 50 mm (2 In.) Round",480.0,1,855.0,,,50.0,single_mm
+STEEL_0076,0,"Normalized At 870C (1600F), Reheated To 845C (1550F), Oil Quenched, 480C (900F) Temper, 25 mm (1 In.) Round",480.0,1,845.0,870.0,,25.0,single_mm
+STEEL_0077,6,"Oil Quenched, 100 mm (4 In.) Round (845C (1550F) Quench, 595C (1100F) Temper)",595.0,1,845.0,,,100.0,single_mm
+STEEL_0078,6,"Oil Quenched, 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,,,,25.0,single_mm
+STEEL_0079,0,"Heat Treated, Tempered 480C (900F), 25 mm (1 In.) Round",480.0,1,,,,25.0,single_mm
+STEEL_0080,0,"Normalized At 870C (1600F), Reheated To 845C (1550F), Oil Quenched, 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,845.0,870.0,,25.0,single_mm
+STEEL_0081,0,"Heat Treated, Tempered 425C (800F), 25 mm (1 In.) Round",425.0,1,,,,25.0,single_mm
+STEEL_0082,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 150C (300F) Temper, 14 mm (0.55 In.) Round",150.0,2,830.0,,,14.0,single_mm
+STEEL_0083,4,"Normalized At 870C (1600F), Air Cooled, 13 mm (0.5 In.) Round",,0,,870.0,,13.0,single_mm
+STEEL_0084,4,"Normalized At 870C (1600F), Air Cooled, 13 mm (0.5 In.) Round",,0,,870.0,,13.0,single_mm
+STEEL_0085,0,"Normalized At 870C (1600F), Reheated To 845C (1550F), Oil Quenched, 705C (1300F) Temper, 25 mm (1 In.) Round",705.0,1,845.0,870.0,,25.0,single_mm
+STEEL_0086,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,,,25.0,single_mm
+STEEL_0087,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,845.0,,,50.0,single_mm
+STEEL_0088,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,845.0,,,25.0,single_mm
+STEEL_0089,6,"Oil Quenched 845C (1550F), Tempered 540C (1000F), 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_0090,0,"Normalized At 925C (1700F), Machined To 13.7 mm (0.540 In.) Rounds, Pseudocarburized At 925C (1700F) And Oil Quenched, 150C (300F) Temper",150.0,1,925.0,925.0,,13.7,single_mm
+STEEL_0091,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,2,830.0,,,25.0,single_mm
+STEEL_0092,4,"Normalized At 870C (1600F), Air Cooled, 100 mm (4 In.) Round",,0,,870.0,,100.0,single_mm
+STEEL_0093,6,"Oil Quenched, 13 mm (0.5 In.) Round (845C (1550F) Quench, 595C (1100F) Temper)",595.0,1,845.0,,,13.0,single_mm
+STEEL_0094,7,"Annealed At 870C (1600F), Furnace Cooled At 11C (20F)/Hour, 25 mm (1 In.) Round",,0,,,870.0,25.0,single_mm
+STEEL_0095,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_0096,0,"Normalized At 925C (1700F), Machined To 25 mm (1 In.) Rounds, Pseudocarburized At 925C (1700F) And Oil Quenched, 150C (300F) Temper",150.0,1,925.0,925.0,,25.0,single_mm
+STEEL_0097,10,"Water Quenched 855C (1570F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,855.0,,,13.0,single_mm
+STEEL_0098,0,"Heat Treated, Tempered 315C (600F), 25 mm (1 In.) Round",315.0,1,,,,25.0,single_mm
+STEEL_0099,0,"Normalized At 870C (1600F), Reheated To 845C (1550F), Oil Quenched, 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,870.0,,25.0,single_mm
+STEEL_0100,6,"Oil Quenched, Tempered 315C (600F), 25 mm (1 In.) Round",315.0,1,,,,25.0,single_mm
+STEEL_0101,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_0102,6,"Oil Quenched, 13 mm (0.5 In.) Round (845C (1550F) Quench, 650C (1200F) Temper)",650.0,1,845.0,,,13.0,single_mm
+STEEL_0103,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 230C (450F) Temper, 14 mm (0.55 In.) Round",230.0,2,830.0,,,14.0,single_mm
+STEEL_0104,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_0105,5,"Direct Quenched From Pot, Carburized, 230C (450F) Temper",230.0,1,,,,,absent
+STEEL_0106,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,845.0,,,13.0,single_mm
+STEEL_0107,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_0108,10,"Water Quenched 855C (1570F), 480C (900F) Temper, 13 mm (0.5 In.) Round",480.0,1,855.0,,,13.0,single_mm
+STEEL_0109,0,"Heat Treated, Tempered 205C (400F), 25 mm (1 In.) Round",205.0,1,,,,25.0,single_mm
+STEEL_0110,6,"Oil Quenched, 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,,,,25.0,single_mm
+STEEL_0111,10,"Water Quenched 865C (1590F), 595C (1100F) Temper, 14 mm (0.55 In.) Round",595.0,1,865.0,,,14.0,single_mm
+STEEL_0112,10,"Water Quenched 855C (1570F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,855.0,,,13.0,single_mm
+STEEL_0113,7,"Annealed At 830C (1525F), Furnace Cooled 11C (20F)/Hour, Air Cooled, 25 mm (1 In.) Round",,0,,,830.0,25.0,single_mm
+STEEL_0114,10,"Water Quenched 855C (1570F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,855.0,,,25.0,single_mm
+STEEL_0115,5,"Single Quenched, 150C (300F) Temper, 1.2 mm Case Depth",150.0,1,,,,1.2,single_mm
+STEEL_0116,0,"Normalized At 925C (1700F), Machined To 25 mm (1 In.) Rounds, Pseudocarburized At 925C (1700F), Box Cooled To Rt, Reheated To 775C (1430F) And Oil Quenched, 150C (300F) Temper",150.0,1,775.0,925.0,,25.0,single_mm
+STEEL_0117,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0118,7,"Annealed At 815C (1500F) Furnace Cooled 11C (20F)/Hour To 665C (1230F), Air Cooled, 25 mm (1 In.) Round",,0,,,815.0,25.0,single_mm
+STEEL_0119,0,"Normalized At 925C (1700F), Machined To 13.7 mm (0.540 In.) Rounds, Pseudocarburized At 925C (1700F), Box Cooled To Rt, Reheated To 855C (1570F) And Oil Quenched, 150C (300F) Temper",150.0,1,855.0,925.0,,13.7,single_mm
+STEEL_0120,7,Annealed At 865C (1590F),,0,,,865.0,,absent
+STEEL_0121,4,Normalized 870C (1600F),,0,,870.0,,,absent
+STEEL_0122,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_0123,4,"Normalized At 870C (1600F), Air Cooled, 50 mm (2 In.) Round",,0,,870.0,,50.0,single_mm
+STEEL_0124,0,"Heat Treated, 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,,,,25.0,single_mm
+STEEL_0125,6,"Oil Quenched, Tempered 425C (800F), 25 mm (1 In.) Round",425.0,1,,,,25.0,single_mm
+STEEL_0126,0,"Heat Treated, Tempered 370C (700F), 25 mm (1 In.) Round",370.0,1,,,,25.0,single_mm
+STEEL_0127,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 230C (450F) Temper, 100 mm (4 In.) Round",230.0,2,830.0,,,100.0,single_mm
+STEEL_0128,10,"Water Quenched 855C (1570F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,855.0,,,100.0,single_mm
+STEEL_0129,4,"Normalized At 910C (1670F), Air Cooled, 14 mm (0.55 In.) Round",,0,,910.0,,14.0,single_mm
+STEEL_0130,5,"Double Quench, 230C (450F) Temper, 1.2 mm Case Depth",230.0,1,,,,1.2,single_mm
+STEEL_0131,5,"Single Quench, 230C (450F) Temper, 1.2 mm Case Depth",230.0,1,,,,1.2,single_mm
+STEEL_0132,10,"Water Quenched 855C (1570F), 480C (900F) Temper, 50 mm (2 In.) Round",480.0,1,855.0,,,50.0,single_mm
+STEEL_0133,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_0134,5,"Direct Quench, 150C (300F) Temper, 1.6 mm Case Depth",150.0,1,,,,1.6,single_mm
+STEEL_0135,4,"Normalized At 870C (1600F), Air Cooled, 13 mm (0.5 In.) Round",,0,,870.0,,13.0,single_mm
+STEEL_0136,8,"Mock Carburized, 230C (450F) Temper, 14 mm (0.55 In.) Round",230.0,1,,,,14.0,single_mm
+STEEL_0137,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_0138,10,"Water Quenched 855C (1570F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,855.0,,,100.0,single_mm
+STEEL_0139,10,"Water Quenched 865C (1590F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,865.0,,,50.0,single_mm
+STEEL_0140,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,2,830.0,,,50.0,single_mm
+STEEL_0141,0,"Heat Treated, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0142,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_0143,8,"Mock Carburized, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,,,,50.0,single_mm
+STEEL_0144,4,Normalized 870C (1600F),,0,,870.0,,,absent
+STEEL_0145,4,"Normalized At 955C (1750F), 100 mm (4 In.) Round",,0,,955.0,,100.0,single_mm
+STEEL_0146,4,"Normalized At 955C (1750F), 100 mm (4 In.) Round",,0,,955.0,,100.0,single_mm
+STEEL_0147,10,"Water Quenched 855C (1570F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,855.0,,,100.0,single_mm
+STEEL_0148,10,"Water Quenched 855C (1570F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,855.0,,,25.0,single_mm
+STEEL_0149,4,"Normalized At 910C (1670F), Air Cooled, 100 mm (4 In.) Round",,0,,910.0,,100.0,single_mm
+STEEL_0150,4,"Normalized At 870C (1600F), Air Cooled, 100 mm (4 In.) Round",,0,,870.0,,100.0,single_mm
+STEEL_0151,10,"Water Quenched 855C (1570F), 480C (900F) Temper, 13 mm (0.5 In.) Round",480.0,1,855.0,,,13.0,single_mm
+STEEL_0152,7,Annealed At 865C (1590F),,0,,,865.0,,absent
+STEEL_0153,10,"Water Quenched 855C (1570F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,855.0,,,25.0,single_mm
+STEEL_0154,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_0155,5,"Single Quenched And Tempered, Carburized, 230C (450F) Temper",230.0,1,,,,,absent
+STEEL_0156,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0157,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0158,8,"Mock Carburized, 230C (450F) Temper, 50 mm (2 In.) Round",230.0,1,,,,50.0,single_mm
+STEEL_0159,5,"Double Quenched, 230C (450F) Temper",230.0,1,,,,,absent
+STEEL_0160,5,"Single Quenched And Tempered, 230C (450F)",,0,,,,,absent
+STEEL_0161,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_0162,8,"Mock Carburized, 150C (300F) Temper, 14 mm (0.55 In.) Round",150.0,1,,,,14.0,single_mm
+STEEL_0163,5,"Double Quenched And Tempered (Carburized 925C (1700F) For 8Hrs, Pot Cooled, Reheated To 815C (1500F), Quenched In Agitated Oil, Reheated To 775C, Quenched In Agitated Oil, 230C (450F) Temper), 230C (450F) Temper",230.0,2,775.0,,,,absent
+STEEL_0164,7,"Annealed At 915C (1675F), 25 mm (1 In.) Round",,0,,,915.0,25.0,single_mm
+STEEL_0165,4,"Normalized At 955C (1750F), 14 mm (0.55 In.) Round",,0,,955.0,,14.0,single_mm
+STEEL_0166,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_0167,8,"Mock Carburized, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,,,,25.0,single_mm
+STEEL_0168,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_0169,5,"Single Quenched, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0170,3,Annealed 25 mm (1 In.) Round,,0,,,,25.0,single_mm
+STEEL_0171,8,"Mock Carburized, 230C (450F) Temper, 25 mm (1 In.) Round",230.0,1,,,,25.0,single_mm
+STEEL_0172,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,830.0,,,25.0,single_mm
+STEEL_0173,5,"Direct Quench From Pot (Carburized 925C (1700F) For 8 Hrs., Quenched In Agitated Oil, 230C (450F) Temper), 1.5 mm Case Depth",230.0,1,,,,1.5,single_mm
+STEEL_0174,5,"Direct Quench, 230C (450F) Temper, 1.6 mm Case Depth",230.0,1,,,,1.6,single_mm
+STEEL_0175,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_0176,8,"Mock Carburized, 230C (450F) Temper, 100 mm (4 In.) Round",230.0,1,,,,100.0,single_mm
+STEEL_0177,8,"Mock Carburized, 150C (300F) Temper, 100 mm (4 In.) Round",150.0,1,,,,100.0,single_mm
+STEEL_0178,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_0179,4,"Normalized At 870C (1600F), Air Cooled, 100 mm (4 In.) Round",,0,,870.0,,100.0,single_mm
+STEEL_0180,0,"Normalized 925C (1700F) In 32 mm Rounds, Machined To 13.7 mm Rounds, Pseudocarburized 925C (1700F) For 8 Hrs., Box Cooled To Rt, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, Tested In 12.8 mm Rounds",150.0,1,830.0,925.0,,32.0,single_mm
+STEEL_0181,5,"Double Quenched And Tempered, 230C (450F)",,0,,,,,absent
+STEEL_0182,4,"Normalized At 955C (1750F), 25 mm (1 In.) Round",,0,,955.0,,25.0,single_mm
+STEEL_0183,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 230C (450F) Temper, 50 mm (2 In.) Round",230.0,2,830.0,,,50.0,single_mm
+STEEL_0184,6,"Oil Quenched, 425C (800F) Temper, 25 mm (1 In.) Round",425.0,1,,,,25.0,single_mm
+STEEL_0185,5,"Double Quenched And Tempered, 150C (300F)",,0,,,,,absent
+STEEL_0186,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_0187,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_0188,4,"Normalized At 870C (1600F), Air Cooled, 13 mm (0.5 In.) Round",,0,,870.0,,13.0,single_mm
+STEEL_0189,0,"Heat Treated, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0190,9,"Normalized, 14 mm (0.55 In.) Round",,0,,,,14.0,single_mm
+STEEL_0191,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_0192,8,"Mock Carburized, 150C (300F) Temper, 14 mm (0.55 In.) Round",150.0,1,,,,14.0,single_mm
+STEEL_0193,0,"Normalized 925C (1700F) In 32 mm Rounds, Machined To 25 mm (1 In.) Rounds, Pseudocarburized 925C (1700F) For 8 Hrs., Oil Quenched, 150C (300F) Temper, Tested In 12.8 mm Rounds",150.0,1,,925.0,,32.0,single_mm
+STEEL_0194,6,"Oil Quenched, Tempered 540C (1000F), 25 mm (1 In.) Round",540.0,1,,,,25.0,single_mm
+STEEL_0195,4,Normalized At 870C,,0,,870.0,,,absent
+STEEL_0196,0,"Heat Treated, Tempered 540C (1000F), 25 mm (1 In.) Round",540.0,1,,,,25.0,single_mm
+STEEL_0197,5,"Direct Quenched From Pot And Tempered, 230C (450F)",,0,,,,,absent
+STEEL_0198,8,"Mock Carburized, 230C (450F) Temper, 25 mm (1 In.) Round",230.0,1,,,,25.0,single_mm
+STEEL_0199,6,"Oil Quenched, 50 mm (2 In.) Round [845C (1550F) Quench, 540C (1000F) Temper]",540.0,1,845.0,,,50.0,single_mm
+STEEL_0200,0,"Normalized 925C (1700F) In 32 mm Rounds, Machined To 25 mm (1 In.) Rounds, Pseudocarburized 925C (1700F) For 8 Hrs., Box Cooled To Rt, Reheated To 775C, Oil Quenched, 150C (300F) Temper, Tested In 12.8 mm Rounds",150.0,1,775.0,925.0,,32.0,single_mm
+STEEL_0201,7,"Annealed At 815C (1500F) Furnace Cooled 11C (20F)/Hour To 665C (1230F), Air Cooled, 25 mm (1 In.) Round",,0,,,815.0,25.0,single_mm
+STEEL_0202,10,"Water Quenched 865C (1590F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,865.0,,,100.0,single_mm
+STEEL_0203,0,"Heat Treated, 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,,,,25.0,single_mm
+STEEL_0204,5,"Direct Quenched From Pot: (Carburized 925C (1700F) For 8 Hrs., Quenched In Agitated In Oil, 150C (300F) Temper); 1.5 mm Case Depth",150.0,1,,,,1.5,single_mm
+STEEL_0205,0,"Normalized 925C (1700F) In 32 mm Rounds, Machined To 13.7 mm Rounds, Pseudocarburized At 925C (1700F) For 8 Hrs., Box Cooled To 20C, Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper",150.0,1,800.0,925.0,,32.0,single_mm
+STEEL_0206,4,"Normalized 895C (1640F), Air Cooled, 50 mm (2 In.) Round",,0,,895.0,,50.0,single_mm
+STEEL_0207,4,"Normalized At 870C (1600F), Air Cooled, 100 mm (4 In.) Round",,0,,870.0,,100.0,single_mm
+STEEL_0208,0,"Normalized At 870C (1600F), Reheated To 845C (1550F), Oil Quenched, 205C (400F) Temper, 25 mm (1 In.) Round",205.0,1,845.0,870.0,,25.0,single_mm
+STEEL_0209,0,"Normalized, Heated To 895C (1640F), Air Cooled, 13 mm (0.5 In.) Rounds",,0,,,,13.0,single_mm
+STEEL_0210,8,"Mock Carburized, 150C (300F) Temper, 100 mm (4 In.) Round",150.0,1,,,,100.0,single_mm
+STEEL_0211,5,"Direct Quenched From Pot: (Carburized 925C (1700F) For 8 Hrs., Quenched In Agitated In Oil, 230C (450F) Temper); 1.5 mm Case Depth",230.0,1,,,,1.5,single_mm
+STEEL_0212,8,"Mock Carburized 925C (1700F) For 8 Hrs., Reheated To 815C (1500F), Oil Quenched, 230C (450F) Temper, 13 mm (0.5 In.) Rounds",230.0,1,815.0,,,13.0,single_mm
+STEEL_0213,4,"Normalized At 870C (1600F), Air Cooled, 25 mm (1 In.) Round",,0,,870.0,,25.0,single_mm
+STEEL_0214,4,"Normalized 895C (1640F), Air Cooled, 100 mm (4 In.) Round",,0,,895.0,,100.0,single_mm
+STEEL_0215,5,"Direct Quenched From Pot, 230C (450F) Temper",230.0,1,,,,,absent
+STEEL_0216,0,"Normalized 925C (1700F) In 32 mm Rounds, Machined To 13.7 mm Rounds, Pseudocarburized At 925C (1700F) For 8 Hrs., Box Cooled To 20C, Reheated To 830C (1525F) And Oil Quenched, 150C (300F) Temper",150.0,1,830.0,925.0,,32.0,single_mm
+STEEL_0217,8,"Mock Carburized, Oil Quenched, 230C (450F) Temper, 25 mm Round",230.0,1,,,,25.0,single_mm
+STEEL_0218,8,"Mock Carburized, 230C (450F) Temper, 50 mm Round",230.0,1,,,,50.0,single_mm
+STEEL_0219,4,"Normalized At 870C (1600F), Air Cooled, 50 mm (2 In.) Round",,0,,870.0,,50.0,single_mm
+STEEL_0220,10,"Water Quenched 855C (1570F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,855.0,,,25.0,single_mm
+STEEL_0221,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,800.0,,,50.0,single_mm
+STEEL_0222,7,Annealed 815C (1500F),,0,,,815.0,,absent
+STEEL_0223,8,"Mock Carburized 925C (1700F) For 8 Hrs., Reheated To 815C (1500F), Oil Quenched, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,815.0,,,50.0,single_mm
+STEEL_0224,6,"Oil Quenched 845C (1550F), Tempered 540C (1000F), 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_0225,7,Annealed 815C (1500F),,0,,,815.0,,absent
+STEEL_0226,3,"Annealed, 25 mm Round",,0,,,,25.0,single_mm
+STEEL_0227,7,"Annealed (Heated To 850C (1560F), Furnace Cooled 15C/Hr. To 420C, Air Cooled), 25 mm Round",,0,,,,25.0,single_mm
+STEEL_0228,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 230C (450F) Temper, 50 mm (2 In.) Round",230.0,2,830.0,,,50.0,single_mm
+STEEL_0229,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 230C (450F) Temper, 14 mm (0.55 In.) Round",230.0,2,830.0,,,14.0,single_mm
+STEEL_0230,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,800.0,,,13.0,single_mm
+STEEL_0231,4,"Normalized: Heated To 895C (1640F), Air Cooled, 25 mm Round",,0,,,,25.0,single_mm
+STEEL_0232,8,"Mock Carburized, Oil Quenched, 150C (300F) Temper, 100 mm (4 In.) Round",150.0,1,,,,100.0,single_mm
+STEEL_0233,5,"Double Quenched And Tempered: (Carburized 925C (1700F) For 8 Hrs., Pot Cooled, Reheated To 815C (1500F), Quenched In Agitated Oil, Reheated To 775C (1425F), Quenched In Agitated Oil, 150C (300F) Temper); 1.9 mm Case Depth",150.0,1,775.0,,,1.9,single_mm
+STEEL_0234,4,"Normalized At 955C (1750F), 25 mm (1 In.) Round",,0,,955.0,,25.0,single_mm
+STEEL_0235,5,"Single Quenched And Tempered: (Carburized 925C (1700F) For 8 Hrs., Pot Cooled, Reheated To 830C (1525F), Quenched In Agitated Oil, 150C (300F) Temper); 1.9 mm Case Depth",150.0,1,830.0,,,1.9,single_mm
+STEEL_0236,5,"Direct Quench From Pot (Carburized 925C (1700F) For 8 Hrs., Quenched In Agitated Oil, 150C (300F) Temper), 1.5 mm Case Depth",150.0,1,,,,1.5,single_mm
+STEEL_0237,0,"Normalized 925C (1700F), Pseudocarburized At 925C (1700F) For 8 Hrs., Reheated To 830C (1525F) And Oil Quenched, 150C (300F) Temper; Tested In 12.8 mm Rounds",150.0,1,830.0,925.0,,12.8,single_mm
+STEEL_0238,7,Annealed At 850C (1560F),,0,,,850.0,,absent
+STEEL_0239,5,"Double Quenched And Tempered: (Carburized 925C (1700F) For 8 Hrs., Pot Cooled, Reheated To 815C (1500F), Quenched In Agitated Oil, Reheated To 775C (1425F), Quenched In Agitated Oil, 230C (450F) Temper); 1.9 mm Case Depth",230.0,1,775.0,,,1.9,single_mm
+STEEL_0240,7,"Annealed At 915C (1675F), 25 mm (1 In.) Round",,0,,,915.0,25.0,single_mm
+STEEL_0241,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 230C (450F) Temper, 25 mm (1 In.) Round",230.0,2,830.0,,,25.0,single_mm
+STEEL_0242,0,"Normalized 925C (1700F) In 32 mm Rounds, Machined To 13.7 mm Rounds, Pseudocarburized 925C (1700F) For 8 Hrs., Box Cooled To Rt, Reheated To 775C, Oil Quenched, 150C (300F) Temper, Tested In 12.8 mm Rounds",150.0,1,775.0,925.0,,32.0,single_mm
+STEEL_0243,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 100 mm",650.0,1,800.0,,,100.0,single_mm
+STEEL_0244,5,"Double Quenched And Tempered, Carburized, 230C (450F) Temper",230.0,1,,,,,absent
+STEEL_0245,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,800.0,,,50.0,single_mm
+STEEL_0246,7,Annealed 810C (1490F),,0,,,810.0,,absent
+STEEL_0247,8,"Mock Carburized 925C (1700F) For 8 Hrs., Reheated To 815C (1500F), Oil Quenched, 230C (450F) Temper, 100 mm (4 In.) Round",230.0,1,815.0,,,100.0,single_mm
+STEEL_0248,5,"Single Quenched And Tempered, 150C (300F)",,0,,,,,absent
+STEEL_0249,0,"Normalized 925C (1700F) In 32 mm Rounds, Machined To 13.7 mm Rounds, Pseudocarburized 925C (1700F) For 8 Hrs., Box Cooled To Rt, Reheated To 800C (1470F), Oil Quenched, 150C (300F) Temper, Tested In 12.8 mm Rounds",150.0,1,800.0,925.0,,32.0,single_mm
+STEEL_0250,6,"Oil Quenched 845C, 425C (800F) Temper",425.0,1,845.0,,,,absent
+STEEL_0251,4,"Normalized At 870C (1600F), Air Cooled, 13 mm (0.5 In.) Round",,0,,870.0,,13.0,single_mm
+STEEL_0252,4,"Normalized At 955C (1750F), 50 mm (2 In.) Round",,0,,955.0,,50.0,single_mm
+STEEL_0253,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0254,9,"Normalized, 25 mm Round",,0,,,,25.0,single_mm
+STEEL_0255,5,"Double Quenched, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0256,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 25 mm Round",650.0,1,800.0,,,25.0,single_mm
+STEEL_0257,4,Normalized At 895C (1640F),,0,,895.0,,,absent
+STEEL_0258,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,800.0,,,100.0,single_mm
+STEEL_0259,8,"Mock Carburized, 230C (450F) Temper, 100 mm (4 In.) Round",230.0,1,,,,100.0,single_mm
+STEEL_0260,5,"Single Quenched And Tempered (Carburized 925C (1700F) For 8Hrs, Pot Cooled, Reheated To 815C (1500F), Quenched In Agitated Oil, 230C (450F) Temper), 1.9 mm Case Depth",230.0,1,815.0,,,1.9,single_mm
+STEEL_0261,4,Normalized 870C (1600F),,0,,870.0,,,absent
+STEEL_0262,0,"Heat Treated, Tempered 705C (1300F), 25 mm (1 In.) Round",705.0,1,,,,25.0,single_mm
+STEEL_0263,0,"Normalized 925C (1700F) In 32 mm Rounds, Machined To 25 mm (1 In.) Rounds, Pseudocarburized 925C (1700F) For 8 Hrs., Box Cooled To Rt, Reheated To 800C (1470F), Oil Quenched, 150C (300F) Temper, Tested In 12.8 mm Rounds",150.0,1,800.0,925.0,,32.0,single_mm
+STEEL_0264,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0265,4,Normalized At 895C (1640F),,0,,895.0,,,absent
+STEEL_0266,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,800.0,,,13.0,single_mm
+STEEL_0267,0,"Normalized 925C (1700F) In 32 mm Rounds, Machined To 25 mm (1 In.) Rounds, Pseudocarburized 925C (1700F) For 8 Hrs., Box Cooled To Rt, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, Tested In 12.8 mm Rounds",150.0,1,830.0,925.0,,32.0,single_mm
+STEEL_0268,6,"Oil Quenched 855C (1570F), 230C (450F) Temper For 4 Hrs.",230.0,1,855.0,,,,absent
+STEEL_0269,4,"Normalized: Heated To 895C (1640F), Air Cooled, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0270,0,"Normalized 925C (1700F), Pseudocarburized At 925C (1700F) For 8 Hrs., Reheated To 775C (1425F) And Oil Quenched, 150C (300F) Temper",150.0,1,775.0,925.0,,,absent
+STEEL_0271,0,"Heat Treated, Tempered 260C (500F), 25 mm (1 In.) Round",260.0,1,,,,25.0,single_mm
+STEEL_0272,6,"Oil Quenched 845C (1550F), Tempered 540C (1000F), 13 mm (0.5 In.) Round",540.0,1,845.0,,,13.0,single_mm
+STEEL_0273,8,"Mock Carburized 925C (1700F) For 8 Hrs., Reheated To 815C (1500F), Oil Quenched, 230C (450F) Temper, 50 mm (2 In.) Round",230.0,1,815.0,,,50.0,single_mm
+STEEL_0274,9,"Normalized, 25 mm Round",,0,,,,25.0,single_mm
+STEEL_0275,4,"Normalized At 870C (1600F), Air Cooled, 50 mm (2 In.) Round",,0,,870.0,,50.0,single_mm
+STEEL_0276,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,800.0,,,13.0,single_mm
+STEEL_0277,7,Annealed At 850C (1560F),,0,,,850.0,,absent
+STEEL_0278,8,"Mock Carburized, Oil Quenched, 150C (300F) Temper, 13 mm (0.5 In.) Round",150.0,1,,,,13.0,single_mm
+STEEL_0279,8,"Mock Carburized 925C (1700F) For 8 Hrs., Reheated To 815C (1500F), Oil Quenched, 230C (450F) Temper, 25 mm (1 In.) Rounds",230.0,1,815.0,,,25.0,single_mm
+STEEL_0280,0,"Normalized 925C (1700F), Pseudocarburized At 925C (1700F) For 8 Hrs., Oil Quenched, 150C (300F) Temper",150.0,1,,925.0,,,absent
+STEEL_0281,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_0282,5,"Single Quenched And Tempered: (Carburized 925C (1700F) For 8 Hrs., Pot Cooled, Reheated To 830C (1525F), Quenched In Agitated Oil, 230C (450F) Temper); 1.9 mm Case Depth",230.0,1,830.0,,,1.9,single_mm
+STEEL_0283,5,"Direct Quenched From Pot, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0284,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0285,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,800.0,,,100.0,single_mm
+STEEL_0286,0,"Normalized 925C (1700F) In 32 mm Rounds, Machined To 13.7 mm Rounds, Pseudocarburized 925C (1700F) For 8 Hrs., Oil Quenched, 150C (300F) Temper, Tested In 12.8 mm Rounds",150.0,1,,925.0,,32.0,single_mm
+STEEL_0287,8,"Mock Carburized, Oil Quenched, 150C (300F) Temper, 25 mm Round",150.0,1,,,,25.0,single_mm
+STEEL_0288,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,800.0,,,100.0,single_mm
+STEEL_0289,8,"Mock Carburized, Oil Quenched, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,,,,50.0,single_mm
+STEEL_0290,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,800.0,,,50.0,single_mm
+STEEL_0291,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 25 mm Round",595.0,1,800.0,,,25.0,single_mm
+STEEL_0292,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 25 mm Round",595.0,1,800.0,,,25.0,single_mm
+STEEL_0293,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 25 mm Round",650.0,1,800.0,,,25.0,single_mm
+STEEL_0294,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 25 mm Round",540.0,1,800.0,,,25.0,single_mm
+STEEL_0295,4,Normalized 870C (1600F),,0,,870.0,,,absent
+STEEL_0296,10,"Water Quenched 855C (1570F), 480C (900F) Temper, 25 mm (1 In.) Round",480.0,1,855.0,,,25.0,single_mm
+STEEL_0297,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 25 mm Round",595.0,1,800.0,,,25.0,single_mm
+STEEL_0298,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,800.0,,,50.0,single_mm
+STEEL_0299,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 100 mm Round",595.0,1,800.0,,,100.0,single_mm
+STEEL_0300,0,"Normalized 925C (1700F), Pseudocarburized At 925C (1700F) For 8 Hrs., Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper",150.0,1,800.0,925.0,,,absent
+STEEL_0301,0,"Normalized 925C (1700F) In 32 mm Rounds, Machined To 13.7 mm Rounds, Pseudocarburized At 925C (1700F) For 8 Hrs., Box Cooled To 20C, Oil Quenched, 150C (300F) Temper",150.0,1,,925.0,,32.0,single_mm
+STEEL_0302,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,800.0,,,100.0,single_mm
+STEEL_0303,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,800.0,,,13.0,single_mm
+STEEL_0304,0,"Heat Treated In 25 mm Rounds, Reheated To 870C (1600F), 150C (300F) Temper",150.0,1,870.0,,,25.0,single_mm
+STEEL_0305,6,"Oil Quenched 845C, 650C (1200F) Temper",650.0,1,845.0,,,,absent
+STEEL_0306,6,"Oil Quenched 845C, 425C (800F) Temper",425.0,1,845.0,,,,absent
+STEEL_0307,9,"Normalized, 25 mm Round",,0,,,,25.0,single_mm
+STEEL_0308,4,"Normalized 895C (1640F), Air Cooled, 13 mm (0.5 In.) Round",,0,,895.0,,13.0,single_mm
+STEEL_0309,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,800.0,,,100.0,single_mm
+STEEL_0310,5,"Single Quenched, 230C (450F) Temper",230.0,1,,,,,absent
+STEEL_0311,5,"Single Quenched And Tempered (Carburized 925C (1700F) For 8Hrs, Pot Cooled, Reheated To 830C (1525F), Quenched In Agitated Oil, 150C (300F) Temper)",150.0,1,830.0,,,,absent
+STEEL_0312,7,"Annealed (Heated To 850C (1560F), Furnace Cooled 15C/Hr. To 420C, Air Cooled), 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0313,0,"Heat Treated In 13.7 mm Rounds, Reheated To 805C (1480F), 150C (300F) Temper",150.0,1,805.0,,,13.7,single_mm
+STEEL_0314,7,Annealed 810C,,0,,,810.0,,absent
+STEEL_0315,5,"Direct Quenched From Pot And Tempered, 150C (300F)",,0,,,,,absent
+STEEL_0316,3,"Annealed, 25 mm Round",,0,,,,25.0,single_mm
+STEEL_0317,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,800.0,,,50.0,single_mm
+STEEL_0318,8,"Mock Carburized At 925C (1700F) For 8 Hours, Reheated To 830C (1525F), Oil Quenched, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,830.0,,,50.0,single_mm
+STEEL_0319,4,"Normalized At 955C (1750F), 14 mm (0.55 In.) Round",,0,,955.0,,14.0,single_mm
+STEEL_0320,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_0321,8,"Mock Carburized, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,,,,25.0,single_mm
+STEEL_0322,8,"Mock Carburized, 150C (300F) Temper, 13 mm (0.5 In.) Round",150.0,1,,,,13.0,single_mm
+STEEL_0323,4,"Normalized At 955C (1750F), 50 mm (2 In.) Round",,0,,955.0,,50.0,single_mm
+STEEL_0324,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0325,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,800.0,,,13.0,single_mm
+STEEL_0326,8,"Mock Carburized, 230C (450F) Temper, 14 mm (0.55 In.) Round",230.0,1,,,,14.0,single_mm
+STEEL_0327,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 50 mm Round",650.0,1,800.0,,,50.0,single_mm
+STEEL_0328,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, Reheated To 775C (1430F), Quenched And Tempered",,0,775.0,,,13.7,single_mm
+STEEL_0329,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 25 mm Round",540.0,1,800.0,,,25.0,single_mm
+STEEL_0330,3,"Annealed, 25 mm Round",,0,,,,25.0,single_mm
+STEEL_0331,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,800.0,,,50.0,single_mm
+STEEL_0332,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, Reheated To 925C (1700F), Quenched And Tempered",,0,925.0,,,13.7,single_mm
+STEEL_0333,0,"Heat Treated In 13.7 mm Rounds, Reheated To 865C (1590F), 150C (300F) Temper",150.0,1,865.0,,,13.7,single_mm
+STEEL_0334,8,"Mock Carburized 925C (1700F) For 8 Hrs., Reheated To 815C (1500F), Oil Quenched, 150C (300F) Temper, 13 mm (0.5 In.) Round",150.0,1,815.0,,,13.0,single_mm
+STEEL_0335,8,"Mock Carburized, 230C (450F) Temper, 25 mm (1 In.) Round",230.0,1,,,,25.0,single_mm
+STEEL_0336,6,"Oil Quenched 845C, 650C (1200F) Temper",650.0,1,845.0,,,,absent
+STEEL_0337,3,"Annealed, 25 mm Round",,0,,,,25.0,single_mm
+STEEL_0338,7,Annealed 810C (1490F),,0,,,810.0,,absent
+STEEL_0339,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, Reheated To 830C (1525F), Quenched And Tempered",,0,830.0,,,25.0,single_mm
+STEEL_0340,0,"Heat Treated In 25 mm Rounds, Reheated To 765C (1410F), 150C (300F) Temper",150.0,1,765.0,,,25.0,single_mm
+STEEL_0341,8,"Mock Carburized, 230C (450F) Temper, 50 mm (2 In.) Round",230.0,1,,,,50.0,single_mm
+STEEL_0342,8,"Mock Carburized, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,,,,25.0,single_mm
+STEEL_0343,8,"Mock Carburized 925C (1700F) For 8 Hrs., Reheated To 815C (1500F), Oil Quenched, 150C (300F) Temper, 100 mm (4 In.) Round",150.0,1,815.0,,,100.0,single_mm
+STEEL_0344,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_0345,6,"Oil Quenched 855C (1570F), 230C (450F) Temper For 4 Hrs",230.0,1,855.0,,,,absent
+STEEL_0346,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, Reheated To 775C (1430F), Quenched And Tempered",,0,775.0,,,25.0,single_mm
+STEEL_0347,0,"Heat Treated In 13.7 mm Rounds, Oil Quenched, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0348,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0349,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,800.0,,,13.0,single_mm
+STEEL_0350,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_0351,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0352,8,"Mock Carburized, 150C (300F) Temper, 100 mm (4 In.) Round",150.0,1,,,,100.0,single_mm
+STEEL_0353,8,"Mock Carburized, 230C (450F) Temper, 25 mm (1 In.) Round",230.0,1,,,,25.0,single_mm
+STEEL_0354,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, Reheated To 830C (1525F), Quenched And Tempered",,0,830.0,,,25.0,single_mm
+STEEL_0355,0,"Heat Treated In 13.7 mm Rounds, Oil Quenched, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0356,8,"Mock Carburized, 230C (450F) Temper, 100 mm (4 In.) Round",230.0,1,,,,100.0,single_mm
+STEEL_0357,5,"Single Quenched And Tempered, Carburized, Oil Quenched, 230C (450F) Temper",230.0,1,,,,,absent
+STEEL_0358,8,"Mock Carburized, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,,,,25.0,single_mm
+STEEL_0359,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, Reheated To 800C (1470F), Quenched And Tempered",,0,800.0,,,13.7,single_mm
+STEEL_0360,4,"Normalized 895C (1640F), Air Cooled, 25 mm (1 In.) Round",,0,,895.0,,25.0,single_mm
+STEEL_0361,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0362,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0363,0,"Heat Treated In 25 mm Rounds, Oil Quenched, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0364,8,"Mock Carburized, Oil Quenched, 230C (450F) Temper, 13 mm (0.5 In.) Round",230.0,1,,,,13.0,single_mm
+STEEL_0365,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,800.0,,,100.0,single_mm
+STEEL_0366,5,"Single Quenched And Tempered, Carburized, Oil Quenched, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0367,5,"Double Quenched And Tempered, Carburized, Oil Quenched, 230C (450F) Temper",230.0,1,,,,,absent
+STEEL_0368,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, Reheated To 925C (1700F), Quenched And Tempered",,0,925.0,,,13.7,single_mm
+STEEL_0369,6,"Oil Quenched 845C, 650C (1200F) Temper",650.0,1,845.0,,,,absent
+STEEL_0370,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0371,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0372,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,800.0,,,13.0,single_mm
+STEEL_0373,0,"Heat Treated In 13.7 mm Rounds, Reheated To 870C (1600F), 150C (300F) Temper",150.0,1,870.0,,,13.7,single_mm
+STEEL_0374,8,"Mock Carburized, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,,,,50.0,single_mm
+STEEL_0375,0,"Heat Treated In 25 mm Rounds, Reheated To 805C (1480F), 150C (300F) Temper",150.0,1,805.0,,,25.0,single_mm
+STEEL_0376,6,"Oil Quenched 845C, 425C (800F) Temper",425.0,1,845.0,,,,absent
+STEEL_0377,0,"Pseudocarburized, Reheated To 765C (1700F) And Oil Quenched, 150C (300F) Temper, 25 mm Round",150.0,1,765.0,,,25.0,single_mm
+STEEL_0378,0,"Heat Treated In 25 mm Rounds, Oil Quenched, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0379,0,"Pseudocarburized And Oil Quenched, 150C (300F) Temper, 13.7 mm Round",150.0,1,,,,13.7,single_mm
+STEEL_0380,8,"Mock Carburized 925C (1700F) For 8 Hrs., Reheated To 815C (1500F), Oil Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,815.0,,,25.0,single_mm
+STEEL_0381,0,"Pseudocarburized, Reheated To 765C (1410F) And Oil Quenched, 150C (300F) Temper, 13.7 mm Round",150.0,1,765.0,,,13.7,single_mm
+STEEL_0382,8,"Mock Carburized, 230C (450F) Temper, 13 mm (0.5 In.) Round",230.0,1,,,,13.0,single_mm
+STEEL_0383,0,"Pseudocarburized, Reheated To 830C (1525F) And Oil Quenched, 150C (300F) Temper, 13.7 mm (1 In.) Round",150.0,1,830.0,,,13.7,single_mm
+STEEL_0384,0,"Pseudocarburized, Reheated To 775C (1430F) And Oil Quenched, 150C (300F) Temper, 13.7 mm (1 In.) Round",150.0,1,775.0,,,13.7,single_mm
+STEEL_0385,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0386,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,800.0,,,13.0,single_mm
+STEEL_0387,8,"Mock Carburized, 230C (450F) Temper, 13 mm (0.5 In.) Round",230.0,1,,,,13.0,single_mm
+STEEL_0388,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, Reheated To 925C (1700F), Quenched And Tempered",,0,925.0,,,25.0,single_mm
+STEEL_0389,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, Reheated To 800C (1470F), Quenched And Tempered",,0,800.0,,,25.0,single_mm
+STEEL_0390,0,"Pseudocarburized, Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper, 13.7 mm Round",150.0,1,800.0,,,13.7,single_mm
+STEEL_0391,5,"Single Quenched And Tempered (230C (450F)), 1.2 mm Case Depth",,0,,,,1.2,single_mm
+STEEL_0392,0,"Pseudocarburized And Oil Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,,,,25.0,single_mm
+STEEL_0393,5,"Direct Quenched From Pot, Tempered (230C (450F)), 0.99 mm Case Depth",,0,,,,0.99,single_mm
+STEEL_0394,0,"Heat Treated In 25 mm Rounds, Reheated To 820C (1510F), 150C (300F) Temper",150.0,1,820.0,,,25.0,single_mm
+STEEL_0395,5,"Single Quenched And Tempered, 150C (300F), 1.2 mm Case Depth",,0,,,,1.2,single_mm
+STEEL_0396,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,800.0,,,50.0,single_mm
+STEEL_0397,0,"Pseudocarburized And Oil Quenched, 150C (300F) Temper, 13.7 mm (1 In.) Round",150.0,1,,,,13.7,single_mm
+STEEL_0398,0,"Pseudocarburized And Oil Quenched, 150C (300F) Temper, 13.7 mm Round",150.0,1,,,,13.7,single_mm
+STEEL_0399,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, Reheated To 730C (1350F), 150C (300F) Temper",150.0,1,730.0,,,13.7,single_mm
+STEEL_0400,8,"Mock Carburized, 150C (300F) Temper, 100 mm (4 In.) Round",150.0,1,,,,100.0,single_mm
+STEEL_0401,0,"Pseudocarburized, Reheated To 850C (1560F) And Oil Quenched, 150C (300F) Temper, 25 mm Round",150.0,1,850.0,,,25.0,single_mm
+STEEL_0402,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, Reheated To 835C, 150C (300F) Temper (300F)",150.0,1,835.0,,,25.0,single_mm
+STEEL_0403,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0404,0,"Pseudocarburized, Reheated To 850C (1560F) And Oil Quenched, 150C (300F) Temper, 13.7 mm Round",150.0,1,850.0,,,13.7,single_mm
+STEEL_0405,0,"Pseudocarburized, Reheated To 775C (1430F) And Oil Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,775.0,,,25.0,single_mm
+STEEL_0406,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0407,0,"Pseudocarburized, Reheated To 830C (1525F) And Oil Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,830.0,,,25.0,single_mm
+STEEL_0408,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, Reheated To 730C (1350F), 150C (300F) Temper",150.0,1,730.0,,,25.0,single_mm
+STEEL_0409,8,"Mock Carburized, Reheated To 800C (1470F), 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,800.0,,,25.0,single_mm
+STEEL_0410,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, Reheated To 800C (1470F), Quenched And Tempered",,0,800.0,,,25.0,single_mm
+STEEL_0411,0,"Pseudocarburized, Reheated To 850C (1560F) And Oil Quenched, 150C (300F) Temper, 25 mm Round",150.0,1,850.0,,,25.0,single_mm
+STEEL_0412,4,Normalized 860C (1580F),,0,,860.0,,,absent
+STEEL_0413,8,"Mock Carburized, Reheated To 800C (1470F), 230C (450F) Temper, 50 mm (2 In.) Round",230.0,1,800.0,,,50.0,single_mm
+STEEL_0414,5,"Single Quenched And Tempered, Carburized, Oil Quenched, 230C (450F) Temper",230.0,1,,,,,absent
+STEEL_0415,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, Reheated To 800C (1470F), Quenched And Tempered",,0,800.0,,,13.7,single_mm
+STEEL_0416,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, Reheated To 775C (1430F), Quenched And Tempered",,0,775.0,,,13.7,single_mm
+STEEL_0417,7,"Annealed 815C (1500F), 25 mm (1 In.) Round",,0,,,815.0,25.0,single_mm
+STEEL_0418,5,"Double Quenched And Tempered, Carburized, Oil Quenched, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0419,0,"Pseudocarburized, Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,800.0,,,25.0,single_mm
+STEEL_0420,0,"Pseudocarburized, Reheated To 850C (1560F) And Oil Quenched, 150C (300F) Temper, 13.7 mm Round",150.0,1,850.0,,,13.7,single_mm
+STEEL_0421,0,"Pseudocarburized, Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper, 13.7 mm (1 In.) Round",150.0,1,800.0,,,13.7,single_mm
+STEEL_0422,5,"Direct Quench From Pot, Carburized, Oil Quenched, 230C (450F) Temper",230.0,1,,,,,absent
+STEEL_0423,5,"Direct Quench From Pot, Carburized, Oil Quenched, 230C (450F) Temper",230.0,1,,,,,absent
+STEEL_0424,5,"Direct Quenched From Pot, Tempered (230C (450F)), 0.99 mm Case Depth",,0,,,,0.99,single_mm
+STEEL_0425,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0426,0,"Pseudocarburized, Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,800.0,,,25.0,single_mm
+STEEL_0427,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0428,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, Reheated To 835C, 150C (300F) Temper",150.0,1,835.0,,,25.0,single_mm
+STEEL_0429,0,"Psueudocarburized, Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper, 25 mm Round",150.0,1,800.0,,,25.0,single_mm
+STEEL_0430,8,"Mock Carburized, Reheated To 800C (1470F), 150C (300F) Temper, 100 mm (4 In.) Round",150.0,1,800.0,,,100.0,single_mm
+STEEL_0431,0,"Heat Treated In 25 mm Rounds, Reheated To 865C (1590F), 150C (300F) Temper",150.0,1,865.0,,,25.0,single_mm
+STEEL_0432,0,"Normalized 925C (1700F), Pseudocarburized At 925C (1700F) For 8 Hrs., Reheated To 775C (1425F) And Oil Quenched, 150C (300F) Temper; Tested In 12.8 mm Rounds",150.0,1,775.0,925.0,,12.8,single_mm
+STEEL_0433,4,"Normalized: Heated To 895C (1640F), Air Cooled, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0434,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0435,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, Reheated To 830C (1525F), Quenched And Tempered",,0,830.0,,,13.7,single_mm
+STEEL_0436,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0437,5,"Double Quenched And Tempered (150C (300F)), 1.2 mm Case Depth",,0,,,,1.2,single_mm
+STEEL_0438,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, Reheated To 835C, 150C (300F) Temper",150.0,1,835.0,,,13.7,single_mm
+STEEL_0439,4,"Normalized 860C (1580F), 100 mm (4 In.) Round",,0,,860.0,,100.0,single_mm
+STEEL_0440,8,"Mock Carburized, 150C (300F) Temper, 13 mm (0.5 In.) Round",150.0,1,,,,13.0,single_mm
+STEEL_0441,0,"Pseudocarburized, Reheated To 765C (1700F) And Oil Quenched, 150C (300F) Temper, 25 mm Round",150.0,1,765.0,,,25.0,single_mm
+STEEL_0442,0,"Pseudocarburized, Reheated To 765C (1410F) And Oil Quenched, 150C (300F) Temper, 13.7 mm Round",150.0,1,765.0,,,13.7,single_mm
+STEEL_0443,5,"Direct Quenched From Pot, Tempered (150C (300F)), 0.99 mm Case Depth",,0,,,,0.99,single_mm
+STEEL_0444,0,"Pseudocarburized, Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper, 25 mm Round",150.0,1,800.0,,,25.0,single_mm
+STEEL_0445,5,"Double Quenched And Tempered, Carburized, Oil Quenched, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0446,5,"Double Quenched And Tempered (230C (450F)), 1.2 mm Case Depth",,0,,,,1.2,single_mm
+STEEL_0447,5,"Single Quenched And Tempered (230C (450F)), 1.2 mm Case Depth",,0,,,,1.2,single_mm
+STEEL_0448,0,"Pseudocarburized And Oil Quenched, 150C (300F) Temper, 13.7 mm (1 In.) Round",150.0,1,,,,13.7,single_mm
+STEEL_0449,8,"Mock Carburized, Reheated To 800C (1470F), 150C (300F) Temper, 13 mm (0.5 In.) Round",150.0,1,800.0,,,13.0,single_mm
+STEEL_0450,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_0451,5,"Double Quenched And Tempered (150C (300F)), 1.2 mm Case Depth",,0,,,,1.2,single_mm
+STEEL_0452,8,"Mock Carburized, Reheated To 800C (1470F), 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,800.0,,,25.0,single_mm
+STEEL_0453,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0454,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0455,0,"Pseudocarburized, Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper, 13.7 mm (1 In.) Round",150.0,1,800.0,,,13.7,single_mm
+STEEL_0456,0,"Heat Treated In 13.7 mm Rounds, Reheated To 820C (1510F), 150C (300F) Temper",150.0,1,820.0,,,13.7,single_mm
+STEEL_0457,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,800.0,,,13.0,single_mm
+STEEL_0458,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 25 mm Round",650.0,1,800.0,,,25.0,single_mm
+STEEL_0459,5,"Double Quenched And Tempered, Carburized, Oil Quenched, 230C (450F) Temper",230.0,1,,,,,absent
+STEEL_0460,8,"Mock Carburized, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,,,,50.0,single_mm
+STEEL_0461,7,Annealed 815C (1500F),,0,,,815.0,,absent
+STEEL_0462,4,"Normalized 860C (1580F), 100 mm (4 In.) Round",,0,,860.0,,100.0,single_mm
+STEEL_0463,5,"Single Quenched And Tempered (150C (300F)), 1.2 mm Case Depth",,0,,,,1.2,single_mm
+STEEL_0464,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, Reheated To 755C (1390F), 150C (300F) Temper",150.0,1,755.0,,,13.7,single_mm
+STEEL_0465,8,"Mock Carburized, Reheated To 800C (1470F), 150C (300F) Temper, 13 mm (0.5 In.) Round",150.0,1,800.0,,,13.0,single_mm
+STEEL_0466,5,"Double Quenched And Tempered (Carburized 925C (1700F) For 8Hrs, Pot Cooled, Reheated To 815C (1500F), Quenched In Agitated Oil, Reheated To 775C, Quenched In Agitated Oil, 150C (300F) Temper), 1.9 mm Case Depth",150.0,1,775.0,,,1.9,single_mm
+STEEL_0467,4,"Normalized 860C (1580F), 50 mm (2 In.) Round",,0,,860.0,,50.0,single_mm
+STEEL_0468,5,"Direct Quench From Pot, Carburized, Oil Quenched, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0469,4,"Normalized 860C (1580F), 13 mm (0.5 In.) Round",,0,,860.0,,13.0,single_mm
+STEEL_0470,8,"Mock Carburized, Reheated To 800C (1470F), 230C (450F) Temper, 25 mm (1 In.) Round",230.0,1,800.0,,,25.0,single_mm
+STEEL_0471,8,"Mock Carburized, Reheated To 800C (1470F), 150C (300F) Temper, 100 mm (4 In.) Round",150.0,1,800.0,,,100.0,single_mm
+STEEL_0472,4,"Normalized 860C (1580F), 25 mm (1 In.) Round",,0,,860.0,,25.0,single_mm
+STEEL_0473,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0474,8,"Mock Carburized, Reheated To 800C (1470F), 230C (450F) Temper, 100 mm (4 In.) Round",230.0,1,800.0,,,100.0,single_mm
+STEEL_0475,0,"Pseudocarburized, Reheated To 800C (1470F) And Oil Quenched, 150C (300F) Temper, 13.7 mm Round",150.0,1,800.0,,,13.7,single_mm
+STEEL_0476,8,"Mock Carburized, Reheated To 800C (1470F), 230C (450F) Temper, 13 mm (0.5 In.) Round",230.0,1,800.0,,,13.0,single_mm
+STEEL_0477,2,Uns H43400 Specialty Steel,,0,,,,,absent
+STEEL_0478,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0479,0,"Pseudocarburized, Reheated To 830C (1525F) And Oil Quenched, 150C (300F) Temper, 13.7 mm (1 In.) Round",150.0,1,830.0,,,13.7,single_mm
+STEEL_0480,5,"Direct Quench From Pot, Carburized, Oil Quenched, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0481,0,"Heat Treated In 13.7 mm Rounds, Reheated To 775C (1425F), 150C (300F) Temper",150.0,1,775.0,,,13.7,single_mm
+STEEL_0482,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, Reheated To 730C (1350F), 150C (300F) Temper",150.0,1,730.0,,,25.0,single_mm
+STEEL_0483,7,Annealed 815C (1500F),,0,,,815.0,,absent
+STEEL_0484,0,"Pseudocarburized, Reheated To 775C (1430F) And Oil Quenched, 150C (300F) Temper, 13.7 mm (1 In.) Round",150.0,1,775.0,,,13.7,single_mm
+STEEL_0485,4,"Normalized 860C (1580F), 13 mm (0.5 In.) Round",,0,,860.0,,13.0,single_mm
+STEEL_0486,5,"Single Quenched And Tempered, Carburized, Oil Quenched, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0487,0,"Pseudocarburized And Oil Quenched, 150C (300F) Temper, 25 mm Round",150.0,1,,,,25.0,single_mm
+STEEL_0488,0,"Pseudocarburized, Reheated To 830C (1525F) And Oil Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,830.0,,,25.0,single_mm
+STEEL_0489,4,Normalized 860C (1580F),,0,,860.0,,,absent
+STEEL_0490,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, Reheated To 925C (1700F), Quenched And Tempered",,0,925.0,,,25.0,single_mm
+STEEL_0491,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, Reheated To 830C (1525F), Quenched And Tempered",,0,830.0,,,13.7,single_mm
+STEEL_0492,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, Reheated To 730C (1350F), 150C (300F) Temper",150.0,1,730.0,,,13.7,single_mm
+STEEL_0493,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, Reheated To 755C (1390F), 150C (300F) Temper",150.0,1,755.0,,,13.7,single_mm
+STEEL_0494,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, Reheated To 775C (1430F), Quenched And Tempered",,0,775.0,,,25.0,single_mm
+STEEL_0495,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, Reheated To 755C (1390F), 150C (300F) Temper",150.0,1,755.0,,,25.0,single_mm
+STEEL_0496,8,"Mock Carburized, Reheated To 800C (1470F), 230C (450F) Temper, 50 mm (2 In.) Round",230.0,1,800.0,,,50.0,single_mm
+STEEL_0497,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,800.0,,,100.0,single_mm
+STEEL_0498,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, Reheated To 800C (1470F), 150C (300F) Temper",150.0,1,800.0,,,25.0,single_mm
+STEEL_0499,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_0500,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0501,0,"Heat Treated In 25 mm Rounds, Reheated To 775C (1425F), 150C (300F) Temper",150.0,1,775.0,,,25.0,single_mm
+STEEL_0502,6,"Oil Quenched 855C (1570F), 230C (450F) Temper For 4Hrs.",230.0,1,855.0,,,,absent
+STEEL_0503,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0504,8,"Mock Carburized, Reheated To 800C (1470F), 230C (450F) Temper, 100 mm (4 In.) Round",230.0,1,800.0,,,100.0,single_mm
+STEEL_0505,5,"Double Quenched And Tempered (230C (450F)), 1.2 mm Case Depth",,0,,,,1.2,single_mm
+STEEL_0506,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, Reheated To 845C (1550F), 150C (300F) Temper",150.0,1,845.0,,,25.0,single_mm
+STEEL_0507,8,"Mock Carburized, 230C (450F) Temper, 100 mm (4 In.) Round",230.0,1,,,,100.0,single_mm
+STEEL_0508,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, Reheated To 775C (1430F), 150C (300F) Temper",150.0,1,775.0,,,13.7,single_mm
+STEEL_0509,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, Reheated To 775C (1430F), 150C (300F) Temper",150.0,1,775.0,,,25.0,single_mm
+STEEL_0510,8,"Mock Carburized, Reheated To 800C (1470F), 230C (450F) Temper, 25 mm (1 In.) Round",230.0,1,800.0,,,25.0,single_mm
+STEEL_0511,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0512,4,"Normalized 860C (1580F), 50 mm (2 In.) Round",,0,,860.0,,50.0,single_mm
+STEEL_0513,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,800.0,,,50.0,single_mm
+STEEL_0514,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,845.0,,,100.0,single_mm
+STEEL_0515,0,"Pseudocarburized And Oil Quenched, 150C (300F) Temper, 25 mm Round",150.0,1,,,,25.0,single_mm
+STEEL_0516,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,845.0,,,50.0,single_mm
+STEEL_0517,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0518,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0519,7,Annealed 830C (1525F),,0,,,830.0,,absent
+STEEL_0520,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,,,25.0,single_mm
+STEEL_0521,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0522,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_0523,8,"Mock Carburized, 230C (450F) Temper, 50 mm (2 In.) Round",230.0,1,,,,50.0,single_mm
+STEEL_0524,7,"Annealed 815C (1500F), 25 mm (1 In.) Round",,0,,,815.0,25.0,single_mm
+STEEL_0525,5,"Direct Quenched From Pot, Tempered 150C (300F), 0.99 mm Case Depth",150.0,1,,,,0.99,single_mm
+STEEL_0526,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,845.0,,,25.0,single_mm
+STEEL_0527,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 25 mm Round",540.0,1,800.0,,,25.0,single_mm
+STEEL_0528,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0529,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, Reheated To 845C (1550F), 150C (300F) Temper",150.0,1,845.0,,,13.7,single_mm
+STEEL_0530,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,845.0,,,50.0,single_mm
+STEEL_0531,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, Reheated To 845C (1550F), 150C (300F) Temper",150.0,1,845.0,,,25.0,single_mm
+STEEL_0532,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_0533,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_0534,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,,,25.0,single_mm
+STEEL_0535,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0536,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,845.0,,,100.0,single_mm
+STEEL_0537,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_0538,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0539,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0540,4,"Normalized 860C (1580F), 25 mm (1 In.) Round",,0,,860.0,,25.0,single_mm
+STEEL_0541,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_0542,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_0543,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, Reheated To 775C (1430F), 150C (300F) Temper",150.0,1,775.0,,,25.0,single_mm
+STEEL_0544,8,"Mock Carburized, Reheated To 800C (1470F), 230C (450F) Temper, 13 mm (0.5 In.) Round",230.0,1,800.0,,,13.0,single_mm
+STEEL_0545,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0546,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0547,7,"Annealed 830C (1525F), 25 mm (1 In.) Round",,0,,,830.0,25.0,single_mm
+STEEL_0548,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,845.0,,,13.0,single_mm
+STEEL_0549,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_0550,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_0551,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0552,4,Normalized 870C (1600F),,0,,870.0,,,absent
+STEEL_0553,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_0554,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_0555,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_0556,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_0557,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,845.0,,,13.0,single_mm
+STEEL_0558,8,"Mock Carburized, Reheated To 800C (1470F), 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,800.0,,,50.0,single_mm
+STEEL_0559,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0560,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_0561,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_0562,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0563,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0564,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, Reheated To 800C (1470F), 150C (300F) Temper",150.0,1,800.0,,,13.7,single_mm
+STEEL_0565,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_0566,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_0567,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_0568,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0569,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_0570,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_0571,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0572,0,"Pseudocarburized And Oil Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,,,,25.0,single_mm
+STEEL_0573,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_0574,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0575,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0576,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0577,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,845.0,,,13.0,single_mm
+STEEL_0578,7,Annealed 815C (1500F),,0,,,815.0,,absent
+STEEL_0579,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0580,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_0581,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, Reheated To 800C (1470F), 150C (300F) Temper",150.0,1,800.0,,,25.0,single_mm
+STEEL_0582,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_0583,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_0584,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_0585,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_0586,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_0587,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_0588,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,845.0,,,13.0,single_mm
+STEEL_0589,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0590,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_0591,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_0592,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_0593,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,845.0,,,50.0,single_mm
+STEEL_0594,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0595,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0596,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_0597,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_0598,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_0599,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_0600,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_0601,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_0602,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, Reheated To 775C (1430F), 150C (300F) Temper",150.0,1,775.0,,,13.7,single_mm
+STEEL_0603,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_0604,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_0605,8,"Mock Carburized, Reheated To 800C (1470F), 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,800.0,,,50.0,single_mm
+STEEL_0606,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_0607,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_0608,8,"Mock Carburized, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,,,,50.0,single_mm
+STEEL_0609,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, Reheated To 800C (1470F), 150C (300F) Temper",150.0,1,800.0,,,13.7,single_mm
+STEEL_0610,4,Normalized 855C (1570F),,0,,855.0,,,absent
+STEEL_0611,4,Normalized 870C (1600F),,0,,870.0,,,absent
+STEEL_0612,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_0613,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_0614,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_0615,4,Normalized 855C (1570F),,0,,855.0,,,absent
+STEEL_0616,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_0617,4,Normalized 855C (1570F),,0,,855.0,,,absent
+STEEL_0618,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_0619,7,Annealed 830C,,0,,,830.0,,absent
+STEEL_0620,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0621,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_0622,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0623,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_0624,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_0625,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, Reheated To 835C, 150C (300F) Temper",150.0,1,835.0,,,13.7,single_mm
+STEEL_0626,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0627,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0628,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0629,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_0630,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_0631,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,845.0,,,100.0,single_mm
+STEEL_0632,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_0633,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,845.0,,,50.0,single_mm
+STEEL_0634,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,845.0,,,25.0,single_mm
+STEEL_0635,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,845.0,,,13.0,single_mm
+STEEL_0636,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0637,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_0638,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,845.0,,,13.0,single_mm
+STEEL_0639,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_0640,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0641,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0642,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0643,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_0644,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0645,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_0646,0,"Heat Treated, Machined To 25 mm, Pseudocarburized, Reheated To 755C (1390F), 150C (300F) Temper",150.0,1,755.0,,,25.0,single_mm
+STEEL_0647,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_0648,0,"Heat Treated In 13.7 mm Rounds, Reheated To 765C (1410F), 150C (300F) Temper",150.0,1,765.0,,,13.7,single_mm
+STEEL_0649,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_0650,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_0651,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_0652,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_0653,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_0654,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,845.0,,,100.0,single_mm
+STEEL_0655,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_0656,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_0657,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0658,7,Annealed 815C (1500F),,0,,,815.0,,absent
+STEEL_0659,4,Normalized 855C (1570F),,0,,855.0,,,absent
+STEEL_0660,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0661,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,,,25.0,single_mm
+STEEL_0662,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0663,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_0664,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0665,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0666,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,845.0,,,25.0,single_mm
+STEEL_0667,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0668,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0669,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,845.0,,,50.0,single_mm
+STEEL_0670,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_0671,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,845.0,,,100.0,single_mm
+STEEL_0672,2,"Quenched From Carburizing Box, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0673,0,"Heat Treated, Machined, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0674,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_0675,8,"Carburized, Box Cooled, Reheated And Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,,,,25.0,single_mm
+STEEL_0676,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,845.0,,,13.0,single_mm
+STEEL_0677,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_0678,5,"Double Quenched And Tempered (150C (300F)), Carburized",,0,,,,,absent
+STEEL_0679,0,"Normalized, Machined To 25 mm, Pseudocarburized, Oil Quenched, 150C Temper",150.0,1,,,,25.0,single_mm
+STEEL_0680,8,"Cooled In Carburizing Box, Reheated And Quenched, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0681,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0682,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_0683,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0684,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,845.0,,,13.0,single_mm
+STEEL_0685,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0686,5,"Double Quenched, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0687,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0688,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_0689,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0690,0,"Normalized, Machined To 13.7 mm, Pseudocarburized, Reheated To 775C, 150C Temper",150.0,1,775.0,,,13.7,single_mm
+STEEL_0691,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,845.0,,,100.0,single_mm
+STEEL_0692,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_0693,0,"Normalized, Machined To 25 mm, Pseudocarburized, Reheated To 800C, 150C Temper",150.0,1,800.0,,,25.0,single_mm
+STEEL_0694,8,"Mock Carburized, Reheated And Oil Quenched, 230C (450F) Temper, 13 mm (0.5 In.) Round",230.0,1,,,,13.0,single_mm
+STEEL_0695,8,"Mock Carburized, Reheated And Oil Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,,,,25.0,single_mm
+STEEL_0696,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_0697,5,"Direct Quenched From Pot, 230C (450F) Temper, Carburized",230.0,1,,,,,absent
+STEEL_0698,2,"Quenched From Carburizing Box, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0699,8,"Mock Carburized, Reheated And Oil Quenched, 230C (450F) Temper, 25 mm (1 In.) Round",230.0,1,,,,25.0,single_mm
+STEEL_0700,3,Annealed 13 mm (0.5 In.) Round,,0,,,,13.0,single_mm
+STEEL_0701,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,845.0,,,25.0,single_mm
+STEEL_0702,0,"Normalized, Machined To 25 mm, Pseudocarburized, Reheated To 775C, 150C Temper",150.0,1,775.0,,,25.0,single_mm
+STEEL_0703,4,"Normalized (Heated To 915C Air Cooled), 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0704,5,"Direct Quenched From Pot, 150C (300F) Temper, Carburized",150.0,1,,,,,absent
+STEEL_0705,8,"Mock Carburized, Reheated And Quenched, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,,,,50.0,single_mm
+STEEL_0706,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,845.0,,,13.0,single_mm
+STEEL_0707,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,845.0,,,50.0,single_mm
+STEEL_0708,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_0709,8,"Mock Carburized, Reheated And Oil Quenched, 230C (450F) Temper, 100 mm (4 In.) Round",230.0,1,,,,100.0,single_mm
+STEEL_0710,0,"Pseudocarburized, Reheated To 775C (1430F) And Oil Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,775.0,,,25.0,single_mm
+STEEL_0711,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_0712,0,"Normalized, Machined To 13.7 mm, Pseudocarburized, Reheated To 775C, 150C Temper",150.0,1,775.0,,,13.7,single_mm
+STEEL_0713,5,"Single Quenched And Tempered (150C (300F)), Carburized",,0,,,,,absent
+STEEL_0714,0,"Normalized, Machined To 25 mm, Pseudocarburized, Reheated To 775C, 150C Temper",150.0,1,775.0,,,25.0,single_mm
+STEEL_0715,3,Annealed 25 mm (1 In.) Round,,0,,,,25.0,single_mm
+STEEL_0716,8,"Carburized, Box Cooled, Reheated And Double Quenched, 150C (300F) Temper, 13 mm (0.5 In.) Round",150.0,1,,,,13.0,single_mm
+STEEL_0717,8,"Mock Carburized, Reheated And Oil Quenched, 150C (300F) Temper, 100 mm (4 In.) Round",150.0,1,,,,100.0,single_mm
+STEEL_0718,0,"Heat Treated, Machined, Pseudocarburized, Reheated To 800C (1470F), 150C (300F) Temper",150.0,1,800.0,,,,absent
+STEEL_0719,0,"Normalized, Machined To 25 mm, Pseudocarburized, Reheated To 845C, 150C Temper",150.0,1,845.0,,,25.0,single_mm
+STEEL_0720,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0721,3,Annealed 13 mm (0.5 In.) Round,,0,,,,13.0,single_mm
+STEEL_0722,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0723,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0724,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,845.0,,,100.0,single_mm
+STEEL_0725,2,"Quenched From Carburizing Box, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0726,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,845.0,,,100.0,single_mm
+STEEL_0727,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,845.0,,,50.0,single_mm
+STEEL_0728,0,"Heat Treated, Machined To 13.7 mm Rounds, Pseudocarburized, 865C (1590F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0729,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0730,5,"Double Quenched, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_0731,8,"Mock Carburized, Reheated And Oil Quenched, 230C (450F) Temper, 50 mm (2 In.) Round",230.0,1,,,,50.0,single_mm
+STEEL_0732,7,"Annealed 830C (1525F), 25 mm (1 In.) Round",,0,,,830.0,25.0,single_mm
+STEEL_0733,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0734,0,"Heat Treated, Machined To 13.7 mm Rounds, Pseudocarburized, 820C (1510F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0735,4,"Normalized At 870C (1600F), Air Cooled, 25 mm (1 In.) Round",,0,,870.0,,25.0,single_mm
+STEEL_0736,0,"Heat Treated, Machined To 13.7 mm Rounds, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0737,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0738,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_0739,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,845.0,,,13.0,single_mm
+STEEL_0740,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,845.0,,,13.0,single_mm
+STEEL_0741,8,"Mock Carburized, Reheated And Oil Quenched, 230C (450F) Temper, 13 mm (0.5 In.) Round",230.0,1,,,,13.0,single_mm
+STEEL_0742,0,"Normalized, Machined To 25 mm, Pseudocarburized, Oil Quenched, 150C Temper",150.0,1,,,,25.0,single_mm
+STEEL_0743,0,"Normalized, Machined To 25 mm, Pseudocarburized, Reheated To 800C, 150C Temper",150.0,1,800.0,,,25.0,single_mm
+STEEL_0744,0,"Heat Treated, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 865C (1590F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0745,8,"Mock Carburized, Reheated And Quenched, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,,,,50.0,single_mm
+STEEL_0746,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0747,0,"Normalized, Machined To 13.7 mm, Pseudocarburized, Oil Quenched, 150C Temper",150.0,1,,,,13.7,single_mm
+STEEL_0748,5,"Double Quenched And Tempered (150C (300F)), Carburized",,0,,,,,absent
+STEEL_0749,0,"Heat Treated, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 820C (1510F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0750,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0751,3,Annealed 25 mm (1 In.) Round,,0,,,,25.0,single_mm
+STEEL_0752,10,"Water Quenched 845C (1550F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,845.0,,,13.0,single_mm
+STEEL_0753,6,"Oil Quenched 845C (1550F), 455C (850F) Temper",455.0,1,845.0,,,,absent
+STEEL_0754,5,"Single Quenched And Tempered (150C (300F)), Carburized",,0,,,,,absent
+STEEL_0755,5,"Double Quenched And Tempered (230C (450F)), Carburized",,0,,,,,absent
+STEEL_0756,0,"Normalized, Machined To 13.7 mm, Pseudocarburized, Reheated To 800C, 150C Temper",150.0,1,800.0,,,13.7,single_mm
+STEEL_0757,2,Normalized,,0,,,,,absent
+STEEL_0758,0,"Heat Treated, Machined, Pseudocarburized, Reheated To 855C (1570F), 150C (300F) Temper",150.0,1,855.0,,,,absent
+STEEL_0759,0,"Normalized, Machined To 13.7 mm, Pseudocarburized, Reheated To 840C, 150C Temper",150.0,1,840.0,,,13.7,single_mm
+STEEL_0760,0,"Heat Treated, Machined To 13.7 mm Rounds, Pseudocarburized, 775C (1430F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0761,0,"Heat Treated, Machined To 13.7 mm, Pseudocarburized, Reheated To 845C (1550F), 150C (300F) Temper",150.0,1,845.0,,,13.7,single_mm
+STEEL_0762,0,"Heat Treated, Machined, Pseudocarburized, Reheated To 800C (1470F), 150C (300F) Temper",150.0,1,800.0,,,,absent
+STEEL_0763,0,"Heat Treated, Machined To 13.7 mm Rounds, Pseudocarburized, 865C (1590F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0764,2,"Quenched From Carburizing Box, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0765,0,"Heat Treated, Machined To 13.7 mm Rounds, Pseudocarburized, 775C (1430F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0766,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0767,4,"Normalized (Heated To 915C Air Cooled), 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0768,10,"Water Quenched 845C (1550F), 480C (900F) Temper, 50 mm (2 In.) Round",480.0,1,845.0,,,50.0,single_mm
+STEEL_0769,10,"Water Quenched 845C (1550F), 480C (900F) Temper, 100 mm (4 In.) Round",480.0,1,845.0,,,100.0,single_mm
+STEEL_0770,8,"Carburized, Box Cooled, Reheated And Double Quenched, 150C (300F) Temper, 13 mm (0.5 In.) Round",150.0,1,,,,13.0,single_mm
+STEEL_0771,2,"Quenched From Carburizing Box, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0772,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0773,10,"Water Quenched 845C (1550F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,,,25.0,single_mm
+STEEL_0774,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0775,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,,,25.0,single_mm
+STEEL_0776,8,"Cooled In Carburizing Box, Reheated And Quenched, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0777,8,"Mock Carburized, Reheated And Oil Quenched, 230C (450F) Temper, 50 mm (2 In.) Round",230.0,1,,,,50.0,single_mm
+STEEL_0778,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0779,5,"Direct Quenched From Pot, 230C (450F) Temper, Carburized",230.0,1,,,,,absent
+STEEL_0780,0,"Heat Treated, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 865C (1590F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0781,8,"Mock Carburized, Reheated And Oil Quenched, 230C (450F) Temper, 25 mm (1 In.) Round",230.0,1,,,,25.0,single_mm
+STEEL_0782,10,"Water Quenched 845C (1550F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,845.0,,,13.0,single_mm
+STEEL_0783,10,"Water Quenched 845C (1550F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_0784,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0785,5,"Single Quenched And Tempered (230C (450F)), Carburized",,0,,,,,absent
+STEEL_0786,2,Normalized,,0,,,,,absent
+STEEL_0787,10,"Water Quenched 845C (1550F), 480C (900F) Temper, 13 mm (0.5 In.) Round",480.0,1,845.0,,,13.0,single_mm
+STEEL_0788,0,"Normalized, Machined To 25 mm, Pseudocarburized, Reheated To 845C, 150C Temper",150.0,1,845.0,,,25.0,single_mm
+STEEL_0789,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_0790,8,"Mock Carburized, Reheated And Oil Quenched, 150C (300F) Temper, 100 mm (4 In.) Round",150.0,1,,,,100.0,single_mm
+STEEL_0791,0,"Normalized, Machined To 13.7 mm, Pseudocarburized, Oil Quenched, 150C Temper",150.0,1,,,,13.7,single_mm
+STEEL_0792,0,"Normalized, Machined To 13.7 mm, Pseudocarburized, Reheated To 800C, 150C Temper",150.0,1,800.0,,,13.7,single_mm
+STEEL_0793,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0794,10,"Water Quenched 845C (1550F), 480C (900F) Temper, 13 mm (0.5 In.) Round",480.0,1,845.0,,,13.0,single_mm
+STEEL_0795,8,"Carburized, Box Cooled, Reheated And Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,,,,25.0,single_mm
+STEEL_0796,10,"Water Quenched 845C (1550F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,845.0,,,100.0,single_mm
+STEEL_0797,10,"Water Quenched 845C (1550F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,845.0,,,13.0,single_mm
+STEEL_0798,5,"Single Quenched And Tempered (230C (450F)), Carburized",,0,,,,,absent
+STEEL_0799,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_0800,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0801,10,"Water Quenched 845C (1550F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,845.0,,,50.0,single_mm
+STEEL_0802,8,"Carburized, Box Cooled, Reheated And Quenched, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,,,,50.0,single_mm
+STEEL_0803,0,"Heat Treated, Machined To 13.7 mm Rounds, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0804,2,Normalized,,0,,,,,absent
+STEEL_0805,10,"Water Quenched 845C (1550F), 480C (900F) Temper, 50 mm (2 In.) Round",480.0,1,845.0,,,50.0,single_mm
+STEEL_0806,10,"Water Quenched 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_0807,10,"Water Quenched 845C (1550F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_0808,0,"Heat Treated, Machined To 13.7 mm Rounds, Pseudocarburized, 820C (1510F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0809,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0810,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_0811,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0812,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_0813,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0814,2,"Quenched From Carburizing Box, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0815,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_0816,10,"Water Quenched 845C (1550F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,,,25.0,single_mm
+STEEL_0817,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_0818,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0819,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0820,10,"Water Quenched 845C (1550F), 480C (900F) Temper, 50 mm (2 In.) Round",480.0,1,845.0,,,50.0,single_mm
+STEEL_0821,7,Annealed,,0,,,,,absent
+STEEL_0822,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0823,10,"Water Quenched 845C (1550F), 480C (900F) Temper, 13 mm (0.5 In.) Round",480.0,1,845.0,,,13.0,single_mm
+STEEL_0824,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_0825,5,"Direct Quenched From Pot, 150C (300F) Temper, Carburized",150.0,1,,,,,absent
+STEEL_0826,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0827,0,"Heat Treated, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 820C (1510F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0828,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 75 mm Round",540.0,1,845.0,,,75.0,single_mm
+STEEL_0829,3,"Cold Drawn, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0830,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0831,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_0832,0,"Heat Treated, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 775C (1430F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0833,10,"Water Quenched 845C (1550F), 480C (900F) Temper, 100 mm (4 In.) Round",480.0,1,845.0,,,100.0,single_mm
+STEEL_0834,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,800.0,,,50.0,single_mm
+STEEL_0835,10,"Water Quenched 845C (1550F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_0836,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0837,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0838,3,"Cold Drawn, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0839,10,"Water Quenched 845C (1550F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,845.0,,,13.0,single_mm
+STEEL_0840,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,845.0,,,100.0,single_mm
+STEEL_0841,10,"Water Quenched 845C (1550F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,845.0,,,100.0,single_mm
+STEEL_0842,0,"Heat Treated, Machined, Pseudocarburized, Reheated To 855C (1570F), 150C (300F) Temper",150.0,1,855.0,,,,absent
+STEEL_0843,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0844,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_0845,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0846,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0847,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0848,6,"Oil Quenched 845C (1550F), 455C (850F) Temper",455.0,1,845.0,,,,absent
+STEEL_0849,0,"Normalized At 870C (1600F), Oil Quenched 845C (1550F), 540C (1000F) Temper, 25 mm Diam.",540.0,1,845.0,870.0,,25.0,single_mm
+STEEL_0850,10,"Water Quenched 845C (1550F), 480C (900F) Temper, 25 mm (1 In.) Round",480.0,1,845.0,,,25.0,single_mm
+STEEL_0851,10,"Water Quenched 845C (1550F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,845.0,,,100.0,single_mm
+STEEL_0852,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0853,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0854,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0855,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0856,8,"Mock Carburized, Reheated And Oil Quenched, 150C (300F) Temper, 13 mm (0.5 In.) Round",150.0,1,,,,13.0,single_mm
+STEEL_0857,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_0858,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0859,10,"Water Quenched 845C (1550F), 480C (900F) Temper, 25 mm (1 In.) Round",480.0,1,845.0,,,25.0,single_mm
+STEEL_0860,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,800.0,,,13.0,single_mm
+STEEL_0861,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,800.0,,,100.0,single_mm
+STEEL_0862,0,"Heat Treated, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0863,10,"Water Quenched 845C (1550F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,845.0,,,13.0,single_mm
+STEEL_0864,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0865,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_0866,10,"Water Quenched 845C (1550F), 480C (900F) Temper, 25 mm (1 In.) Round",480.0,1,845.0,,,25.0,single_mm
+STEEL_0867,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0868,4,Normalized 870C (1600F),,0,,870.0,,,absent
+STEEL_0869,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_0870,10,"Water Quenched 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_0871,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_0872,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_0873,10,"Water Quenched 845C (1550F), 480C (900F) Temper, 100 mm (4 In.) Round",480.0,1,845.0,,,100.0,single_mm
+STEEL_0874,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_0875,10,"Water Quenched 845C (1550F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,845.0,,,13.0,single_mm
+STEEL_0876,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,800.0,,,13.0,single_mm
+STEEL_0877,7,"Annealed 815C (1500F), 25 mm (1 In.) Round",,0,,,815.0,25.0,single_mm
+STEEL_0878,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_0879,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_0880,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_0881,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0882,9,"Normalized, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0883,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_0884,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,800.0,,,100.0,single_mm
+STEEL_0885,8,"Mock Carburized, Reheated And Oil Quenched, 230C (450F) Temper, 100 mm (4 In.) Round",230.0,1,,,,100.0,single_mm
+STEEL_0886,10,"Water Quenched 845C (1550F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_0887,4,"Normalized 870C (1600F), 13 mm (0.5 In.) Round",,0,,870.0,,13.0,single_mm
+STEEL_0888,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_0889,7,Annealed 795C (1460F),,0,,,795.0,,absent
+STEEL_0890,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 820C (1510F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0891,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,800.0,,,50.0,single_mm
+STEEL_0892,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 865C (1590F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0893,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,800.0,,,100.0,single_mm
+STEEL_0894,8,"Mock Carburized, Reheated And Oil Quenched, 150C (300F) Temper, 13 mm (0.5 In.) Round",150.0,1,,,,13.0,single_mm
+STEEL_0895,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_0896,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 820C (1510F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0897,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_0898,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 775C (1430F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0899,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_0900,6,"Oil Quenched 845C (1550F), 455C (850F) Temper",455.0,1,845.0,,,,absent
+STEEL_0901,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_0902,4,"Normalized 870C (1600F), 100 mm (4 In.) Round",,0,,870.0,,100.0,single_mm
+STEEL_0903,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_0904,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,800.0,,,13.0,single_mm
+STEEL_0905,10,"Water Quenched 845C (1550F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_0906,0,"Heat Treated, 150C (300F) Temper, 25 mm Bar",150.0,1,,,,25.0,single_mm
+STEEL_0907,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 75 mm Round",650.0,1,845.0,,,75.0,single_mm
+STEEL_0908,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 820C (1510F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0909,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,800.0,,,25.0,single_mm
+STEEL_0910,4,Normalized 870C (1600F),,0,,870.0,,,absent
+STEEL_0911,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,800.0,,,25.0,single_mm
+STEEL_0912,7,"Annealed 815C (1500F), 25 mm (1 In.) Round",,0,,,815.0,25.0,single_mm
+STEEL_0913,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_0914,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_0915,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_0916,5,"Double Quenched And Tempered (230C (450F)), Carburized",,0,,,,,absent
+STEEL_0917,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 865C (1590F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0918,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0919,6,"Oil Quenched From 885C (1625F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,885.0,,,13.0,single_mm
+STEEL_0920,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_0921,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_0922,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0923,4,"Normalized At 900C (1650F), 13 mm (0.5 In.) Round",,0,,900.0,,13.0,single_mm
+STEEL_0924,4,"Normalized At 900C (1650F), 50 mm (2 In.) Round",,0,,900.0,,50.0,single_mm
+STEEL_0925,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_0926,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0927,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_0928,6,"Oil Quenched From 885C (1625F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,885.0,,,13.0,single_mm
+STEEL_0929,4,"Normalized 870C (1600F), 50 mm (2 In.) Round",,0,,870.0,,50.0,single_mm
+STEEL_0930,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_0931,4,"Normalized 870C (1600F), 100 mm (4 In.) Round",,0,,870.0,,100.0,single_mm
+STEEL_0932,6,"Oil Quenched From 885C (1625F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,885.0,,,25.0,single_mm
+STEEL_0933,5,"Direct Quenched From Pot, Tempered At 150C (300F), 0.99 mm Case Depth",150.0,1,,,,0.99,single_mm
+STEEL_0934,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0935,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_0936,6,"Oil Quenched From 885C (1625F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,885.0,,,50.0,single_mm
+STEEL_0937,7,Annealed 815C (1500F),,0,,,815.0,,absent
+STEEL_0938,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,845.0,,,50.0,single_mm
+STEEL_0939,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_0940,5,"Double Quenched And Tempered At 230C (450F), 1.4 mm Case Depth",230.0,1,,,,1.4,single_mm
+STEEL_0941,4,"Normalized 870C (1600F), 50 mm (2 In.) Round",,0,,870.0,,50.0,single_mm
+STEEL_0942,5,"Direct Quenched From Pot, Tempered At 230C (450F), 0.99 mm Case Depth",230.0,1,,,,0.99,single_mm
+STEEL_0943,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 775C (1430F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0944,8,"Mock Carburized, 790C (1450F) Reheat, 230C (450F) Temper, 50 mm (2 In.) Round",230.0,1,,,,50.0,single_mm
+STEEL_0945,4,"Normalized At 900C (1650F), 100 mm (4 In.) Round",,0,,900.0,,100.0,single_mm
+STEEL_0946,4,"Normalized 870C (1600F), 13 mm (0.5 In.) Round",,0,,870.0,,13.0,single_mm
+STEEL_0947,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0948,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_0949,10,"Water Quenched 845C (1550F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,845.0,,,50.0,single_mm
+STEEL_0950,8,"Carburized, Box Cooled, Reheated And Quenched, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,,,,50.0,single_mm
+STEEL_0951,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 830C (1525F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0952,5,"Double Quenched And Tempered At 150C (300F), 1.4 mm Case Depth",150.0,1,,,,1.4,single_mm
+STEEL_0953,8,"Mock Carburized, 790C (1450F) Reheat, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,,,,25.0,single_mm
+STEEL_0954,8,"Mock Carburized, 790C (1450F) Reheat, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,,,,50.0,single_mm
+STEEL_0955,0,"Normalized, Machined To 13.7 mm, Pseudocarburized, Reheated To 840C, 150C Temper",150.0,1,840.0,,,13.7,single_mm
+STEEL_0956,6,"Oil Quenched From 885C (1625F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,885.0,,,100.0,single_mm
+STEEL_0957,6,"Oil Quenched 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_0958,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 775C (1430F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0959,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 865C (1590F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0960,6,"Oil Quenched From 885C (1625F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,885.0,,,50.0,single_mm
+STEEL_0961,7,Annealed 815C (1500F),,0,,,815.0,,absent
+STEEL_0962,7,"Annealed At 845C (1550F), 25 mm (1 In.) Round",,0,,,845.0,25.0,single_mm
+STEEL_0963,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 775C (1430F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0964,0,"Heat Treated, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0965,6,"Oil Quenched 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_0966,0,"Heat Treated, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 775C (1430F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0967,8,"Mock Carburized, 790C (1450F) Reheat, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,,,,25.0,single_mm
+STEEL_0968,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 775C (1430F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0969,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,845.0,,,25.0,single_mm
+STEEL_0970,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 800C (1470F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0971,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 775C (1430F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0972,4,"Normalized At 890C (1635F), 25 mm (1 In.) Round",,0,,890.0,,25.0,single_mm
+STEEL_0973,5,"Single Quenched And Tempered At 150C (300F), 1.2 mm Case Depth",150.0,1,,,,1.2,single_mm
+STEEL_0974,3,"Annealed, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_0975,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 800C (1470F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0976,6,"Oil Quenched From 885C (1625F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,885.0,,,50.0,single_mm
+STEEL_0977,8,"Mock Carburized, 790C (1450F) Reheat, 230C (450F) Temper, 25 mm (1 In.) Round",230.0,1,,,,25.0,single_mm
+STEEL_0978,9,"Normalized, 100 mm (4 In.) Round",,0,,,,100.0,single_mm
+STEEL_0979,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_0980,5,"Single Quenched And Tempered At 230C (450F), 1.2 mm Case Depth",230.0,1,,,,1.2,single_mm
+STEEL_0981,5,"Direct Quenched From Pot, Tempered At 150C (300F), 0.99 mm Case Depth",150.0,1,,,,0.99,single_mm
+STEEL_0982,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_0983,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0984,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0985,4,"Normalized At 890C (1635F), 13 mm (0.5 In.) Round",,0,,890.0,,13.0,single_mm
+STEEL_0986,8,"Mock Carburized, 790C (1450F) Reheat, 230C (450F) Temper, 100 mm (4 In.) Round",230.0,1,,,,100.0,single_mm
+STEEL_0987,8,"Mock Carburized, 790C (1450F) Reheat, 230C (450F) Temper, 13 mm (0.5 In.) Round",230.0,1,,,,13.0,single_mm
+STEEL_0988,4,"Normalized At 900C (1650F), 25 mm (1 In.) Round",,0,,900.0,,25.0,single_mm
+STEEL_0989,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 775C (1430F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0990,4,"Normalized At 890C (1635F), 100 mm (4 In.) Round",,0,,890.0,,100.0,single_mm
+STEEL_0991,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,845.0,,,13.0,single_mm
+STEEL_0992,4,"Normalized At 890C (1635F), 100 mm (4 In.) Round",,0,,890.0,,100.0,single_mm
+STEEL_0993,7,"Annealed At 845C (1550F), 25 mm (1 In.) Round",,0,,,845.0,25.0,single_mm
+STEEL_0994,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 775C (1430F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0995,4,"Normalized 870C (1600F), 25 mm (1 In.) Round",,0,,870.0,,25.0,single_mm
+STEEL_0996,0,"595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,,,,25.0,single_mm
+STEEL_0997,9,"Normalized, 13 mm (0.5 In.) Round",,0,,,,13.0,single_mm
+STEEL_0998,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 830C (1525F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_0999,5,"Single Quenched And Tempered At 230C (450F), 1.2 mm Case Depth",230.0,1,,,,1.2,single_mm
+STEEL_1000,4,"Normalized At 890C (1635F), 50 mm (2 In.) Round",,0,,890.0,,50.0,single_mm
+STEEL_1001,10,"Water Quenched 845C (1550F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,845.0,,,50.0,single_mm
+STEEL_1002,6,"Oil Quenched From 885C (1625F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,885.0,,,100.0,single_mm
+STEEL_1003,5,"Single Quenched And Tempered At 150C (300F), 1.2 mm Case Depth",150.0,1,,,,1.2,single_mm
+STEEL_1004,4,"Normalized At 890C (1635F), 50 mm (2 In.) Round",,0,,890.0,,50.0,single_mm
+STEEL_1005,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,800.0,,,50.0,single_mm
+STEEL_1006,6,"Oil Quenched From 885C (1625F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,885.0,,,13.0,single_mm
+STEEL_1007,7,Annealed At 845C (1550F),,0,,,845.0,,absent
+STEEL_1008,7,"Annealed At 845C (1550F), 25 mm (1 In.) Round",,0,,,845.0,25.0,single_mm
+STEEL_1009,8,"Mock Carburized, 790C (1450F) Reheat, 150C (300F) Temper, 100 mm (4 In.) Round",150.0,1,,,,100.0,single_mm
+STEEL_1010,0,"540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,,,,25.0,single_mm
+STEEL_1011,10,"Water Quenched 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_1012,8,"Mock Carburized, 790C (1450F) Reheat, 150C (300F) Temper, 13 mm (0.5 In.) Round",150.0,1,,,,13.0,single_mm
+STEEL_1013,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 820C (1510F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_1014,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_1015,4,"Normalized At 890C (1635F), 25 mm (1 In.) Round",,0,,890.0,,25.0,single_mm
+STEEL_1016,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_1017,4,Normalized At 900C (1650F),,0,,900.0,,,absent
+STEEL_1018,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_1019,8,"Mock Carburized, 790C (1450F) Reheat, 150C (300F) Temper, 13 mm (0.5 In.) Round",150.0,1,,,,13.0,single_mm
+STEEL_1020,7,"Annealed At 800C, Furnace Cooled 11C/Hour To 600C, Air Cooled, 25 mm (1 In.) Round",,0,,,800.0,25.0,single_mm
+STEEL_1021,6,"Oil Quenched 800C (1470F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,800.0,,,25.0,single_mm
+STEEL_1022,0,"Heat Treated, Machined, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,,absent
+STEEL_1023,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_1024,2,"Aged, 32 mm Round Bar, Tested In Longitudinal Direction",,0,,,,32.0,single_mm
+STEEL_1025,4,Normalized 870C (1600F),,0,,870.0,,,absent
+STEEL_1026,6,"Oil Quenched From 885C (1625F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,885.0,,,100.0,single_mm
+STEEL_1027,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_1028,10,"Water Quenched 845C (1550F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,,,25.0,single_mm
+STEEL_1029,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_1030,4,"Normalized At 870C (1600F), Air Cooled, 50 mm (2 In.) Round",,0,,870.0,,50.0,single_mm
+STEEL_1031,4,"Normalized At 870C (1600F), Air Cooled, 100 mm (4 In.) Round",,0,,870.0,,100.0,single_mm
+STEEL_1032,9,"Normalized, 50 mm (2 In.) Round",,0,,,,50.0,single_mm
+STEEL_1033,2,"Aged, 6 mm Square Bar, Tested In Transverse Direction",,0,,,,6.0,single_mm
+STEEL_1034,7,Annealed At 845C (1550F),,0,,,845.0,,absent
+STEEL_1035,4,Normalized At 890C (1635F),,0,,890.0,,,absent
+STEEL_1036,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_1037,2,"Aged, 75 mm Round Bar, Tested Longitudinal",,0,,,,75.0,single_mm
+STEEL_1038,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_1039,8,"Mock Carburized, 790C (1450F) Reheat, 230C (450F) Temper, 13 mm (0.5 In.) Round",230.0,1,,,,13.0,single_mm
+STEEL_1040,4,Normalized At 890C (1635F),,0,,890.0,,,absent
+STEEL_1041,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_1042,8,"Mock Carburized, Reheated And Oil Quenched, 150C (300F) Temper, 25 mm (1 In.) Round",150.0,1,,,,25.0,single_mm
+STEEL_1043,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_1044,10,"Water Quenched 845C (1550F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_1045,2,"Aged, At Rt, Tested Longitudinal, Round Bar 75 mm",,0,,,,75.0,single_mm
+STEEL_1046,0,"3.18 mm Thick Sheet, Solution Annealed At 815C (1500F) For 30 Minutes, Air Cooled, Aged At 480C (900F) For 1 Hour",,0,,,815.0,3.18,single_mm
+STEEL_1047,7,Nominal Annealed Properties,,0,,,,,absent
+STEEL_1048,7,Annealed At 845C (1550F),,0,,,845.0,,absent
+STEEL_1049,5,"Double Quenched And Tempered At 230C (450F), 1.4 mm Case Depth",230.0,1,,,,1.4,single_mm
+STEEL_1050,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_1051,7,"Annealed At 800C, Furnace Cooled 11C/Hour To 600C, Air Cooled, 25 mm (1 In.) Round",,0,,,800.0,25.0,single_mm
+STEEL_1052,4,"Normalized At 870C (1600F), Air Cooled, 13 mm (0.5 In.) Round",,0,,870.0,,13.0,single_mm
+STEEL_1053,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 865C (1590F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_1054,2,"Aged, At Rt, Tested Longitudinal, Round Bar 32 mm",,0,,,,32.0,single_mm
+STEEL_1055,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_1056,2,"Aged, 150 mm (2 In.) Round Bar, Tested In Longitudinal Direction",,0,,,,150.0,single_mm
+STEEL_1057,4,"Normalized At 890C (1635F), 13 mm (0.5 In.) Round",,0,,890.0,,13.0,single_mm
+STEEL_1058,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_1059,4,"Normalized At 870C (1600F), Air Cooled, 25 mm (1 In.) Round",,0,,870.0,,25.0,single_mm
+STEEL_1060,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_1061,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_1062,6,"Oil Quenched From 885C (1625F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,885.0,,,25.0,single_mm
+STEEL_1063,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 830C (1525F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_1064,7,Annealed,,0,,,,,absent
+STEEL_1065,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_1066,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_1067,4,"Normalized At 870C (1600F), Air Cooled, 13 mm (0.5 In.) Round",,0,,870.0,,13.0,single_mm
+STEEL_1068,4,"Normalized At 870C (1600F), Air Cooled, 100 mm (4 In.) Round",,0,,870.0,,100.0,single_mm
+STEEL_1069,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_1070,0,"650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,,,,25.0,single_mm
+STEEL_1071,2,"Aged, 150 mm Square Bar, Tested In Transverse Direction",,0,,,,150.0,single_mm
+STEEL_1072,8,"Mock Carburized, 790C (1450F) Reheat, 230C (450F) Temper, 50 mm (2 In.) Round",230.0,1,,,,50.0,single_mm
+STEEL_1073,6,"Oil Quenched 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_1074,2,"Aged, 75 mm Round Bar, Tested In Longitudinal Direction",,0,,,,75.0,single_mm
+STEEL_1075,7,Annealed 815C (1500F),,0,,,815.0,,absent
+STEEL_1076,6,"Oil Quenched From 885C (1625F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,885.0,,,25.0,single_mm
+STEEL_1077,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 800C (1470F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_1078,8,"Mock Carburized, 790C (1450F) Reheat, 230C (450F) Temper, 100 mm (4 In.) Round",230.0,1,,,,100.0,single_mm
+STEEL_1079,2,"Aged, At Rt, Tested Longitudinal, Round Bar 16 mm",,0,,,,16.0,single_mm
+STEEL_1080,8,"Mock Carburized, 790C (1450F) Reheat, 230C (450F) Temper, 25 mm (1 In.) Round",230.0,1,,,,25.0,single_mm
+STEEL_1081,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_1082,5,"Direct Quenched From Pot, Tempered At 230C (450F), 0.99 mm Case Depth",230.0,1,,,,0.99,single_mm
+STEEL_1083,8,"Mock Carburized, 790C (1450F) Reheat, 150C (300F) Temper, 50 mm (2 In.) Round",150.0,1,,,,50.0,single_mm
+STEEL_1084,2,"Aged, 32 mm Round Bar, Tested Longitudinal",,0,,,,32.0,single_mm
+STEEL_1085,0,"3.18 mm Thick Sheet, Solution Annealed At 815C (1500F) For 30 Minutes, Air Cooled, Aged At 510C (950F) For 3 Hours",,0,,,815.0,3.18,single_mm
+STEEL_1086,2,"Aged, At Rt, Tested Transverse, Sheet 6 mm Thick",,0,,,,6.0,single_mm
+STEEL_1087,2,"Aged, 16 mm Round Bar, Tested Longitudinal",,0,,,,16.0,single_mm
+STEEL_1088,6,"Oil Quenched From 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_1089,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_1090,5,"Double Quenched And Tempered At 150C (300F), 1.4 mm Case Depth",150.0,1,,,,1.4,single_mm
+STEEL_1091,4,"Normalized 870C (1600F), 25 mm (1 In.) Round",,0,,870.0,,25.0,single_mm
+STEEL_1092,0,"3.18 mm Thick Sheet, Solution Annealed At 815C (1500F) For 30 Minutes, Air Cooled, Aged At 480C (900F) For 6 Hours",,0,,,815.0,3.18,single_mm
+STEEL_1093,4,"Normalized At 870C (1600F), Air Cooled, 50 mm (2 In.) Round",,0,,870.0,,50.0,single_mm
+STEEL_1094,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_1095,0,"3.18 mm Thick Sheet, Solution Annealed At 815C (1500F) For 30 Minutes, Air Cooled, Aged At 455C (850F) For 3 Hours",,0,,,815.0,3.18,single_mm
+STEEL_1096,2,"Aged, 16 mm Round Bar, Tested In Longitudinal Direction",,0,,,,16.0,single_mm
+STEEL_1097,2,"Aged, 150 mm Square Bar, Tested Longitudinal",,0,,,,150.0,single_mm
+STEEL_1098,0,"3.18 mm Thick Sheet, Solution Annealed At 815C (1500F) For 30 Minutes, Air Cooled, Aged At 480C (900F) For 3 Hours",,0,,,815.0,3.18,single_mm
+STEEL_1099,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,845.0,,,50.0,single_mm
+STEEL_1100,2,"Aged, 6 mm Sheet, Tested Transverse",,0,,,,6.0,single_mm
+STEEL_1101,6,"Oil Quenched From 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_1102,0,"Normalized, Machined To 25 mm (1 In.) Rounds, Pseudocarburized, 830C (1525F) Reheat, 150C (300F) Temper",150.0,1,,,,25.0,single_mm
+STEEL_1103,0,"Normalized, Machined To 13.7 mm Rounds, Pseudocarburized, 800C (1470F) Reheat, 150C (300F) Temper",150.0,1,,,,13.7,single_mm
+STEEL_1104,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_1105,4,"Normalized At 870C (1600F), Air Cooled, 25 mm (1 In.) Round",,0,,870.0,,25.0,single_mm
+STEEL_1106,2,"Aged, 150 mm Square Bar, Tested Transverse",,0,,,,150.0,single_mm
+STEEL_1107,8,"Mock Carburized, 790C (1450F) Reheat, 150C (300F) Temper, 100 mm (4 In.) Round",150.0,1,,,,100.0,single_mm
+STEEL_1108,6,"Oil Quenched From 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_1109,2,Uns H93100 Specialty Steel,,0,,,,,absent
+STEEL_1110,11,"Grade Q, Plate Thickness 19 - 64 mm",,0,,,,,range_ambiguous
+STEEL_1111,11,"Grade P, Plate Thickness 64 - 150 mm",,0,,,,,range_ambiguous
+STEEL_1112,11,"Grade Q, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1113,11,"Grade P, Plate Thickness 19 - 64 mm",,0,,,,,range_ambiguous
+STEEL_1114,11,"Grade Q, Plate Thickness 64 - 120 mm",,0,,,,,range_ambiguous
+STEEL_1115,11,"Grade P, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1116,1,"Grade 100 And 100W, > 64 mm & < 100 mm",,0,,,,64.0,single_mm
+STEEL_1117,1,"Grade A, Class 3, 6.4 - 50 mm Inclusive",,0,,,,,range_ambiguous
+STEEL_1118,1,"Grade A, Class 2, 6.4 - 25 mm Inclusive",,0,,,,,range_ambiguous
+STEEL_1119,1,"Grade 100 And 100W, _ 64 mm",,0,,,,64.0,single_mm
+STEEL_1120,1,"Grade A, Class 2, Thickness > 50 mm",,0,,,,50.0,single_mm
+STEEL_1121,1,"Grade A, Class 3, Thickness > 50 mm",,0,,,,50.0,single_mm
+STEEL_1122,1,"Grade 9, Class 2",,0,,,,,absent
+STEEL_1123,1,"Grade 5, Class 1",,0,,,,,absent
+STEEL_1124,5,"Quenched 955C (1750F), Tempered 250C (500F)",250.0,1,955.0,,,,absent
+STEEL_1125,2,"Austenitized 855-870C (1575-1600F), Oil Quenched To 55 Hrc",,0,,,,,absent
+STEEL_1126,2,"Austenitized 845C (1550F), Brine Quenched To 55 Hrc",,0,845.0,,,,absent
+STEEL_1127,2,"Austenitized 845C (1550F), Brine Quenched To 15 Hrc",,0,845.0,,,,absent
+STEEL_1128,1,Grade 91,,0,,,,,absent
+STEEL_1129,2,"Austenitized 855-870C (1575-1600F ), Oil Quenched To 45 Hrc",,0,,,,,absent
+STEEL_1130,1,"Grade A, Class 1, 8 - 19 mm Inclusive",,0,,,,,range_ambiguous
+STEEL_1131,1,Grade B,,0,,,,,absent
+STEEL_1132,1,"Grade 9, Class 1",,0,,,,,absent
+STEEL_1133,1,Grade I,,0,,,,,absent
+STEEL_1134,2,Astm A487,,0,,,,,absent
+STEEL_1135,2,Astm A743,,0,,,,,absent
+STEEL_1136,2,Astm A747,,0,,,,,absent
+STEEL_1137,1,"Grade 50 And 50W, _ 100 mm",,0,,,,100.0,single_mm
+STEEL_1138,2,Astm A744,,0,,,,,absent
+STEEL_1139,2,Astm A743,,0,,,,,absent
+STEEL_1140,5,"Quenched 955C (1750F), Tempered 150C (300F)",150.0,1,955.0,,,,absent
+STEEL_1141,2,Astm A744,,0,,,,,absent
+STEEL_1142,2,Astm A351,,0,,,,,absent
+STEEL_1143,2,Astm A743,,0,,,,,absent
+STEEL_1144,2,Astm A743,,0,,,,,absent
+STEEL_1145,1,"Grade A, Class 2, 25 - 50 mm Inclusive",,0,,,,,range_ambiguous
+STEEL_1146,2,"Austenitized 845C (1550F), Brine Quenched To 35 Hrc",,0,845.0,,,,absent
+STEEL_1147,2,Astm A743,,0,,,,,absent
+STEEL_1148,2,Astm A743,,0,,,,,absent
+STEEL_1149,2,Astm A744,,0,,,,,absent
+STEEL_1150,2,Astm A351,,0,,,,,absent
+STEEL_1151,2,Astm A352,,0,,,,,absent
+STEEL_1152,2,Astm A356,,0,,,,,absent
+STEEL_1153,1,Grade A,,0,,,,,absent
+STEEL_1154,1,Grade Ii,,0,,,,,absent
+STEEL_1155,1,Grade C,,0,,,,,absent
+STEEL_1156,1,Grade A,,0,,,,,absent
+STEEL_1157,1,Grade D,,0,,,,,absent
+STEEL_1158,2,Astm A451,,0,,,,,absent
+STEEL_1159,2,Astm A351M,,0,,,,,absent
+STEEL_1160,2,Astm A351,,0,,,,,absent
+STEEL_1161,2,Astm A743,,0,,,,,absent
+STEEL_1162,2,Astm A743,,0,,,,,absent
+STEEL_1163,1,Grade Dh32,,0,,,,,absent
+STEEL_1164,2,"Type Ii, Composition A, Drawing Quality",,0,,,,,absent
+STEEL_1165,2,"Type I, Direct Cover Coat",,0,,,,,absent
+STEEL_1166,2,Astm A351,,0,,,,,absent
+STEEL_1167,1,Grade D,,0,,,,,absent
+STEEL_1168,1,Grade Dh36,,0,,,,,absent
+STEEL_1169,1,Grade B,,0,,,,,absent
+STEEL_1170,1,"Grade F11, Class 1",,0,,,,,absent
+STEEL_1171,1,Grade F,,0,,,,,absent
+STEEL_1172,2,"Grade C, Shaped Structural Tubing",,0,,,,,absent
+STEEL_1173,2,"Grade A, Round Structural Tubing",,0,,,,,absent
+STEEL_1174,2,Astm A743,,0,,,,,absent
+STEEL_1175,2,"Grade C, Round Structural Tubing",,0,,,,,absent
+STEEL_1176,1,"Grade 5, Class 2",,0,,,,,absent
+STEEL_1177,1,Grade A,,0,,,,,absent
+STEEL_1178,11,"Grade F, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1179,1,Grade B,,0,,,,,absent
+STEEL_1180,1,Grade B,,0,,,,,absent
+STEEL_1181,1,"Grade 7, Class 2",,0,,,,,absent
+STEEL_1182,2,Astm A743,,0,,,,,absent
+STEEL_1183,1,"Grade F11, Class 2",,0,,,,,absent
+STEEL_1184,1,Grade E,,0,,,,,absent
+STEEL_1185,2,Astm A743,,0,,,,,absent
+STEEL_1186,11,"Grade A, Plate Thickness 19-32 mm (0.75-1.25 In)",,0,,,,,range_ambiguous
+STEEL_1187,2,Uns J92800,,0,,,,,absent
+STEEL_1188,1,Grade 30,,0,,,,,absent
+STEEL_1189,2,Astm A743,,0,,,,,absent
+STEEL_1190,2,Astm A744M,,0,,,,,absent
+STEEL_1191,1,Grade 36,,0,,,,,absent
+STEEL_1192,2,"Type Ii, Composition A, Commercial Quality",,0,,,,,absent
+STEEL_1193,1,Grade E,,0,,,,,absent
+STEEL_1194,1,Grade C,,0,,,,,absent
+STEEL_1195,11,"Grade J, Plate Thickness 19 - 64 mm",,0,,,,,range_ambiguous
+STEEL_1196,11,"Grade M, Plate Thickness 19-64 mm",,0,,,,,range_ambiguous
+STEEL_1197,2,Astm A351,,0,,,,,absent
+STEEL_1198,11,"Grade N, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1199,1,Grade A,,0,,,,,absent
+STEEL_1200,2,"Type I, Commercial Quality",,0,,,,,absent
+STEEL_1201,1,Grade B,,0,,,,,absent
+STEEL_1202,11,"Grade B, Plate Thickness 19-32 mm (0.75-1.25 In)",,0,,,,,range_ambiguous
+STEEL_1203,2,Astm A451,,0,,,,,absent
+STEEL_1204,11,"Grade F, Plate Thickness 64 - 150 mm",,0,,,,,range_ambiguous
+STEEL_1205,1,Grade 40,,0,,,,,absent
+STEEL_1206,1,Grade Eh36,,0,,,,,absent
+STEEL_1207,2,Astm A351M,,0,,,,,absent
+STEEL_1208,2,"Grade B, Round Structural Tubing",,0,,,,,absent
+STEEL_1209,11,"Grade H, Plate Thickness 19 - 64 mm",,0,,,,,range_ambiguous
+STEEL_1210,11,"Grade E, Plate Thickness 19 - 64 mm",,0,,,,,range_ambiguous
+STEEL_1211,11,"Grade G, Plate Thickness 19 - 64 mm",,0,,,,,range_ambiguous
+STEEL_1212,1,Grade D,,0,,,,,absent
+STEEL_1213,1,Grade C,,0,,,,,absent
+STEEL_1214,1,Grade C,,0,,,,,absent
+STEEL_1215,1,Grade Ah32,,0,,,,,absent
+STEEL_1216,2,"Grade 50, High-Strength, Low Alloy Steel (_ 50 mm)",,0,,,,50.0,single_mm
+STEEL_1217,11,"Grade K, Plate Thickness 19 - 64 mm",,0,,,,,range_ambiguous
+STEEL_1218,11,"Grade H, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1219,2,Astm A747,,0,,,,,absent
+STEEL_1220,11,"Grade G, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1221,1,Grade D,,0,,,,,absent
+STEEL_1222,2,"Type Ii, Composition B, Drawing Quality",,0,,,,,absent
+STEEL_1223,1,Grade A,,0,,,,,absent
+STEEL_1224,1,Grade B,,0,,,,,absent
+STEEL_1225,1,Grade Ds,,0,,,,,absent
+STEEL_1226,11,"Grade F, Plate Thickness 19 - 64 mm",,0,,,,,range_ambiguous
+STEEL_1227,2,"Grade 36, Carbon Steel Plate (> 200 mm Wide)",,0,,,,200.0,single_mm
+STEEL_1228,11,"Grade C, Plate Thickness 19-32 mm",,0,,,,,range_ambiguous
+STEEL_1229,1,Grade Cs,,0,,,,,absent
+STEEL_1230,2,Astm A451,,0,,,,,absent
+STEEL_1231,1,Grade 45,,0,,,,,absent
+STEEL_1232,2,"Austenitized 855-870C (1575-1600F), Oil Quenched To 35 Hrc",,0,,,,,absent
+STEEL_1233,1,Grade 33,,0,,,,,absent
+STEEL_1234,1,Grade D,,0,,,,,absent
+STEEL_1235,2,"Grade B, Shaped Structural Tubing",,0,,,,,absent
+STEEL_1236,1,Grade B,,0,,,,,absent
+STEEL_1237,1,Grade Ah36,,0,,,,,absent
+STEEL_1238,2,Astm A744,,0,,,,,absent
+STEEL_1239,1,Grade D,,0,,,,,absent
+STEEL_1240,11,"Grade B, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1241,1,Grade 65,,0,,,,,absent
+STEEL_1242,11,"Grade L, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1243,2,Flange,,0,,,,,absent
+STEEL_1244,1,Grade A,,0,,,,,absent
+STEEL_1245,1,Grade B,,0,,,,,absent
+STEEL_1246,1,"Grade 11, Class 1",,0,,,,,absent
+STEEL_1247,2,"Type 1, 19 mm Thick",,0,,,,19.0,single_mm
+STEEL_1248,1,"Grade 7, Class 1",,0,,,,,absent
+STEEL_1249,11,"Grade C, Plate Thickness 38 - 51 mm",,0,,,,,range_ambiguous
+STEEL_1250,1,Grade C,,0,,,,,absent
+STEEL_1251,1,Grade Eh32,,0,,,,,absent
+STEEL_1252,1,"Grade 2, Class 2",,0,,,,,absent
+STEEL_1253,1,Class 4,,0,,,,,absent
+STEEL_1254,1,Grade D,,0,,,,,absent
+STEEL_1255,1,Grade C,,0,,,,,absent
+STEEL_1256,2,"Grade 36, Carbon Steel Shapes (> 634 Kg/M)",,0,,,,,absent
+STEEL_1257,2,Astm A743,,0,,,,,absent
+STEEL_1258,1,Grade B,,0,,,,,absent
+STEEL_1259,1,Grade 55,,0,,,,,absent
+STEEL_1260,1,"Grade 2, Class 1",,0,,,,,absent
+STEEL_1261,11,"Grade C, Plate Thickness 19 - 38 mm",,0,,,,,range_ambiguous
+STEEL_1262,11,"Grade A, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1263,1,Grade B,,0,,,,,absent
+STEEL_1264,2,"Plate, Bar, And Shapes Under 19 mm Thick",,0,,,,19.0,single_mm
+STEEL_1265,1,Grade E,,0,,,,,absent
+STEEL_1266,2,"Grade 36, Carbon Steel Plate (_ 200 M)",,0,,,,,absent
+STEEL_1267,2,"Type Ii, Composition B, Commercial Quality",,0,,,,,absent
+STEEL_1268,2,Plate,,0,,,,,absent
+STEEL_1269,2,"Type I, Drawing Quality",,0,,,,,absent
+STEEL_1270,1,Grade 70,,0,,,,,absent
+STEEL_1271,11,"Grade L, Plate Thickness 19 - 64 mm",,0,,,,,range_ambiguous
+STEEL_1272,11,"Grade J, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1273,2,Manganese Silicon Alloy,,0,,,,,absent
+STEEL_1274,1,"Grade 12, Class 1",,0,,,,,absent
+STEEL_1275,11,"Grade C, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1276,1,Grade J,,0,,,,,absent
+STEEL_1277,1,"Grade A, Class 1",,0,,,,,absent
+STEEL_1278,1,"Grade B, Class 3",,0,,,,,absent
+STEEL_1279,1,Grade D,,0,,,,,absent
+STEEL_1280,1,Grade F,,0,,,,,absent
+STEEL_1281,1,"Grade A, Class 3",,0,,,,,absent
+STEEL_1282,1,Class 2,,0,,,,,absent
+STEEL_1283,1,Grade A,,0,,,,,absent
+STEEL_1284,1,Grade A,,0,,,,,absent
+STEEL_1285,1,Grade S,,0,,,,,absent
+STEEL_1286,2,"Grade 36, Carbon Steel Shapes (_ 634 Kg/M)",,0,,,,,absent
+STEEL_1287,1,"Grade C, Class 2",,0,,,,,absent
+STEEL_1288,1,Grade H,,0,,,,,absent
+STEEL_1289,1,"Grade D, Class 3",,0,,,,,absent
+STEEL_1290,1,"Grade 22, Class 1",,0,,,,,absent
+STEEL_1291,2,Astm A487,,0,,,,,absent
+STEEL_1292,1,Class 2,,0,,,,,absent
+STEEL_1293,2,"Grade A, Shaped Structural Tubing",,0,,,,,absent
+STEEL_1294,1,"Grade A, Class 1",,0,,,,,absent
+STEEL_1295,1,"Grade C, Class 1",,0,,,,,absent
+STEEL_1296,1,Grade A,,0,,,,,absent
+STEEL_1297,1,Grade E,,0,,,,,absent
+STEEL_1298,11,"Grade M, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1299,1,Class 3,,0,,,,,absent
+STEEL_1300,2,Bar,,0,,,,,absent
+STEEL_1301,1,"Grade C, Class 3",,0,,,,,absent
+STEEL_1302,1,"Grade B, Class 4",,0,,,,,absent
+STEEL_1303,1,"Grade B, Class 3",,0,,,,,absent
+STEEL_1304,2,Titanium Alloy,,0,,,,,absent
+STEEL_1305,2,Astm A744,,0,,,,,absent
+STEEL_1306,1,"Grade 21, Class 1",,0,,,,,absent
+STEEL_1307,11,"Grade K, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1308,1,"Grade 12, Class 2",,0,,,,,absent
+STEEL_1309,1,Grade F,,0,,,,,absent
+STEEL_1310,1,Grade 70,,0,,,,,absent
+STEEL_1311,1,Grade C,,0,,,,,absent
+STEEL_1312,1,Grade C,,0,,,,,absent
+STEEL_1313,1,"Grade B, Class 2",,0,,,,,absent
+STEEL_1314,1,"Grade A, Class 2",,0,,,,,absent
+STEEL_1315,11,"Grade E, Plate Thickness 64 - 150 mm",,0,,,,,range_ambiguous
+STEEL_1316,1,"Grade B, Class 1",,0,,,,,absent
+STEEL_1317,1,"Grade C, Class 1",,0,,,,,absent
+STEEL_1318,1,Grade 55,,0,,,,,absent
+STEEL_1319,1,"Grade B, Class 2",,0,,,,,absent
+STEEL_1320,1,Class 1,,0,,,,,absent
+STEEL_1321,1,"Grade D, Class 1",,0,,,,,absent
+STEEL_1322,2,Astm A743,,0,,,,,absent
+STEEL_1323,1,"Grade C, Class 3",,0,,,,,absent
+STEEL_1324,1,"Grade A, Class 4",,0,,,,,absent
+STEEL_1325,1,Grade B,,0,,,,,absent
+STEEL_1326,1,"Grade C, Class 4A",,0,,,,,absent
+STEEL_1327,2,19 mm Thick,,0,,,,19.0,single_mm
+STEEL_1328,1,Grade 65,,0,,,,,absent
+STEEL_1329,1,Grade B,,0,,,,,absent
+STEEL_1330,1,"Grade A, Sheet And Strip",,0,,,,,absent
+STEEL_1331,1,Grade A,,0,,,,,absent
+STEEL_1332,1,"Grade A, Class 2",,0,,,,,absent
+STEEL_1333,1,"Grade B, Class 4A",,0,,,,,absent
+STEEL_1334,1,"Grade 11, Class 2",,0,,,,,absent
+STEEL_1335,1,Grade C,,0,,,,,absent
+STEEL_1336,1,Grade 58,,0,,,,,absent
+STEEL_1337,1,Grade C,,0,,,,,absent
+STEEL_1338,1,Grade B,,0,,,,,absent
+STEEL_1339,1,"Grade B, Class 3",,0,,,,,absent
+STEEL_1340,1,"Grade 45, Hot Rolled",,0,,,,,absent
+STEEL_1341,1,Grade B,,0,,,,,absent
+STEEL_1342,1,Grade A,,0,,,,,absent
+STEEL_1343,1,Grade 42,,0,,,,,absent
+STEEL_1344,1,"Grade C, Class 1",,0,,,,,absent
+STEEL_1345,1,"Grade B, Class 2",,0,,,,,absent
+STEEL_1346,11,"Grade E, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1347,1,Class 1,,0,,,,,absent
+STEEL_1348,1,Grade D,,0,,,,,absent
+STEEL_1349,1,Grade C,,0,,,,,absent
+STEEL_1350,1,Grade C,,0,,,,,absent
+STEEL_1351,1,Grade M,,0,,,,,absent
+STEEL_1352,2,"Grade 36, Carbon Steel Bar (Diam _ 200 mm)",,0,,,,200.0,single_mm
+STEEL_1353,1,"Grade A, Class 3",,0,,,,,absent
+STEEL_1354,2,"Grade 36, Carbon Steel Bar (Diam. > 200 mm)",,0,,,,200.0,single_mm
+STEEL_1355,2,Astm A890,,0,,,,,absent
+STEEL_1356,1,Grade A,,0,,,,,absent
+STEEL_1357,1,Class 2,,0,,,,,absent
+STEEL_1358,1,Grade A,,0,,,,,absent
+STEEL_1359,1,"Grade B, Class 1",,0,,,,,absent
+STEEL_1360,1,Grade P,,0,,,,,absent
+STEEL_1361,1,"Grade C, Class 4",,0,,,,,absent
+STEEL_1362,1,Grade B,,0,,,,,absent
+STEEL_1363,1,Grade B,,0,,,,,absent
+STEEL_1364,1,"Grade C, Class 2",,0,,,,,absent
+STEEL_1365,1,"Grade A, Class 3",,0,,,,,absent
+STEEL_1366,1,"Grade D, Class 2",,0,,,,,absent
+STEEL_1367,1,Class 3,,0,,,,,absent
+STEEL_1368,1,Grade C,,0,,,,,absent
+STEEL_1369,1,Class 2,,0,,,,,absent
+STEEL_1370,1,Class 4,,0,,,,,absent
+STEEL_1371,1,Grade A,,0,,,,,absent
+STEEL_1372,1,"Grade C, Class 3",,0,,,,,absent
+STEEL_1373,1,Grade 50,,0,,,,,absent
+STEEL_1374,2,Vit-Plus Ds Enameling Carbon Steel,,0,,,,,absent
+STEEL_1375,1,Grade 50,,0,,,,,absent
+STEEL_1376,1,Grade 60,,0,,,,,absent
+STEEL_1377,1,"Grade C, Class 1",,0,,,,,absent
+STEEL_1378,1,Class 1,,0,,,,,absent
+STEEL_1379,1,Grade 60,,0,,,,,absent
+STEEL_1380,1,"Grade A, Class 2",,0,,,,,absent
+STEEL_1381,1,Grade Q,,0,,,,,absent
+STEEL_1382,11,"Grade D, Plate Thickness _ 19 mm",,0,,,,19.0,single_mm
+STEEL_1383,1,"Grade A, Class 1, 6.4 - 8.0 mm Thick",,0,,,,,range_ambiguous
+STEEL_1384,1,Grade A,,0,,,,,absent
+STEEL_1385,1,Grade 65,,0,,,,,absent
+STEEL_1386,2,Univit Ds Enameling Carbon Steel,,0,,,,,absent
+STEEL_1387,1,Grade B,,0,,,,,absent
+STEEL_1388,1,"Grade B, Class 1",,0,,,,,absent
+STEEL_1389,1,Class 3,,0,,,,,absent
+STEEL_1390,1,"Grade A, Class 1",,0,,,,,absent
+STEEL_1391,1,"Grade 50, Type 1",,0,,,,,absent
+STEEL_1392,2,"Plate, Bar, And Shapes 19-38 mm Thick",,0,,,,,range_ambiguous
+STEEL_1393,2,"Grade 11, Chromium Molybdenum",,0,,,,,absent
+STEEL_1394,1,"Grade C, Class 2",,0,,,,,absent
+STEEL_1395,1,Grade 65,,0,,,,,absent
+STEEL_1396,1,"Grade D, Sheet And Strip",,0,,,,,absent
+STEEL_1397,1,Grade 60,,0,,,,,absent
+STEEL_1398,1,Grade 2,,0,,,,,absent
+STEEL_1399,1,Grade B,,0,,,,,absent
+STEEL_1400,2,"Grade 12, Chromium Molybdenum",,0,,,,,absent
+STEEL_1401,1,"Grade 55, Hot Rolled",,0,,,,,absent
+STEEL_1402,1,"Grade B, Sheet And Strip",,0,,,,,absent
+STEEL_1403,2,19-38 mm Thick,,0,,,,,range_ambiguous
+STEEL_1404,1,"Grade 60, Hot Rolled",,0,,,,,absent
+STEEL_1405,2,"Type 1, 19-38 mm Thick",,0,,,,,range_ambiguous
+STEEL_1406,2,"Hot Rolled Bar, 19-32 mm (0.75-1.25 In) Round Or Thickness",,0,,,,,range_ambiguous
+STEEL_1407,2,"Cold Drawn Bar, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1408,1,"Grade 21, Class 2",,0,,,,,absent
+STEEL_1409,2,Cold Drawn,,0,,,,,absent
+STEEL_1410,2,Chromium Molybdenum,,0,,,,,absent
+STEEL_1411,2,Cold Drawn,,0,,,,,absent
+STEEL_1412,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1413,1,"Grade 60, Cold Rolled",,0,,,,,absent
+STEEL_1414,1,"Grade 70, Hot Rolled",,0,,,,,absent
+STEEL_1415,2,"Cq, Dq, And Dqsk Sheet, 1.6-5.8 (0.06-0.23 In) mm Thick",,0,,,,,absent
+STEEL_1416,1,"Grade 65, Hot Rolled",,0,,,,,absent
+STEEL_1417,7,Annealed At 870C (1600F),,0,,,870.0,,absent
+STEEL_1418,4,"Normalized At 925C (1700F), 13 mm (0.5 In.) Round",,0,,925.0,,13.0,single_mm
+STEEL_1419,8,"Mock Carburized At 915C (1680F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 13 mm (0.5 In.) Round",175.0,1,,,,13.0,single_mm
+STEEL_1420,1,Grade A,,0,,,,,absent
+STEEL_1421,1,"Grade 45, Cold Rolled",,0,,,,,absent
+STEEL_1422,8,"Mock Carburized At 915C (1680F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 100 mm (4 In.) Round",175.0,1,,,,100.0,single_mm
+STEEL_1423,1,"Grade 55, Cold Rolled",,0,,,,,absent
+STEEL_1424,1,"Grade A, Class 4A",,0,,,,,absent
+STEEL_1425,3,"As Cold Drawn, 50-76 mm Round",,0,,,,,range_ambiguous
+STEEL_1426,2,"Cq Sheet,1.6-5.8 mm Round Or Thickness",,0,,,,,range_ambiguous
+STEEL_1427,1,Grade T,,0,,,,,absent
+STEEL_1428,3,"As Cold Drawn, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1429,2,Cold Drawn,,0,,,,,absent
+STEEL_1430,1,Grade C,,0,,,,,absent
+STEEL_1431,2,"Hot Rolled Bar, 19-32 mm (0.75-1.25 In) Round Or Thickness",,0,,,,,range_ambiguous
+STEEL_1432,0,"Cold Drawn, High Temperature, Stress Relieved, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1433,1,Grade 1,,0,,,,,absent
+STEEL_1434,3,"As Rolled, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_1435,2,"Grade 22, Chromium Molybdenum",,0,,,,,absent
+STEEL_1436,4,"Normalized At 925C (1700F), Air Cooled, 100 mm (4 In.) Round",,0,,925.0,,100.0,single_mm
+STEEL_1437,8,"Mock Carburized At 915C (1680F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 50 mm (2 In.) Round",175.0,1,,,,50.0,single_mm
+STEEL_1438,2,Chromium Molybdenum,,0,,,,,absent
+STEEL_1439,3,"As Cold Drawn, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1440,2,"Chromium Molybdenum, F11-1",,0,,,,,absent
+STEEL_1441,7,"Annealed At 870C (1600F), Furnace Cooled 17C (31F) Per Hour To 675C, Air Cooled, 25 mm (1 In.) Round",,0,,,870.0,25.0,single_mm
+STEEL_1442,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1443,4,"Normalized At 925C (1700F), Air Cooled, 25 mm (1 In.) Round",,0,,925.0,,25.0,single_mm
+STEEL_1444,3,"As Cold Drawn, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1445,8,"Mock Carburized At 915C (1680F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 50 mm (2 In.) Round",175.0,1,,,,50.0,single_mm
+STEEL_1446,4,Normalized At 870C (1600F),,0,,870.0,,,absent
+STEEL_1447,2,Cold Drawn,,0,,,,,absent
+STEEL_1448,1,"Grade 50, Hot Rolled",,0,,,,,absent
+STEEL_1449,8,"Mock Carburized At 915C (1680F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 25 mm (1 In.) Round",175.0,1,,,,25.0,single_mm
+STEEL_1450,4,"Normalized At 925C (1700F), Air Cooled, 50 mm (2 In.) Round",,0,,925.0,,50.0,single_mm
+STEEL_1451,2,"Hot Rolled Bar, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1452,0,"Heat Treated, Reheated To 800C, 25 mm (1 In.) Round",,0,800.0,,,25.0,single_mm
+STEEL_1453,8,"Mock Carburized At 915C (1680F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 25 mm (1 In.) Round",175.0,1,,,,25.0,single_mm
+STEEL_1454,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1455,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1456,1,"Grade 22, Class 2",,0,,,,,absent
+STEEL_1457,4,Normalized At 925C (1700F),,0,,925.0,,,absent
+STEEL_1458,0,"Heat Treated, Reheated To 830C (1525F), 25 mm (1 In.) Round",,0,830.0,,,25.0,single_mm
+STEEL_1459,1,"Grade 50, Cold Rolled",,0,,,,,absent
+STEEL_1460,0,"Heat Treated, Reheated To 775C, 13.7 mm Round",,0,775.0,,,13.7,single_mm
+STEEL_1461,8,"Mock Carburized At 910C (1670F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 50 mm (2 In.) Round",175.0,1,,,,50.0,single_mm
+STEEL_1462,2,"Hot Rolled, Quenched And Tempered, 0.2% Offset, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1463,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1464,1,Grade C,,0,,,,,absent
+STEEL_1465,8,"Mock Carburized At 910C (1670F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 13 mm (0.5 In.) Round",175.0,1,,,,13.0,single_mm
+STEEL_1466,2,Chromium Molybdenum,,0,,,,,absent
+STEEL_1467,4,"Normalized At 925C (1700F), Cooled In Air, 100 mm (4 In.) Round",,0,,925.0,,100.0,single_mm
+STEEL_1468,0,"Heat Treated, Quenched From Pot, 13.7 mm Round",,0,,,,13.7,single_mm
+STEEL_1469,2,Cold Drawn,,0,,,,,absent
+STEEL_1470,2,As Rolled,,0,,,,,absent
+STEEL_1471,3,"Cold Rolled, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_1472,1,"Grade C, Class 3",,0,,,,,absent
+STEEL_1473,7,"Annealed At 870C (1600F), Furnace Cooled 17C (31F) Per Hour To 700C, Air Cooled, 25 mm (1 In.) Round",,0,,,870.0,25.0,single_mm
+STEEL_1474,2,"Cq Sheet,1.6-5.8 mm Round Or Thickness",,0,,,,,range_ambiguous
+STEEL_1475,1,Grade 50,,0,,,,,absent
+STEEL_1476,0,"Cold Drawn, High Temperature, Stress Relieved, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1477,0,"Cold Drawn, High Temperature, Stress Relieved, 50-76 mm Round",,0,,,,,range_ambiguous
+STEEL_1478,8,"Carburized At 925C (1700F), Box Cooled, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper. 19-32 mm (0.75-1.25 In) Round",175.0,1,,,,,range_ambiguous
+STEEL_1479,1,"Grade 70, Cold Rolled",,0,,,,,absent
+STEEL_1480,2,Cold Drawn,,0,,,,,absent
+STEEL_1481,1,"Grade C, Sheet And Strip",,0,,,,,absent
+STEEL_1482,3,Cold Drawn Round (19 - 32 mm),,0,,,,,range_ambiguous
+STEEL_1483,4,"Normalized At 925C (1700F), 50 mm (2 In.) Round",,0,,925.0,,50.0,single_mm
+STEEL_1484,1,Class 1,,0,,,,,absent
+STEEL_1485,4,"Normalized At 925C (1700F), Air Cooled, 13 mm (0.5 In.) Round",,0,,925.0,,13.0,single_mm
+STEEL_1486,4,"Normalized At 925C (1700F), Air Cooled, 100 mm (4 In.) Round",,0,,925.0,,100.0,single_mm
+STEEL_1487,2,"Cold Drawn Bar, 19-32 mm (0.75-1.25 In) Round Or Thickness",,0,,,,,range_ambiguous
+STEEL_1488,3,"As Drawn, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1489,1,Grade 45,,0,,,,,absent
+STEEL_1490,10,"Water Quenched From 870C (1600F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,870.0,,,13.0,single_mm
+STEEL_1491,2,"Cold Drawn Bar, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1492,10,"Water Quenched From 870C (1600F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,870.0,,,13.0,single_mm
+STEEL_1493,4,"Normalized At 925C (1700F), Air Cooled, 100 mm (4 In.) Round",,0,,925.0,,100.0,single_mm
+STEEL_1494,0,"Cold Drawn, High Temperature, Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1495,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1496,4,"Normalized At 925C (1700F), Cooled In Air, 13 mm (0.5 In.) Round",,0,,925.0,,13.0,single_mm
+STEEL_1497,10,"Water Quenched From 870C (1600F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,870.0,,,100.0,single_mm
+STEEL_1498,2,"Cold Drawn Bar, 19-32 mm (0.75-1.25 In) Round Or Thickness",,0,,,,,range_ambiguous
+STEEL_1499,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1500,0,"Heat Treated, Reheated To 800C, 13.7 mm Round",,0,800.0,,,13.7,single_mm
+STEEL_1501,10,"Water Quenched From 845C (1550F), 540C (1000F) Temper",540.0,1,845.0,,,,absent
+STEEL_1502,7,Annealed At 870C (1600F),,0,,,870.0,,absent
+STEEL_1503,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1504,2,As Rolled,,0,,,,,absent
+STEEL_1505,10,"Water Quenched From 870C (1600F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,870.0,,,13.0,single_mm
+STEEL_1506,2,As Rolled,,0,,,,,absent
+STEEL_1507,10,"Water Quenched From 870C (1600F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,870.0,,,100.0,single_mm
+STEEL_1508,3,"As Drawn, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1509,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1510,0,"Heat Treated, Reheated To 775C, 25 mm (1 In.) Round",,0,775.0,,,25.0,single_mm
+STEEL_1511,0,"Cold Drawn, High Temperature, Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1512,10,"Water Quenched From 870C (1600F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,870.0,,,25.0,single_mm
+STEEL_1513,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1514,0,"Heat Treated, Quenched From Pot, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_1515,7,"Annealed At 870C (1600F), Furnace Cooled 17C (31F) Per Hour To 725C (1340F), Air Cooled, 25 mm (1 In.) Round",,0,,,870.0,25.0,single_mm
+STEEL_1516,2,Chromium Molybdenum,,0,,,,,absent
+STEEL_1517,1,"Grade 65, Cold Rolled",,0,,,,,absent
+STEEL_1518,3,"As Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1519,3,"As Drawn, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1520,4,Normalized At 925C (1700F),,0,,925.0,,,absent
+STEEL_1521,1,"Steel, Grade E, Sheet And Strip",,0,,,,,absent
+STEEL_1522,0,"Cold Drawn, Low Temperature, Stress Relieved, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1523,2,Cold Drawn Bar (Uns G10420),,0,,,,,absent
+STEEL_1524,4,"Normalized At 925C (1700F), 25 mm (1 In.) Round",,0,,925.0,,25.0,single_mm
+STEEL_1525,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1526,7,Annealed At 845C (1550F),,0,,,845.0,,absent
+STEEL_1527,0,"Cold Drawn, High Temperature, Stress Relieved, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1528,2,Hot Rolled Bar (Uns G10420),,0,,,,,absent
+STEEL_1529,7,"Annealed At 870C (1600F), Furnace Cooled 17C (31F) Per Hour To 675C, Air Cooled, 25 mm (1 In.) Round",,0,,,870.0,25.0,single_mm
+STEEL_1530,2,Hot Rolled Bar (Uns G10370),,0,,,,,absent
+STEEL_1531,1,Grade 55,,0,,,,,absent
+STEEL_1532,0,"Cold Drawn, High Temperature, Stress Relieved, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1533,2,"Cq, Dq, And Dqsk Sheet, 1.6-5.8 mm Thick",,0,,,,,range_ambiguous
+STEEL_1534,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1535,4,"Normalized At 925C (1700F), Air Cooled, 50 mm (2 In.) Round",,0,,925.0,,50.0,single_mm
+STEEL_1536,3,"As Cold Drawn, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1537,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1538,4,"Normalized At 925C (1700F), Cooled In Air, 50 mm (2 In.) Round",,0,,925.0,,50.0,single_mm
+STEEL_1539,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1540,8,"Mock Carburized At 910C (1670F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 25 mm (1 In.) Round",175.0,1,,,,25.0,single_mm
+STEEL_1541,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1542,2,Cold Drawn,,0,,,,,absent
+STEEL_1543,3,"Cold Drawn, Annealed, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1544,3,"As Cold Drawn, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1545,3,"As Cold Drawn, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1546,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1547,3,"As Cold Drawn, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1548,2,Cold Rolled,,0,,,,,absent
+STEEL_1549,0,"Cold Drawn, Low Temperature, Stress Relieved, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1550,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1551,8,"Mock Carburized At 910C (1670F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 13 mm (0.5 In.) Round",175.0,1,,,,13.0,single_mm
+STEEL_1552,0,"Cold Drawn, Low Temperature, Stress Relieved Round (16 - 22 mm)",,0,,,,,range_ambiguous
+STEEL_1553,4,"Normalized At 925C (1700F), Air Cooled, 25 mm (1 In.) Round",,0,,925.0,,25.0,single_mm
+STEEL_1554,2,Hot Rolled Bar (Uns G10490),,0,,,,,absent
+STEEL_1555,2,Cold Drawn Bar (Uns G10370),,0,,,,,absent
+STEEL_1556,3,"Turned, Ground, And Polished, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1557,10,"Water Quenched From 870C (1600F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,870.0,,,25.0,single_mm
+STEEL_1558,0,"Cold Drawn, High Temperature, Stress Relieved, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1559,4,"Normalized At 900C (1650F), Air Cooled, 50 mm (2 In.) Round",,0,,900.0,,50.0,single_mm
+STEEL_1560,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1561,3,"As Drawn, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1562,4,"Normalized At 900C (1650F), Air Cooled, 100 mm (4 In.) Round",,0,,900.0,,100.0,single_mm
+STEEL_1563,0,"Cold Drawn, High Temperature Stress Relieved, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1564,0,"Cold Drawn, Low Temperature, Stress Relieved, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1565,4,"Normalized At 925C (1700F), Air Cooled, 25 mm (1 In.) Round",,0,,925.0,,25.0,single_mm
+STEEL_1566,2,As Rolled,,0,,,,,absent
+STEEL_1567,4,"Normalized At 925C (1700F), Air Cooled, 50 mm (2 In.) Round",,0,,925.0,,50.0,single_mm
+STEEL_1568,6,"Oil Quenched From 855C (1570F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,855.0,,,25.0,single_mm
+STEEL_1569,6,"Oil Quenched From 855C (1570F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,855.0,,,50.0,single_mm
+STEEL_1570,10,"Water Quenched From 870C (1600F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,870.0,,,50.0,single_mm
+STEEL_1571,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1572,6,"Oil Quenched From 855C (1570F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,855.0,,,50.0,single_mm
+STEEL_1573,3,"As Cold Drawn, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1574,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1575,0,"Cold Drawn, High Temperature Stress Relieved, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1576,0,"Cold Drawn, High Temperature, Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1577,8,"Mock Carburized At 915C (1680F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 13 mm (0.5 In.) Round",175.0,1,,,,13.0,single_mm
+STEEL_1578,3,"Merchant Quality, Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1579,10,"Water Quenched From 845C (1550F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_1580,10,"Water Quenched From 845C (1550F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,845.0,,,25.0,single_mm
+STEEL_1581,1,Grade A,,0,,,,,absent
+STEEL_1582,8,"Mock Carburized At 910C (1670F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 50 mm (2 In.) Round",175.0,1,,,,50.0,single_mm
+STEEL_1583,3,"As Cold Drawn, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1584,6,"Oil Quenched From 855C (1570F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,855.0,,,100.0,single_mm
+STEEL_1585,7,"Annealed At 845C (1550F), Furnace Cooled 11C (20F) Per Hour To 650C (1200F), Air Cooled, 25 mm (1 In.) Round",,0,,,845.0,25.0,single_mm
+STEEL_1586,6,"Oil Quenched From 855C (1570F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,855.0,,,25.0,single_mm
+STEEL_1587,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1588,3,"As Cold Drawn, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1589,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1590,3,"Cold Drawn, Annealed, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1591,0,"Cold Drawn, Low Temperature, Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1592,6,"Oil Quenched From 855C (1570F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,855.0,,,50.0,single_mm
+STEEL_1593,4,"Normalized At 925C (1700F), 100 mm (4 In.) Round",,0,,925.0,,100.0,single_mm
+STEEL_1594,10,"Water Quenched From 845C (1550F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,845.0,,,100.0,single_mm
+STEEL_1595,4,"Normalized At 925C (1700F), Air Cooled, 13 mm (0.5 In.) Round",,0,,925.0,,13.0,single_mm
+STEEL_1596,2,Hot Rolled Bar (Uns G10430),,0,,,,,absent
+STEEL_1597,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1598,2,Cold Drawn Bar (Uns G10490),,0,,,,,absent
+STEEL_1599,2,Normalized Cold Drawn Bar (Uns G10430),,0,,,,,absent
+STEEL_1600,7,"Annealed At 790C (1450F), Furnace Cooled 11C (20F) Per Hour To 650C (1200F), Air Cooled, 25 mm (1 In.) Round",,0,,,790.0,25.0,single_mm
+STEEL_1601,7,Annealed At 790C (1450F),,0,,,790.0,,absent
+STEEL_1602,0,"Cold Drawn, High Temperature, Stress Relieved, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1603,3,"As Cold Drawn, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1604,2,Normalized Cold Drawn Bar (Uns G10420),,0,,,,,absent
+STEEL_1605,2,As Rolled,,0,,,,,absent
+STEEL_1606,2,Cold Drawn,,0,,,,,absent
+STEEL_1607,0,"Cold Drawn, Low Temperature, Stress Relieved, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1608,8,"Mock Carburized At 910C (1670F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 25 mm (1 In.) Round",175.0,1,,,,25.0,single_mm
+STEEL_1609,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1610,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_1611,2,"As Cold Drawn Bar, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1612,4,Normalized 925C (1700F),,0,,925.0,,,absent
+STEEL_1613,4,"Normalized At 900C (1650F), Air Cooled, 25 mm (1 In.) Round",,0,,900.0,,25.0,single_mm
+STEEL_1614,0,"Cold Drawn, Low Temperature, Stress Relieved, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1615,4,"Normalized At 900C (1650F), Air Cooled, 25 mm (1 In.) Round",,0,,900.0,,25.0,single_mm
+STEEL_1616,2,"As Cold Drawn Bar, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1617,7,Annealed At 870C (1600F),,0,,,870.0,,absent
+STEEL_1618,4,"Normalized At 900C (1650F), Air Cooled, 13 mm (0.5 In.) Round",,0,,900.0,,13.0,single_mm
+STEEL_1619,0,"Cold Drawn, High Temperature, Stress Relieved, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1620,0,"Cold Drawn, High Temperature, Stress Relieved, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1621,0,"Cold Drawn, Low Temperature, Stress Relieved, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1622,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1623,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,,,25.0,single_mm
+STEEL_1624,2,"Cold Drawn, Quenched, And Tempered, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1625,10,"Water Quenched From 870C (1600F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,870.0,,,50.0,single_mm
+STEEL_1626,4,"Normalized At 900C (1650F), Air Cooled, 50 mm (2 In.) Round",,0,,900.0,,50.0,single_mm
+STEEL_1627,8,"Mock Carburized At 910C (1670F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 100 mm (4 In.) Round",175.0,1,,,,100.0,single_mm
+STEEL_1628,0,"Cold Drawn, High Temperature, Stress Relieved, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1629,2,I-F Enamel Enameling Carbon Steel,,0,,,,,absent
+STEEL_1630,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1631,4,"Normalized At 900C (1650F), Air Cooled, 100 mm (4 In.) Round",,0,,900.0,,100.0,single_mm
+STEEL_1632,2,Cold Drawn Bar (Uns G10430),,0,,,,,absent
+STEEL_1633,2,As Rolled,,0,,,,,absent
+STEEL_1634,10,"Water Quenched From 845C (1550F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,845.0,,,100.0,single_mm
+STEEL_1635,6,"Oil Quenched From 855C (1570F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,855.0,,,13.0,single_mm
+STEEL_1636,10,"Water Quenched From 830C (1525F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,830.0,,,13.0,single_mm
+STEEL_1637,6,"Oil Quenched 845C (1550F), 480C (900F) Temper, 100 mm (4 In.) Round",480.0,1,845.0,,,100.0,single_mm
+STEEL_1638,0,"Cold Drawn, High Temperature, Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1639,8,"Mock Carburized At 910C (1670F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 100 mm (4 In.) Round",175.0,1,,,,100.0,single_mm
+STEEL_1640,10,"Water Quenched From 830C (1525F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,830.0,,,25.0,single_mm
+STEEL_1641,6,"Oil Quenched 845C (1550F), 480C (900F) Temper, 25 mm (1 In.) Round",480.0,1,845.0,,,25.0,single_mm
+STEEL_1642,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_1643,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,845.0,,,13.0,single_mm
+STEEL_1644,10,"Water Quenched From 830C (1525F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,830.0,,,50.0,single_mm
+STEEL_1645,0,"Cold Drawn, High Temperature, Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1646,3,"As Cold Drawn, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1647,10,"Water Quenched From 870C (1600F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,870.0,,,100.0,single_mm
+STEEL_1648,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,845.0,,,13.0,single_mm
+STEEL_1649,7,Annealed At 790C (1450F),,0,,,790.0,,absent
+STEEL_1650,10,"Water Quenched From 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_1651,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,845.0,,,100.0,single_mm
+STEEL_1652,10,"Water Quenched From 830C (1525F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,830.0,,,13.0,single_mm
+STEEL_1653,4,"Normalized At 900C (1650F), Air Cooled, 13 mm (0.5 In.) Round",,0,,900.0,,13.0,single_mm
+STEEL_1654,10,"Water Quenched From 845C (1550F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,845.0,,,50.0,single_mm
+STEEL_1655,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_1656,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,845.0,,,100.0,single_mm
+STEEL_1657,10,"Water Quenched From 830C (1525F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,830.0,,,100.0,single_mm
+STEEL_1658,8,"Mock Carburized At 915C (1680F) For 8 Hours, 775C (1430F) Reheat, Water Quenched, 175C (350F) Temper, 100 mm (4 In.) Round",175.0,1,,,,100.0,single_mm
+STEEL_1659,10,"Water Quenched From 830C (1525F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,830.0,,,13.0,single_mm
+STEEL_1660,10,"Water Quenched From 830C (1525F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,830.0,,,100.0,single_mm
+STEEL_1661,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_1662,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,845.0,,,25.0,single_mm
+STEEL_1663,6,"Oil Quenched From 815C (1500F), Tempered At 480C (900F)",480.0,1,815.0,,,,absent
+STEEL_1664,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1665,7,"Annealed At 790C (1450F), Furnace Cooled 10C (18F) Per Hour To 650C (1200F), Air Cooled, 25 mm (1 In.) Round",,0,,,790.0,25.0,single_mm
+STEEL_1666,3,"Cold Drawn, Spheroidized Annealed, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1667,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,845.0,,,50.0,single_mm
+STEEL_1668,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1669,2,As Rolled,,0,,,,,absent
+STEEL_1670,3,"As Cold Drawn, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1671,7,"Annealed At 790C (1450F), Furnace Cooled 11C (20F) Per Hour To 650C (1200F), Air Cooled, 25 mm (1 In.) Round",,0,,,790.0,25.0,single_mm
+STEEL_1672,4,"Normalized At 900C (1650F), Air Cooled, 13 mm (0.5 In.) Round",,0,,900.0,,13.0,single_mm
+STEEL_1673,0,"Cold Drawn, High Temperature, Stress Relieved, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1674,0,"Cold Drawn, Low Temperature, Stress Relieved, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1675,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,,,25.0,single_mm
+STEEL_1676,0,"Cold Drawn, Low Temperature, Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1677,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,845.0,,,13.0,single_mm
+STEEL_1678,6,"Oil Quenched From 815C (1500F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,815.0,,,50.0,single_mm
+STEEL_1679,6,"Oil Quenched From 815C (1500F), 480C (900F) Temper, 25 mm (1 In.) Round",480.0,1,815.0,,,25.0,single_mm
+STEEL_1680,10,"Water Quenched From 830C (1525F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,830.0,,,25.0,single_mm
+STEEL_1681,10,"Water Quenched From 845C (1550F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_1682,2,Spheroidized Annealed And Cold Drawn Bar (Uns G10840),,0,,,,,absent
+STEEL_1683,6,"Oil Quenched From 815C (1500F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,815.0,,,100.0,single_mm
+STEEL_1684,7,"Annealed At 790C (1450F), Furnace Cooled 11C (20F) Per Hour To 650C (1200F), Air Cooled, 25 mm (1 In.) Round",,0,,,790.0,25.0,single_mm
+STEEL_1685,6,"Oil Quenched From 855C (1570F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,855.0,,,100.0,single_mm
+STEEL_1686,2,"Hot Rolled, Quenched, And Tempered",,0,,,,,absent
+STEEL_1687,6,"Oil Quenched From 815C (1500F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,815.0,,,25.0,single_mm
+STEEL_1688,4,"Normalized At 925C (1700F), Air Cooled, 13 mm (0.5 In.) Round",,0,,925.0,,13.0,single_mm
+STEEL_1689,0,"Cold Drawn, High Temperature, Stress Relieved, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1690,10,"Water Quenched From 845C (1550F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,845.0,,,13.0,single_mm
+STEEL_1691,2,As Rolled,,0,,,,,absent
+STEEL_1692,6,"Oil Quenched From 815C (1500F), Tempered At 540C (1000F)",540.0,1,815.0,,,,absent
+STEEL_1693,3,"Cold Drawn, Spheroidized, Annealed, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1694,2,"As Cold Drawn Bar, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1695,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1696,10,"Water Quenched From 870C (1600F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,870.0,,,50.0,single_mm
+STEEL_1697,4,Normalized At 900C (1650F),,0,,900.0,,,absent
+STEEL_1698,6,"Oil Quenched From 815C (1500F), 480C (900F) Temper, 100 mm (4 In.) Round",480.0,1,815.0,,,100.0,single_mm
+STEEL_1699,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1700,3,"Cold Drawn, Annealed, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1701,0,"Cold Drawn, Low Temperature, Stress Relieved, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1702,7,Annealed At 790C (1450F),,0,,,790.0,,absent
+STEEL_1703,10,"Water Quenched From 845C (1550F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,845.0,,,50.0,single_mm
+STEEL_1704,6,"Oil Quenched From 815C (1500F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,815.0,,,25.0,single_mm
+STEEL_1705,10,"Water Quenched From 830C (1525F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,830.0,,,100.0,single_mm
+STEEL_1706,3,"Hot Rolled Round, 19-32 mm (0.75-1.25 In)",,0,,,,,range_ambiguous
+STEEL_1707,4,"Normalized At 900C (1650F), Air Cooled, 25 mm (1 In.) Round",,0,,900.0,,25.0,single_mm
+STEEL_1708,3,"Cold Drawn, Spheroidized Annealed, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1709,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1710,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1711,6,"Oil Quenched 800C (1470F), 480C (900F) Temper, 25 mm (1 In.) Round",480.0,1,800.0,,,25.0,single_mm
+STEEL_1712,10,"Water Quenched From 845C (1550F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,845.0,,,13.0,single_mm
+STEEL_1713,6,"Oil Quenched From 855C (1570F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,855.0,,,100.0,single_mm
+STEEL_1714,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,800.0,,,50.0,single_mm
+STEEL_1715,2,As Rolled,,0,,,,,absent
+STEEL_1716,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1717,10,"Water Quenched From 870C (1600F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,870.0,,,25.0,single_mm
+STEEL_1718,3,"Cold Drawn, Annealed, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1719,3,"Cold Rolled, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_1720,6,"Oil Quenched 845C (1550F), 480C (900F) Temper, 13 mm (0.5 In.) Round",480.0,1,845.0,,,13.0,single_mm
+STEEL_1721,4,"Normalized At 900C (1650F), Air Cooled, 50 mm (2 In.) Round",,0,,900.0,,50.0,single_mm
+STEEL_1722,0,"Cold Drawn, High Temperature Stress Relieved, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1723,0,"Cold Drawn, Low Temperature, Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1724,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1725,6,"Oil Quenched 800C (1470F), 480C (900F) Temper, 100 mm (4 In.) Round",480.0,1,800.0,,,100.0,single_mm
+STEEL_1726,0,"Cold Drawn, High Temperature, Stress Relieved, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1727,2,Hot Rolled Bar,,0,,,,,absent
+STEEL_1728,6,"Oil Quenched From 855C (1570F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,855.0,,,13.0,single_mm
+STEEL_1729,0,"Cold Drawn, High Temperature, Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1730,6,"Oil Quenched From 855C (1570F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,855.0,,,13.0,single_mm
+STEEL_1731,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1732,3,"As Cold Drawn, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1733,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1734,3,"As Cold Drawn, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1735,10,"Water Quenched From 845C (1550F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,845.0,,,13.0,single_mm
+STEEL_1736,7,Annealed At 855C (1575F),,0,,,855.0,,absent
+STEEL_1737,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,845.0,,,13.0,single_mm
+STEEL_1738,2,"Hot Rolled Bar, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1739,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,845.0,,,50.0,single_mm
+STEEL_1740,4,"Normalized At 900C (1650F), Air Cooled, 13 mm (0.5 In.) Round",,0,,900.0,,13.0,single_mm
+STEEL_1741,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,845.0,,,100.0,single_mm
+STEEL_1742,6,"Oil Quenched From 800C (1475F), Tempered At 480C (900F)",480.0,1,800.0,,,,absent
+STEEL_1743,6,"Oil Quenched From 800C (1475F), 595C (1100F) Temper",595.0,1,800.0,,,,absent
+STEEL_1744,2,Spheroidized Annealed And Cold Drawn Bar (Uns G10780),,0,,,,,absent
+STEEL_1745,4,"Normalized At 900C (1650F), Air Cooled, 25 mm (1 In.) Round",,0,,900.0,,25.0,single_mm
+STEEL_1746,4,"Normalized At 900C (1650F), Air Cooled, 50 mm (2 In.) Round",,0,,900.0,,50.0,single_mm
+STEEL_1747,3,"Cold Drawn, Spheroidized, Annealed (Discontinued)",,0,,,,,absent
+STEEL_1748,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1749,3,"Cold Drawn, Spheroidized, Annealed, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1750,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1751,3,"As Cold Drawn, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1752,3,"As Cold Drawn, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1753,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,800.0,,,100.0,single_mm
+STEEL_1754,7,Annealed At 790C (1450F),,0,,,790.0,,absent
+STEEL_1755,0,"Cold Drawn, High Temperature, Stress Relieved, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1756,2,Hot Rolled Bar (Uns G10780),,0,,,,,absent
+STEEL_1757,4,"Normalized At 900C (1650F), Air Cooled, 25 mm (1 In.) Round",,0,,900.0,,25.0,single_mm
+STEEL_1758,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1759,3,"As Cold Drawn, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1760,6,"Oil Quenched From 815C (1500F), 595C (1100F) Temper",595.0,1,815.0,,,,absent
+STEEL_1761,3,"Hot Rolled And Cold Drawn, 38-89 mm Round",,0,,,,,range_ambiguous
+STEEL_1762,0,"Cold Drawn, High Temperature Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1763,7,Annealed At 790C (1450F),,0,,,790.0,,absent
+STEEL_1764,0,"Cold Drawn, Low Temperature, Stress Relieved, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1765,4,Normalized At 900C (1650F),,0,,900.0,,,absent
+STEEL_1766,10,"Water Quenched From 830C (1525F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,830.0,,,50.0,single_mm
+STEEL_1767,10,"Water Quenched From 830C (1525F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,830.0,,,25.0,single_mm
+STEEL_1768,2,As Rolled,,0,,,,,absent
+STEEL_1769,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,845.0,,,50.0,single_mm
+STEEL_1770,3,"As Cold Drawn, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1771,0,"Cold Drawn, High Temperature, Stress Relieved, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1772,7,Annealed At 790C (1450F),,0,,,790.0,,absent
+STEEL_1773,2,Hot Rolled Bar (Uns G10860),,0,,,,,absent
+STEEL_1774,7,"Annealed At 790C (1450F), Furnace Cooled 11C (20F) Per Hour To 610C (1130F), Air Cooled, 25 mm (1 In.) Round",,0,,,790.0,25.0,single_mm
+STEEL_1775,4,"Normalized At 900C (1650F), Air Cooled, 100 mm (4 In.) Round",,0,,900.0,,100.0,single_mm
+STEEL_1776,3,"As Cold Drawn, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1777,2,"As Cold Drawn Bar, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1778,6,"Oil Quenched From 800C (1475F), Tempered At 540C (1000F)",540.0,1,800.0,,,,absent
+STEEL_1779,3,"As Cold Drawn, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1780,4,Normalized At 900C (1650F),,0,,900.0,,,absent
+STEEL_1781,3,"Cold Drawn, Spheroidized, Annealed, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1782,6,"Oil Quenched From 855C (1570F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,855.0,,,25.0,single_mm
+STEEL_1783,3,"Cold Drawn, Spheroidized Annealed, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1784,4,Normalized At 900C (1650F),,0,,900.0,,,absent
+STEEL_1785,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1786,4,"Normalized At 900C (1650F), Air Cooled, 100 mm (4 In.) Round",,0,,900.0,,100.0,single_mm
+STEEL_1787,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1788,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,845.0,,,13.0,single_mm
+STEEL_1789,4,"Normalized At 900C (1650F), Air Cooled, 100 mm (4 In.) Round",,0,,900.0,,100.0,single_mm
+STEEL_1790,6,"Oil Quenched From 815C, 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,815.0,,,25.0,single_mm
+STEEL_1791,6,"Oil Quenched From 815C, 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,815.0,,,13.0,single_mm
+STEEL_1792,6,"Oil Quenched From 815C, 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,815.0,,,100.0,single_mm
+STEEL_1793,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,845.0,,,13.0,single_mm
+STEEL_1794,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1795,6,"Oil Quenched From 815C (1500F), 480C (900F) Temper, 50 mm (2 In.) Round",480.0,1,815.0,,,50.0,single_mm
+STEEL_1796,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1797,2,Spheroidized Annealed And Cold Drawn Bar (Uns G10860),,0,,,,,absent
+STEEL_1798,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,845.0,,,100.0,single_mm
+STEEL_1799,3,Hot Rolled And Cold Drawn Round (<16 mm),,0,,,,16.0,single_mm
+STEEL_1800,2,As Rolled,,0,,,,,absent
+STEEL_1801,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,845.0,,,13.0,single_mm
+STEEL_1802,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,800.0,,,25.0,single_mm
+STEEL_1803,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 100 mm (4 In.) Round",650.0,1,845.0,,,100.0,single_mm
+STEEL_1804,2,Cold Drawn,,0,,,,,absent
+STEEL_1805,0,"Heat Treated, Reheated To 830C (1525F), 13.7 mm Round",,0,830.0,,,13.7,single_mm
+STEEL_1806,4,"Normalized At 900C (1650F), Air Cooled, 13 mm (0.5 In.) Round",,0,,900.0,,13.0,single_mm
+STEEL_1807,3,"Hot Rolled And Cold Drawn, 16-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1808,3,"As Cold Drawn, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1809,6,"Oil Quenched From 815C (1500F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,815.0,,,50.0,single_mm
+STEEL_1810,3,"As Cold Drawn, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1811,3,"As Cold Drawn, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1812,0,"Cold Drawn, Low Temperature, Stress Relieved, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1813,2,"Hot Rolled, (Discontinued)",,0,,,,,absent
+STEEL_1814,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,,,25.0,single_mm
+STEEL_1815,6,"Oil Quenched 800C (1470F), 480C (900F) Temper, 50 mm (2 In.) Round",480.0,1,800.0,,,50.0,single_mm
+STEEL_1816,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1817,6,"Oil Quenched From 815C, 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,815.0,,,25.0,single_mm
+STEEL_1818,6,"Oil Quenched From 815C (1500F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,815.0,,,100.0,single_mm
+STEEL_1819,3,"Cold Drawn, Spheroidized Annealed, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1820,7,"Annealed At 815C, Furnace Cooled 11C (20F) Per Hour To 480C, Cooled In Air, 25 mm (1 In.) Round",,0,,,815.0,25.0,single_mm
+STEEL_1821,3,"Hot Rolled, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1822,3,"As Cold Drawn, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1823,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 13 mm (0.5 In.) Round",650.0,1,845.0,,,13.0,single_mm
+STEEL_1824,3,"As Cold Drawn, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1825,2,Cold Drawn Bar (Uns G11510),,0,,,,,absent
+STEEL_1826,7,"Annealed At 790C (1450F), Furnace Cooled 11C (20F) Per Hour To 620C, Air Cooled, 25 mm (1 In.) Round",,0,,,790.0,25.0,single_mm
+STEEL_1827,3,"Cold Drawn, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1828,3,"As Cold Drawn, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1829,3,"As Rolled, 25 mm (1 In.) Round",,0,,,,25.0,single_mm
+STEEL_1830,3,"Cold Finished, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1831,4,"Normalized At 925C (1700F), Cooled In Air, 25 mm (1 In.) Round",,0,,925.0,,25.0,single_mm
+STEEL_1832,0,"Cold Drawn, High Temperature, Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1833,4,"Normalized At 900C (1650F), Air Cooled, 13 mm (0.5 In.) Round",,0,,900.0,,13.0,single_mm
+STEEL_1834,0,"Cold Drawn, Low Temperature, Stress Relieved, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1835,6,"Oil Quenched 800C (1470F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,800.0,,,50.0,single_mm
+STEEL_1836,6,"Oil Quenched From 815C, 595C (1100F) Temper, 13 mm (0.5 In.) Round",595.0,1,815.0,,,13.0,single_mm
+STEEL_1837,7,"Annealed At 790C (1450F), Furnace Cooled 11C (20F) Per Hour To 665C (1230F), Air Cooled, 25 mm (1 In.) Round",,0,,,790.0,25.0,single_mm
+STEEL_1838,7,Annealed At 790C (1450F),,0,,,790.0,,absent
+STEEL_1839,4,Normalized At 900C (1650F),,0,,900.0,,,absent
+STEEL_1840,4,"Normalized At 900C (1650F), Air Cooled, 25 mm (1 In.) Round",,0,,900.0,,25.0,single_mm
+STEEL_1841,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_1842,4,"Normalized At 900C (1650F), Air Cooled, 100 mm (4 In.) Round",,0,,900.0,,100.0,single_mm
+STEEL_1843,3,"As Cold Drawn, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1844,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1845,3,"Hot Rolled, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1846,0,"Cold Drawn, Low Temperature, Stress Relieved, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1847,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1848,3,"Cold Drawn, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1849,3,"Cold Finished, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1850,3,"As Cold Drawn, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1851,3,"Cold Drawn, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1852,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1853,3,"Hot Rolled, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1854,2,As Rolled,,0,,,,,absent
+STEEL_1855,0,"Cold Drawn, High Temperature, Stress Relieved, 32-50 mm (1.25-2 In) Round",,0,,,,,range_ambiguous
+STEEL_1856,6,"Oil Quenched From 815C, 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,815.0,,,100.0,single_mm
+STEEL_1857,2,Annealed Cold Drawn Bar (Uns G10490),,0,,,,,absent
+STEEL_1858,6,"Oil Quenched From 815C, 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,815.0,,,100.0,single_mm
+STEEL_1859,2,As Rolled,,0,,,,,absent
+STEEL_1860,10,"Water Quenched From 830C (1525F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,830.0,,,50.0,single_mm
+STEEL_1861,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1862,3,"Cold Drawn, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1863,0,"Cold Drawn, Low Temperature, Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1864,3,"Turned And Polished, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1865,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1866,2,Hot Rolled Bar (Uns G10840),,0,,,,,absent
+STEEL_1867,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1868,2,Spheroidized Annealed And Cold Drawn Bar,,0,,,,,absent
+STEEL_1869,3,"Hot Rolled, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1870,4,Normalized At 900C (1650F),,0,,900.0,,,absent
+STEEL_1871,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 25 mm (1 In.) Round",540.0,1,845.0,,,25.0,single_mm
+STEEL_1872,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1873,2,Hot Rolled Bar (Uns G11510),,0,,,,,absent
+STEEL_1874,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1875,3,"Cold Drawn, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1876,0,"Cold Drawn, Low Temperature Stress Relieved, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1877,3,"Annealed, Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1878,3,"Hot Rolled, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1879,2,As Rolled,,0,,,,,absent
+STEEL_1880,2,Hot Rolled Bar (Uns G15410),,0,,,,,absent
+STEEL_1881,3,"Cold Drawn, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1882,3,"As Cold Drawn, 16-22 mm (0.625-0.875 In) Round",,0,,,,,range_ambiguous
+STEEL_1883,2,Hot Rolled Bar (Uns G15270),,0,,,,,absent
+STEEL_1884,4,Normalized 925C (1700F),,0,,925.0,,,absent
+STEEL_1885,3,"Turned, Ground, And Polished, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1886,4,"Normalized At 900C (1650F), Air Cooled, 50 mm (2 In.) Round",,0,,900.0,,50.0,single_mm
+STEEL_1887,4,Normalized At 900C (1650F),,0,,900.0,,,absent
+STEEL_1888,3,29-100 mm (1.125 - 4.0 In) Hot Rolled Cold Drawn,,0,,,,,range_ambiguous
+STEEL_1889,0,"Cold Drawn, High Temperature, Stress Relieved, 50-75 mm (2-3 In) Round",,0,,,,,range_ambiguous
+STEEL_1890,2,Tempered,,0,,,,,absent
+STEEL_1891,2,Hot Rolled Bar (Uns G15240),,0,,,,,absent
+STEEL_1892,6,"Oil Quenched From 815C, 540C (1000F) Temper, 13 mm (0.5 In.) Round",540.0,1,815.0,,,13.0,single_mm
+STEEL_1893,2,Annealed And Cold Drawn Bar (Uns G15520),,0,,,,,absent
+STEEL_1894,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 25 mm (1 In.) Round",650.0,1,845.0,,,25.0,single_mm
+STEEL_1895,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_1896,2,Normalized,,0,,,,,absent
+STEEL_1897,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 100 mm (4 In.) Round",595.0,1,800.0,,,100.0,single_mm
+STEEL_1898,3,"Cold Drawn, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1899,3,"Hot Rolled, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1900,2,Cold Drawn Bar (Uns G15270),,0,,,,,absent
+STEEL_1901,4,"Normalized At 900C (1650F), Air Cooled, 50 mm (2 In.) Round",,0,,900.0,,50.0,single_mm
+STEEL_1902,2,Annealed And Cold Drawn Bar (Uns G15410),,0,,,,,absent
+STEEL_1903,6,"Oil Quenched From 815C, 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,815.0,,,50.0,single_mm
+STEEL_1904,2,Cold Drawn Bar (Uns G15410),,0,,,,,absent
+STEEL_1905,6,"Oil Quenched From 815C, 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,815.0,,,25.0,single_mm
+STEEL_1906,6,"Oil Quenched From 815C, 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,815.0,,,50.0,single_mm
+STEEL_1907,2,Cold Drawn Bar,,0,,,,,absent
+STEEL_1908,3,"Hot Rolled, 19-38 mm Round",,0,,,,,range_ambiguous
+STEEL_1909,2,Normalized,,0,,,,,absent
+STEEL_1910,6,"Oil Quenched 845C (1550F), 480C (900F) Temper, 50 mm (2 In.) Round",480.0,1,845.0,,,50.0,single_mm
+STEEL_1911,10,"Water Quenched From 845C (1550F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,845.0,,,25.0,single_mm
+STEEL_1912,7,"Annealed At 790C (1450F), Furnace Cooled 17C (31F) Per Hour To 605C, Air Cooled, 25 mm (1 In.) Round",,0,,,790.0,25.0,single_mm
+STEEL_1913,3,"As Cold Drawn, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1914,6,"Oil Quenched From 815C, 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,815.0,,,50.0,single_mm
+STEEL_1915,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 50 mm (2 In.) Round",540.0,1,845.0,,,50.0,single_mm
+STEEL_1916,6,"Oil Quenched 845C (1550F), 540C (1000F) Temper, 100 mm (4 In.) Round",540.0,1,845.0,,,100.0,single_mm
+STEEL_1917,2,Hot Rolled Bar (Uns G15520),,0,,,,,absent
+STEEL_1918,6,"Oil Quenched 845C (1550F), 650C (1200F) Temper, 50 mm (2 In.) Round",650.0,1,845.0,,,50.0,single_mm
+STEEL_1919,3,6-63 mm (0.25-2.5 In),,0,,,,,range_ambiguous
+STEEL_1920,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1921,2,Hot Rolled Bar,,0,,,,,absent
+STEEL_1922,3,"Annealed, Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1923,6,"Oil Quenched 845C (1550F), 595C (1100F) Temper, 50 mm (2 In.) Round",595.0,1,845.0,,,50.0,single_mm
+STEEL_1924,2,Tempered,,0,,,,,absent
+STEEL_1925,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1926,3,Cold Finished Round (19-38 mm),,0,,,,,range_ambiguous
+STEEL_1927,7,Annealed At 790C (1450F),,0,,,790.0,,absent
+STEEL_1928,3,63-76 mm (2.5 - 3.0 In) Normalized Cold Drawn,,0,,,,,range_ambiguous
+STEEL_1929,4,Normalized At 900C (1650F),,0,,900.0,,,absent
+STEEL_1930,6,"Oil Quenched 800C (1470F), 595C (1100F) Temper, 25 mm (1 In.) Round",595.0,1,800.0,,,25.0,single_mm
+STEEL_1931,0,"Cold Drawn, High Temperature, Stress Relieved, 22-32 mm (0.875-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1932,10,"Water Quenched At 775C (1425F), And Tempered",,0,775.0,,,,absent
+STEEL_1933,7,Annealed At 815C (1500F),,0,,,815.0,,absent
+STEEL_1934,10,"Water Quenched At 775C (1425F), Tempered 350C (660F)",350.0,1,775.0,,,,absent
+STEEL_1935,2,Austenitized At 785-815C (1450-1500F),,0,,,,,absent
+STEEL_1936,2,3 To 5 In Premium Nitriding Steel,,0,,,,,absent
+STEEL_1937,2,Up To 1.5 In Premium Nitriding Steel,,0,,,,,absent
+STEEL_1938,2,1.5 To 3 In Premium Nitriding Steel,,0,,,,,absent
+STEEL_1939,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
+STEEL_1940,10,"Water Quenched 775C (1425F), Tempered 500C (925F)",500.0,1,775.0,,,,absent
+STEEL_1941,3,"Cold Drawn, 19-32 mm (0.75-1.25 In) Round",,0,,,,,range_ambiguous
