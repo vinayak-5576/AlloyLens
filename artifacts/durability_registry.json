@@ -1,0 +1,173 @@
+{
+  "registry_version": "1.0.0-phase5",
+  "created_at_utc": "2026-12-18T01:55:56.578786+00:00",
+  "creep_engine": {
+    "model_id": "creep_rupture_v1",
+    "model_version": "1.0.0-phase5",
+    "target": "log10_lifetime_h",
+    "output_unit": "hours (via 10**log10_lifetime_h)",
+    "dataset_id": "cambridge_creep_taka",
+    "dataset_clean_sha256": "b71d07b7bb849c2d510a4f2d8842051bc51e5a257c474120ee858633b0f87dee",
+    "split_manifest_sha256": "7e592db577bbe0708941e01b7f13f2761feba841dadbc084ad6391bb045b108d",
+    "model_family": "lmp_residual_hybrid_et",
+    "hyperparameters": {
+      "lmp_alpha": 1.0,
+      "n_estimators": 200,
+      "max_depth": 18,
+      "min_samples_leaf": 1,
+      "max_features": 0.7
+    },
+    "calibration": {
+      "alpha": 0.1,
+      "nominal_coverage": 0.9,
+      "calibration_rows": 305,
+      "calibration_groups": 36,
+      "selected_method": "group_weighted",
+      "q_row_wise_log10": 0.9653,
+      "q_group_weighted_log10": 1.1145,
+      "q_group_max_log10": 1.8329,
+      "selected_half_width_log10": 1.1145,
+      "selected_multiplicative_factor": 13.018
+    },
+    "cv_metrics": {
+      "model_family": "lmp_residual_hybrid_et",
+      "best_params_json": "{\"lmp_alpha\": 1.0, \"max_depth\": 18, \"max_features\": 0.7, \"min_samples_leaf\": 1, \"n_estimators\": 200}",
+      "cv_log10_mae_mean": 0.3208,
+      "cv_log10_mae_std": 0.0779,
+      "cv_log10_rmse_mean": 0.4423,
+      "cv_log10_rmse_std": 0.091,
+      "cv_log10_r2_mean": 0.7998,
+      "cv_log10_r2_std": 0.0742,
+      "oof_n_rows": 1455,
+      "oof_log10_mae": 0.3203,
+      "oof_log10_rmse": 0.4512,
+      "oof_log10_r2": 0.8002,
+      "oof_median_multiplicative_error_factor": 1.6576,
+      "oof_pct_within_factor_2": 60.89,
+      "oof_pct_within_factor_3": 76.77,
+      "oof_pct_within_factor_10": 95.81,
+      "oof_n_groups": 81,
+      "oof_group_balanced_log10_mae": 0.3256,
+      "oof_group_balanced_log10_rmse": 0.3824
+    },
+    "test_metrics": {
+      "n_rows": 306,
+      "log10_mae": 0.3052,
+      "log10_rmse": 0.4281,
+      "log10_r2": 0.8064,
+      "median_multiplicative_error_factor": 1.672,
+      "pct_within_factor_2": 60.78,
+      "pct_within_factor_3": 80.39,
+      "pct_within_factor_10": 96.41,
+      "n_groups": 37,
+      "group_balanced_log10_mae": 0.3379,
+      "group_balanced_log10_rmse": 0.3877
+    },
+    "artifact_path": "artifacts/durability/creep_rupture_v1.joblib",
+    "artifact_sha256": "35ea6c10b2addfc84cce89c4bdb17a9831dc08ff2a7cf3742ade84ebba082f3f",
+    "applicability_path": "artifacts/durability/creep_applicability_domain.json",
+    "applicability_sha256": "aed854dec9a22692c15871d9433b71626685d10ea779d360e0e7c8e464bdd628",
+    "limitations": [
+      "Failure-only empirical screening (source contains no censoring/runout flag).",
+      "Valid only for 2.25Cr and 9-12 wt.% Cr ferritic steels under constant uniaxial stress (MPa) and temperature (K).",
+      "Not certified design life, remaining useful life (RUL), or external pressure analysis."
+    ]
+  },
+  "fatigue_engine": {
+    "dataset_id": "nims_fatigue_data",
+    "dataset_clean_sha256": "5f59eba11a694cafeb6253ecefbedce1eef7b17228746ec42d4c4040aa192225",
+    "split_manifest_sha256": "d792a3134c716a03c986fcc48cec532b89c93d566a1b48663ce9f0a340b30d8b",
+    "target_verified_definition": "Rotating-bending fatigue strength at 10^7 cycles (MPa), NIMS MatNavi / Agrawal & Choudhary (2014)",
+    "applicability_path": "artifacts/durability/fatigue_applicability_domain.json",
+    "applicability_sha256": "63a88c0e333367ff6ed80de02625eeb3de64c222c1b9fa15282c02bab9652721",
+    "models": {
+      "F1_process_design": {
+        "model_id": "fatigue_F1_process_design_v1",
+        "model_version": "1.0.0-phase5",
+        "model_family": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 12,
+          "min_samples_leaf": 1,
+          "max_features": 0.7
+        },
+        "cv_metrics": {
+          "feature_set": "F1_process_design",
+          "model_family": "random_forest",
+          "best_params_json": "{\"max_depth\": 12, \"max_features\": 0.7, \"min_samples_leaf\": 1, \"n_estimators\": 200}",
+          "cv_mae_mean": 25.41,
+          "cv_mae_std": 6.31,
+          "cv_rmse_mean": 37.55,
+          "cv_rmse_std": 9.3,
+          "cv_r2_mean": 0.9596,
+          "cv_r2_std": 0.0155
+        },
+        "calibration": {
+          "calibration_rows": 65,
+          "calibration_groups": 26,
+          "selected_method": "group_weighted",
+          "q_row_wise_mpa": 106.75,
+          "q_group_weighted_mpa": 125.72,
+          "q_group_max_mpa": 152.15,
+          "selected_half_width_mpa": 125.72
+        },
+        "test_metrics": {
+          "n_rows": 65,
+          "n_groups": 26,
+          "mae_mpa": 24.6,
+          "rmse_mpa": 37.78,
+          "r2": 0.9503,
+          "group_weighted_row_coverage": 0.9846,
+          "group_weighted_group_coverage": 0.9615,
+          "row_wise_coverage": 0.9692
+        },
+        "artifact_path": "artifacts/durability/fatigue_F1_process_design_v1.joblib",
+        "artifact_sha256": "ac1ad6c94c0be585e509f982e4e51dba45ebb74c36dfb7c190b7521d3a0fd8e7"
+      },
+      "F2_enhanced_inclusions": {
+        "model_id": "fatigue_F2_enhanced_inclusions_v1",
+        "model_version": "1.0.0-phase5",
+        "model_family": "random_forest",
+        "hyperparameters": {
+          "n_estimators": 200,
+          "max_depth": 12,
+          "min_samples_leaf": 1,
+          "max_features": 0.7
+        },
+        "cv_metrics": {
+          "feature_set": "F2_enhanced_inclusions",
+          "model_family": "random_forest",
+          "best_params_json": "{\"max_depth\": 12, \"max_features\": 0.7, \"min_samples_leaf\": 1, \"n_estimators\": 200}",
+          "cv_mae_mean": 25.24,
+          "cv_mae_std": 6.1,
+          "cv_rmse_mean": 37.37,
+          "cv_rmse_std": 8.4,
+          "cv_r2_mean": 0.9597,
+          "cv_r2_std": 0.0143
+        },
+        "calibration": {
+          "calibration_rows": 65,
+          "calibration_groups": 26,
+          "selected_method": "group_weighted",
+          "q_row_wise_mpa": 93.91,
+          "q_group_weighted_mpa": 120.11,
+          "q_group_max_mpa": 145.55,
+          "selected_half_width_mpa": 120.11
+        },
+        "test_metrics": {
+          "n_rows": 65,
+          "n_groups": 26,
+          "mae_mpa": 24.31,
+          "rmse_mpa": 37.11,
+          "r2": 0.9521,
+          "group_weighted_row_coverage": 0.9846,
+          "group_weighted_group_coverage": 0.9615,
+          "row_wise_coverage": 0.9692
+        },
+        "artifact_path": "artifacts/durability/fatigue_F2_enhanced_inclusions_v1.joblib",
+        "artifact_sha256": "c7c252fc081a0f9d2cab5510dffae0f7846d6e5b76a7a5bdc0696ee2cf048be7"
+      }
+    },
+    "disclaimer": "Predicts rotating-bending fatigue strength at 10^7 cycles (MPa) from NIMS MatNavi data. This is a stress endurance threshold under standardized laboratory rotating-bending testing, NOT S-N cycle life, fatigue life hours, or certified component structural endurance."
+  }
+}

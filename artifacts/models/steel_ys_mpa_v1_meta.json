@@ -1,0 +1,98 @@
+{
+  "model_id": "steel_ys_mpa_v1",
+  "model_version": "1.0.0-phase2",
+  "target": "ys_mpa",
+  "target_unit": "MPa",
+  "dataset_id": "birbilis_steel_2025",
+  "dataset_clean_sha256": "66dfbd110e187ede63f13155db6e28be3f84b64967a485376b7241364ebcf286",
+  "split_manifest_sha256": "34e7f82db80da73fdd1157876de4ec8cf75da1688e40e7653669e818c757b3a4",
+  "split_counts": {
+    "train_rows": 1400,
+    "calibration_rows_untouched": 268,
+    "test_rows": 274
+  },
+  "feature_set": "E3",
+  "feature_whitelist": {
+    "numeric": [
+      "Al",
+      "Cu",
+      "Mn",
+      "N",
+      "Ni",
+      "Ti",
+      "S",
+      "Fe",
+      "Zr",
+      "P",
+      "Si",
+      "V",
+      "Mo",
+      "Co",
+      "C",
+      "Nb",
+      "B",
+      "Cr",
+      "mean_atomic_mass_amu",
+      "mean_atomic_radius_pm",
+      "std_atomic_radius_pm",
+      "mean_electronegativity",
+      "std_electronegativity",
+      "mean_vec",
+      "mixing_entropy_r",
+      "ce_iiw_wt_pct",
+      "pcm_ito_bessyo_wt_pct",
+      "total_alloying_wt_pct",
+      "interstitial_cn_wt_pct",
+      "carbide_formers_wt_pct",
+      "ni_eq_schaeffler",
+      "cr_eq_schaeffler"
+    ],
+    "binary": [
+      "route_carburized",
+      "route_mock_or_pseudo_carburized",
+      "route_normalized",
+      "route_annealed",
+      "route_quenched",
+      "route_tempered",
+      "route_cold_worked",
+      "route_hot_rolled",
+      "route_grade_spec_only"
+    ],
+    "categorical": [
+      "cluster_id",
+      "quench_medium",
+      "cooling_mode"
+    ]
+  },
+  "model_family": "extra_trees",
+  "hyperparameters": {
+    "n_estimators": 200,
+    "max_depth": 16,
+    "min_samples_leaf": 3,
+    "max_features": 0.6
+  },
+  "cv_metrics": {
+    "cv_mae_mean": 104.81288077803511,
+    "cv_mae_std": 18.93248167758267,
+    "cv_rmse_mean": 159.26626638378326,
+    "cv_rmse_std": 25.09367466618428,
+    "cv_r2_mean": 0.7245616851200674,
+    "cv_r2_std": 0.05106533908016845,
+    "oof_mae": 105.43652209965316,
+    "oof_rmse": 161.86308396345447,
+    "oof_r2": 0.7303428890243924
+  },
+  "test_metrics": {
+    "n_rows": 274,
+    "n_groups": 56,
+    "mae": 126.27689495161464,
+    "rmse": 178.89383159306573,
+    "r2": 0.6046295188838335
+  },
+  "artifact_path": "artifacts/models/steel_ys_mpa_v1.joblib",
+  "limitations": [
+    "Cluster 11 has only 2 connected groups across the dataset (0 in calibration) and is insufficiently supported.",
+    "Trained on deduplicated literature/handbook records; excludes creep, fatigue, and HEA domains.",
+    "Unclipped independent target predictions; intervals require Phase 3 conformal calibration."
+  ]
+}

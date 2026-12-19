@@ -1,0 +1,1685 @@
+{
+  "guard_id": "fatigue_route_condition_guard",
+  "guard_version": "1.0.0-phase6a",
+  "created_at_utc": "2026-12-18T02:10:22.006673+00:00",
+  "fitted_on": "fatigue_train_only",
+  "train_rows": 307,
+  "train_groups": 103,
+  "observed_recipes": [
+    {
+      "recipe_id": "FAT_R00",
+      "label": "As-rolled / Untreated (no thermal stage)",
+      "flags": {
+        "has_through_hardening": 0,
+        "has_carburizing": 0,
+        "has_diffusion": 0,
+        "has_tempering": 0
+      },
+      "train_row_count": 4,
+      "train_group_count": 4,
+      "observed_unique_ht_templates": 4,
+      "active_param_columns": [],
+      "param_bounds": {
+        "RedRatio": {
+          "min": 610.0,
+          "max": 1740.0,
+          "median": 1047.5
+        }
+      },
+      "default_ht_params": {
+        "NT": 885.0,
+        "THT": null,
+        "THt": 0.0,
+        "THQCr": null,
+        "CT": null,
+        "Ct": 0.0,
+        "DT": null,
+        "Dt": 0.0,
+        "QmT": null,
+        "TT": null,
+        "Tt": 0.0,
+        "TCr": null,
+        "RedRatio": 610.0
+      },
+      "observed_ht_vectors": [
+        {
+          "RedRatio": 610.0
+        },
+        {
+          "RedRatio": 825.0
+        },
+        {
+          "RedRatio": 1270.0
+        },
+        {
+          "RedRatio": 1740.0
+        }
+      ],
+      "limited_evidence": true,
+      "warnings": []
+    },
+    {
+      "recipe_id": "FAT_R01",
+      "label": "carburizing + diffusion + tempering",
+      "flags": {
+        "has_through_hardening": 0,
+        "has_carburizing": 1,
+        "has_diffusion": 1,
+        "has_tempering": 1
+      },
+      "train_row_count": 40,
+      "train_group_count": 10,
+      "observed_unique_ht_templates": 36,
+      "active_param_columns": [
+        "CT",
+        "QmT",
+        "Ct",
+        "DT",
+        "Dt",
+        "TT",
+        "TCr",
+        "Tt"
+      ],
+      "param_bounds": {
+        "CT": {
+          "min": 930.0,
+          "max": 930.0,
+          "median": 930.0
+        },
+        "QmT": {
+          "min": 60.0,
+          "max": 140.0,
+          "median": 60.0
+        },
+        "Ct": {
+          "min": 90.0,
+          "max": 540.0,
+          "median": 450.0
+        },
+        "DT": {
+          "min": 850.0,
+          "max": 903.333,
+          "median": 895.517
+        },
+        "Dt": {
+          "min": 15.0,
+          "max": 70.2,
+          "median": 34.8
+        },
+        "TT": {
+          "min": 160.0,
+          "max": 200.0,
+          "median": 160.0
+        },
+        "TCr": {
+          "min": 0.5,
+          "max": 0.5,
+          "median": 0.5
+        },
+        "Tt": {
+          "min": 120.0,
+          "max": 120.0,
+          "median": 120.0
+        },
+        "RedRatio": {
+          "min": 390.0,
+          "max": 860.0,
+          "median": 450.0
+        }
+      },
+      "default_ht_params": {
+        "NT": 930.0,
+        "THT": null,
+        "THt": 0.0,
+        "THQCr": null,
+        "CT": 930.0,
+        "Ct": 139.8,
+        "DT": 850.0,
+        "Dt": 15.0,
+        "QmT": 60.0,
+        "TT": 160.0,
+        "Tt": 120.0,
+        "TCr": 0.5,
+        "RedRatio": 440.0
+      },
+      "observed_ht_vectors": [
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 139.8,
+          "DT": 850.0,
+          "Dt": 15.0,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 440.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 139.8,
+          "DT": 850.0,
+          "Dt": 15.0,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 860.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 469.8,
+          "DT": 850.0,
+          "Dt": 15.0,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 440.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 469.8,
+          "DT": 850.0,
+          "Dt": 15.0,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 860.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 140.0,
+          "Ct": 540.0,
+          "DT": 850.0,
+          "Dt": 15.0,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 440.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 140.0,
+          "Ct": 540.0,
+          "DT": 850.0,
+          "Dt": 15.0,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 860.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 469.8,
+          "DT": 850.0,
+          "Dt": 15.0,
+          "TT": 200.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 440.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 469.8,
+          "DT": 850.0,
+          "Dt": 15.0,
+          "TT": 200.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 860.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 130.2,
+          "DT": 882.381,
+          "Dt": 25.2,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 390.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 130.2,
+          "DT": 882.381,
+          "Dt": 25.2,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 440.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 130.2,
+          "DT": 882.381,
+          "Dt": 25.2,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 690.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 450.0,
+          "DT": 895.517,
+          "Dt": 34.8,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 390.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 450.0,
+          "DT": 895.517,
+          "Dt": 34.8,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 440.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 450.0,
+          "DT": 895.517,
+          "Dt": 34.8,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 690.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 140.0,
+          "Ct": 510.0,
+          "DT": 903.333,
+          "Dt": 45.0,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 390.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 140.0,
+          "Ct": 510.0,
+          "DT": 903.333,
+          "Dt": 45.0,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 440.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 140.0,
+          "Ct": 510.0,
+          "DT": 903.333,
+          "Dt": 45.0,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 690.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 450.0,
+          "DT": 895.517,
+          "Dt": 34.8,
+          "TT": 200.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 390.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 450.0,
+          "DT": 895.517,
+          "Dt": 34.8,
+          "TT": 200.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 440.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 450.0,
+          "DT": 895.517,
+          "Dt": 34.8,
+          "TT": 200.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 690.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 100.2,
+          "DT": 895.517,
+          "Dt": 34.8,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 460.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 100.2,
+          "DT": 895.517,
+          "Dt": 34.8,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 390.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 499.8,
+          "DT": 895.812,
+          "Dt": 70.2,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 460.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 499.8,
+          "DT": 895.812,
+          "Dt": 70.2,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 390.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 140.0,
+          "Ct": 529.8,
+          "DT": 895.812,
+          "Dt": 70.2,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 460.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 140.0,
+          "Ct": 529.8,
+          "DT": 895.812,
+          "Dt": 70.2,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 390.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 499.8,
+          "DT": 895.812,
+          "Dt": 70.2,
+          "TT": 200.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 460.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 499.8,
+          "DT": 895.812,
+          "Dt": 70.2,
+          "TT": 200.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 390.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 90.0,
+          "DT": 881.807,
+          "Dt": 49.8,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 690.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 90.0,
+          "DT": 881.807,
+          "Dt": 49.8,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 530.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 340.2,
+          "DT": 895.812,
+          "Dt": 70.2,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 690.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 340.2,
+          "DT": 895.812,
+          "Dt": 70.2,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 530.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 140.0,
+          "Ct": 340.2,
+          "DT": 895.812,
+          "Dt": 70.2,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 690.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 140.0,
+          "Ct": 340.2,
+          "DT": 895.812,
+          "Dt": 70.2,
+          "TT": 160.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 530.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 340.2,
+          "DT": 895.812,
+          "Dt": 70.2,
+          "TT": 200.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 690.0
+        },
+        {
+          "CT": 930.0,
+          "QmT": 60.0,
+          "Ct": 340.2,
+          "DT": 895.812,
+          "Dt": 70.2,
+          "TT": 200.0,
+          "TCr": 0.5,
+          "Tt": 120.0,
+          "RedRatio": 530.0
+        }
+      ],
+      "limited_evidence": true,
+      "warnings": [
+        "Limited-evidence stratum: carburized steels have sparse independent chemistry group coverage in calibration/test."
+      ]
+    },
+    {
+      "recipe_id": "FAT_R02",
+      "label": "through hardening + tempering",
+      "flags": {
+        "has_through_hardening": 1,
+        "has_carburizing": 0,
+        "has_diffusion": 0,
+        "has_tempering": 1
+      },
+      "train_row_count": 263,
+      "train_group_count": 89,
+      "observed_unique_ht_templates": 116,
+      "active_param_columns": [
+        "THT",
+        "THQCr",
+        "THt",
+        "TT",
+        "TCr",
+        "Tt"
+      ],
+      "param_bounds": {
+        "THT": {
+          "min": 825.0,
+          "max": 865.0,
+          "median": 845.0
+        },
+        "THQCr": {
+          "min": 8.0,
+          "max": 24.0,
+          "median": 8.0
+        },
+        "THt": {
+          "min": 30.0,
+          "max": 30.0,
+          "median": 30.0
+        },
+        "TT": {
+          "min": 420.0,
+          "max": 680.0,
+          "median": 600.0
+        },
+        "TCr": {
+          "min": 24.0,
+          "max": 24.0,
+          "median": 24.0
+        },
+        "Tt": {
+          "min": 60.0,
+          "max": 60.0,
+          "median": 60.0
+        },
+        "RedRatio": {
+          "min": 420.0,
+          "max": 5530.0,
+          "median": 820.0
+        }
+      },
+      "default_ht_params": {
+        "NT": 865.0,
+        "THT": 865.0,
+        "THt": 30.0,
+        "THQCr": 24.0,
+        "CT": null,
+        "Ct": 0.0,
+        "DT": null,
+        "Dt": 0.0,
+        "QmT": null,
+        "TT": 550.0,
+        "Tt": 60.0,
+        "TCr": 24.0,
+        "RedRatio": 825.0
+      },
+      "observed_ht_vectors": [
+        {
+          "THT": 865.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 825.0
+        },
+        {
+          "THT": 865.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1270.0
+        },
+        {
+          "THT": 865.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 865.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 865.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 825.0
+        },
+        {
+          "THT": 865.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1270.0
+        },
+        {
+          "THT": 865.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 865.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 865.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 825.0
+        },
+        {
+          "THT": 865.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1270.0
+        },
+        {
+          "THT": 865.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 865.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1270.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 825.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1270.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 825.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1270.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 825.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1270.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 825.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 660.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1270.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 825.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 660.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1270.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 825.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 660.0
+        },
+        {
+          "THT": 825.0,
+          "THQCr": 24.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 820.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1120.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 820.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1120.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 820.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1120.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1250.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 500.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 530.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 640.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1250.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 500.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 530.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 640.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1250.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 500.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 530.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 640.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 510.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 700.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 510.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 700.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 510.0
+        },
+        {
+          "THT": 855.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 700.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 480.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 530.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 480.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 530.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 480.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1740.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 530.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1100.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 740.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 820.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1100.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 740.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 820.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1100.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 740.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 820.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 550.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 700.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 600.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 700.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 610.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 650.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 700.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 580.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 740.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 580.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 420.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 580.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 590.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 580.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 5530.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 580.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 640.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 580.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 820.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 630.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 740.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 630.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 420.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 630.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 590.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 630.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 5530.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 630.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 640.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 630.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 820.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 680.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 740.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 680.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 420.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 680.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 590.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 680.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 5530.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 680.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 640.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 680.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 820.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 430.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1455.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 500.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 1455.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 420.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 622.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 490.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 622.0
+        },
+        {
+          "THT": 845.0,
+          "THQCr": 8.0,
+          "THt": 30.0,
+          "TT": 500.0,
+          "TCr": 24.0,
+          "Tt": 60.0,
+          "RedRatio": 925.0
+        }
+      ],
+      "limited_evidence": false,
+      "warnings": []
+    }
+  ],
+  "inclusion_bounds_f2": {
+    "dA": {
+      "min": 0.0,
+      "max": 0.13
+    },
+    "dB": {
+      "min": 0.0,
+      "max": 0.05
+    },
+    "dC": {
+      "min": 0.0,
+      "max": 0.04
+    }
+  },
+  "carburizing_warning": "Limited-evidence warning: carburized steels (has_carburizing=1) represent a minority route stratum; treat predictions and intervals for carburized recipes with extra caution."
+}
